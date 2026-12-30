@@ -8442,10 +8442,7 @@ tools:
       failed: Αποτυχημένος
       no-redirect: Χωρίς ανακατεύθυνση
       expanded: Αναπτυγμένος
-    externalAccess: Αυτό το εργαλείο χρησιμοποιεί μια παρουσία CORS Anywhere (από
-      προεπιλογή, https://cors.outils-libre.org) για την αποστολή αιτήματος HEAD
-      http (χωρίς λήψη δεδομένων) για τη λήψη κεφαλίδων και ανακατευθύνσεων
-      HTTP.
+    externalAccess: Αυτό το εργαλείο στέλνει τους συνδέσμους στην παρουσία του CORS Anywhere που ρυθμίζετε, η οποία κάνει ένα αίτημα HTTP HEAD (χωρίς λήψη δεδομένων) για να λάβει τις κεφαλίδες HTTP και τις ανακατευθύνσεις
   copy:
     text:
       copied-to-the-clipboard: Αντιγράφηκε στο πρόχειρο
@@ -8583,11 +8580,13 @@ tools:
     title: Προεπισκόπηση SVG
     description: Προεπισκόπηση αρχείων SVG
     texts:
+      message-no-svg: Δεν έχει φορτωθεί ακόμη SVG
       title-upload-a-svg-file: Μεταφόρτωση αρχείου SVG
       title-raw-svg-content: "Ακατέργαστο περιεχόμενο SVG:"
       placeholder-paste-raw-svg-content-here: Επικολλήστε εδώ το ακατέργαστο περιεχόμενο SVG...
       label-select-background: "Επιλογή φόντου:"
       title-svg-preview: Προεπισκόπηση SVG
+      tag-invalid-svg: Αυτό το SVG δεν είναι έγκυρο, επομένως δεν μπορεί να εμφανιστεί.
       tag-const-svgcontent-ref: const svgContent = αναφ.
   tmux-memo:
     title: Φύλλο οδηγιών για τις εντολές Tmux

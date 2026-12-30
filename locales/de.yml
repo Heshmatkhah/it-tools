@@ -8370,10 +8370,7 @@ tools:
       failed: Fehlgeschlagen
       no-redirect: Keine Weiterleitung
       expanded: Erweiterte
-    externalAccess: Dieses Tool verwendet eine CORS Anywhere-Instanz (standardmäßig
-      https://cors.tools-libre.org), um eine HEAD-HTTP-Anfrage zu senden (es
-      werden keine Daten heruntergeladen), um HTTP-Header und Weiterleitungen zu
-      erhalten.
+    externalAccess: Dieses Tool sendet die Links an die von Ihnen konfigurierte CORS Anywhere-Instanz, die eine HTTP-HEAD-Anfrage stellt (es werden keine Daten heruntergeladen), um HTTP-Header und Weiterleitungen abzurufen
   amortization-calculator:
     title: Tilgungsrechner
     description: Berechnen Sie Tilgungspläne mit monatlichen Zahlungsaufschlüsselungen.
@@ -8533,11 +8530,13 @@ tools:
     title: SVG-Vorschau
     description: Vorschau der SVG-Dateien
     texts:
+      message-no-svg: Noch kein SVG geladen
       title-upload-a-svg-file: Laden Sie eine SVG-Datei hoch.
       title-raw-svg-content: "Unverarbeiteter SVG-Inhalt:"
       placeholder-paste-raw-svg-content-here: Fügen Sie hier den rohen SVG-Inhalt ein...
       label-select-background: "Hintergrund auswählen:"
       title-svg-preview: SVG-Vorschau
+      tag-invalid-svg: Dieses SVG ist ungültig und kann daher nicht angezeigt werden.
       tag-const-svgcontent-ref: const svgContent = ref
   tmux-memo:
     title: Tmux-Befehlsübersicht

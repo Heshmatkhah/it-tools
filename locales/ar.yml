@@ -8020,9 +8020,7 @@ tools:
       failed: فشل
       no-redirect: لا يوجد تحويل
       expanded: موسع
-    externalAccess: تستخدم هذه الأداة مثيل CORS Anywhere (افتراضيًا،
-      https://cors.outils-libre.org) لإرسال طلب HTTP من نوع HEAD (بدون تنزيل أي
-      بيانات) للحصول على رؤوس HTTP وعمليات إعادة التوجيه.
+    externalAccess: ترسل هذه الأداة الروابط إلى مثيل CORS Anywhere الذي تقوم بتكوينه، والذي يجري طلب HTTP من نوع HEAD (دون تنزيل أي بيانات) للحصول على ترويسات HTTP وعمليات إعادة التوجيه
   amortization-calculator:
     title: حاسبة الاستهلاك
     description: احسب جداول سداد القروض مع تفاصيل الدفعات الشهرية
@@ -8180,11 +8178,13 @@ tools:
     title: معاينة ملفات SVG
     description: معاينة ملفات SVG
     texts:
+      message-no-svg: لم يتم تحميل أي ملف SVG بعد
       title-upload-a-svg-file: قم بتحميل ملف SVG
       title-raw-svg-content: "محتوى SVG الخام:"
       placeholder-paste-raw-svg-content-here: ألصق محتوى SVG الخام هنا...
       label-select-background: "اختر الخلفية:"
       title-svg-preview: معاينة SVG
+      tag-invalid-svg: ملف SVG هذا غير صالح، لذا لا يمكن عرضه.
       tag-const-svgcontent-ref: const svgContent = ref
   tmux-memo:
     title: دليل أوامر Tmux

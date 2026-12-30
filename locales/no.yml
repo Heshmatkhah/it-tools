@@ -8126,9 +8126,7 @@ tools:
       failed: Mislyktes
       no-redirect: Ingen omdirigering
       expanded: Utvidet
-    externalAccess: Dette verktøyet bruker en CORS Anywhere-instans (som standard
-      https://cors.outils-libre.org) for å sende en HEAD http-forespørsel (ingen
-      data lastet ned) for å hente HTTP-overskrifter og omdirigeringer.
+    externalAccess: Dette verktøyet sender lenkene til CORS Anywhere-instansen du har konfigurert, som gjør en HEAD-forespørsel over HTTP (ingen data lastes ned) for å hente HTTP-hoder og omdirigeringer
   amortization-calculator:
     title: Amortiseringskalkulator
     description: Beregn låneavdragsplaner med månedlige betalingsfordelinger
@@ -8285,11 +8283,13 @@ tools:
     title: SVG-forhåndsvisning
     description: Forhåndsvis SVG-filer
     texts:
+      message-no-svg: Ingen SVG er lastet inn ennå
       title-upload-a-svg-file: Last opp en SVG-fil
       title-raw-svg-content: "Rå SVG-innhold:"
       placeholder-paste-raw-svg-content-here: Lim inn rått SVG-innhold her ...
       label-select-background: "Velg bakgrunn:"
       title-svg-preview: SVG-forhåndsvisning
+      tag-invalid-svg: Denne SVG-en er ikke gyldig, så den kan ikke vises.
       tag-const-svgcontent-ref: const svgInnhold = ref
   tmux-memo:
     title: Tmux-kommando-jukseark

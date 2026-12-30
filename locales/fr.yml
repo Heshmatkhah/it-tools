@@ -8526,10 +8526,7 @@ tools:
       failed: Échoué
       no-redirect: Aucune redirection
       expanded: Étendu
-    externalAccess: Cet outil utilise une instance CORS Anywhere (par défaut,
-      https://cors.outils-libre.org) pour envoyer une requête HTTP HEAD (sans
-      téléchargement de données) afin d'obtenir les en-têtes HTTP et les
-      redirections.
+    externalAccess: Cet outil envoie les liens à l'instance CORS Anywhere que vous configurez, qui effectue une requête HTTP HEAD (aucune donnée téléchargée) pour obtenir les en-têtes HTTP et les redirections
   amortization-calculator:
     title: Calculateur d'amortissement
     description: Calculer les tableaux d'amortissement du prêt avec le détail des
@@ -8690,11 +8687,13 @@ tools:
     title: Aperçu SVG
     description: Aperçu des fichiers SVG
     texts:
+      message-no-svg: Aucun SVG chargé pour le moment
       title-upload-a-svg-file: Téléverser un fichier SVG
       title-raw-svg-content: "Contenu SVG brut :"
       placeholder-paste-raw-svg-content-here: Collez ici le contenu SVG brut...
       label-select-background: "Sélectionner l'arrière-plan :"
       title-svg-preview: Aperçu SVG
+      tag-invalid-svg: Ce SVG n'est pas valide, il ne peut donc pas être affiché.
       tag-const-svgcontent-ref: const svgContent = ref
   tmux-memo:
     title: Aide-mémoire des commandes Tmux

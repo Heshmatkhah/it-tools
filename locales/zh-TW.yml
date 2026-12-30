@@ -7826,8 +7826,7 @@ tools:
       failed: 失敗
       no-redirect: 無重定向
       expanded: 已展開
-    externalAccess: 此工具使用 CORS Anywhere 例項（預設為 https://cors.outils-libre.org）傳送 HTTP
-      HEAD 請求（不下載資料），以獲取 HTTP 標頭和重定向資訊。
+    externalAccess: 此工具會將連結傳送到您設定的 CORS Anywhere 執行個體，由它發出 HEAD HTTP 請求（不下載資料）以取得 HTTP 標頭與重新導向
   copy:
     text:
       copied-to-the-clipboard: 已複製到剪貼簿
@@ -7959,11 +7958,13 @@ tools:
     title: SVG 預覽器
     description: 預覽 SVG 檔案
     texts:
+      message-no-svg: 尚未載入 SVG
       title-upload-a-svg-file: 上傳 SVG 檔案
       title-raw-svg-content: 原始 SVG 內容：
       placeholder-paste-raw-svg-content-here: 請在此處貼上原始 SVG 內容……
       label-select-background: 選擇背景：
       title-svg-preview: SVG 預覽
+      tag-invalid-svg: 此 SVG 無效，因此無法顯示。
       tag-const-svgcontent-ref: const svgContent = ref
   tmux-memo:
     title: Tmux 命令速查表

@@ -7855,8 +7855,7 @@ tools:
       failed: 失败
       no-redirect: 无重定向
       expanded: 已展开
-    externalAccess: 此工具使用 CORS Anywhere 实例（默认为 https://cors.outils-libre.org）发送 HTTP
-      HEAD 请求（不下载数据），以获取 HTTP 标头和重定向信息。
+    externalAccess: 此工具会将链接发送到您配置的 CORS Anywhere 实例，由该实例发出 HEAD HTTP 请求（不下载数据）以获取 HTTP 标头和重定向
   copy:
     text:
       copied-to-the-clipboard: 已复制到剪贴板
@@ -7989,11 +7988,13 @@ tools:
     title: SVG 预览器
     description: 预览 SVG 文件
     texts:
+      message-no-svg: 尚未加载 SVG
       title-upload-a-svg-file: 上传 SVG 文件
       title-raw-svg-content: 原始 SVG 内容：
       placeholder-paste-raw-svg-content-here: 请在此处粘贴原始 SVG 内容……
       label-select-background: 选择背景：
       title-svg-preview: SVG 预览
+      tag-invalid-svg: 此 SVG 无效，因此无法显示。
       tag-const-svgcontent-ref: const svgContent = ref
   tmux-memo:
     title: Tmux 命令速查表
