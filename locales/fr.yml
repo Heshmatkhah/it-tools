@@ -5501,6 +5501,10 @@ tools:
       title-drag-and-drop-a-pdf-file-here-or-click-to-select-a-file:
         Faites glisser et déposez un fichier PDF ici, ou cliquez pour
         sélectionner un fichier
+      message-cannot-read-file: Impossible de lire ce fichier.
+      title-signature: Signature ({index} sur {count})
+      title-timestamp: Horodatage ({index} sur {count})
+      note-trust: Cet outil vérifie que le contenu signé n'a pas été modifié et que la signature a été créée avec le certificat affiché. Il ne vérifie pas si l'autorité qui a émis le certificat est digne de confiance, ni si le certificat a été révoqué.
     title: Vérificateur de signature PDF
   pdf-signature-details:
     text:
@@ -5517,6 +5521,29 @@ tools:
       pem-certificate: Certificat PEM
       state-or-province-name: Nom de l'État ou de la province
       validity-period: Période de validité
+      status-valid: La signature est valide
+      status-valid-details: Le contenu signé n'a pas été modifié depuis sa signature.
+      status-changed: Le contenu a été modifié
+      status-changed-details: Le contenu du fichier n'est pas celui qui a été signé.
+      status-invalid: La signature n'est pas valide
+      status-invalid-details: La signature n'a pas été créée avec le certificat qui l'accompagne.
+      status-unknown: La signature n'a pas pu être vérifiée
+      status-unknown-details: "{error}"
+      certificate-not-valid: Le certificat était expiré, ou pas encore valide, à la date de la signature.
+      signed-by: Signé par
+      timestamp-authority: Autorité d'horodatage
+      date: Date
+      date-from-signer: Date, selon le signataire
+      date-confirmed-by: Date confirmée par
+      invalid-timestamp: L'horodatage de cette signature n'est pas valide
+      reason: Motif
+      location: Lieu
+      contact: Contact
+      algorithm: Algorithme
+      signed-part: Partie signée
+      whole-file: Le fichier entier
+      added-later: Le fichier tel qu'il était lors de la signature. {size} ont été ajoutés ensuite, ce qui est normal lorsque d'autres signatures, des horodatages ou des données de validation suivent
+      serial-number: Numéro de série
       view-pem-cert: Voir le certificat PEM
   pdf-text-extractor:
     description: Extraire du texte de PDF

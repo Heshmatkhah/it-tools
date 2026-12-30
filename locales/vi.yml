@@ -1511,6 +1511,10 @@ tools:
     texts:
       title-drag-and-drop-a-pdf-file-here-or-click-to-select-a-file: Kéo và thả tệp PDF vào đây hoặc nhấp để chọn tệp
       tag-no-signatures-found-in-the-provided-file: Không tìm thấy chữ ký nào trong tập tin được cung cấp.
+      message-cannot-read-file: Không thể đọc tệp này.
+      title-signature: Chữ ký ({index} trên {count})
+      title-timestamp: Dấu thời gian ({index} trên {count})
+      note-trust: Công cụ này kiểm tra rằng nội dung đã ký không bị thay đổi và chữ ký được tạo bằng chứng chỉ hiển thị. Công cụ không kiểm tra xem tổ chức cấp chứng chỉ có đáng tin cậy hay không, hoặc chứng chỉ có bị thu hồi hay không.
   json-minify:
     title: Giảm kích thước JSON
     description: Giảm kích thước và nén JSON của bạn bằng cách loại bỏ khoảng trắng
@@ -5909,6 +5913,29 @@ tools:
       tv-show-details: Chi tiết chương trình truyền hình
   pdf-signature-details:
     text:
+      status-valid: Chữ ký hợp lệ
+      status-valid-details: Nội dung đã ký không bị thay đổi kể từ khi được ký.
+      status-changed: Nội dung đã bị thay đổi
+      status-changed-details: Nội dung của tệp không phải là nội dung đã được ký.
+      status-invalid: Chữ ký không hợp lệ
+      status-invalid-details: Chữ ký không được tạo bằng chứng chỉ đi kèm.
+      status-unknown: Không thể kiểm tra chữ ký
+      status-unknown-details: "{error}"
+      certificate-not-valid: Chứng chỉ đã hết hạn hoặc chưa có hiệu lực vào ngày ký.
+      signed-by: Người ký
+      timestamp-authority: Tổ chức cấp dấu thời gian
+      date: Ngày
+      date-from-signer: Ngày, theo người ký
+      date-confirmed-by: Ngày được xác nhận bởi
+      invalid-timestamp: Dấu thời gian của chữ ký này không hợp lệ
+      reason: Lý do
+      location: Địa điểm
+      contact: Liên hệ
+      algorithm: Thuật toán
+      signed-part: Phần được ký
+      whole-file: Toàn bộ tệp
+      added-later: Tệp tại thời điểm được ký. {size} được thêm vào sau đó, điều này là bình thường khi có thêm chữ ký, dấu thời gian hoặc dữ liệu xác thực tiếp theo
+      serial-number: Số sê-ri
       view-pem-cert: Xem chứng chỉ PEM
       certificate-index-1: Giấy chứng nhận {0}
       pem-certificate: Chứng chỉ PEM

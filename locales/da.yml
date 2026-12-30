@@ -1430,6 +1430,10 @@ tools:
     texts:
       title-drag-and-drop-a-pdf-file-here-or-click-to-select-a-file: Træk og slip en PDF-fil hertil, eller klik for at vælge en fil
       tag-no-signatures-found-in-the-provided-file: Ingen signaturer fundet i den angivne fil.
+      message-cannot-read-file: Denne fil kunne ikke læses.
+      title-signature: Signatur ({index} af {count})
+      title-timestamp: Tidsstempel ({index} af {count})
+      note-trust: Dette værktøj kontrollerer, at det underskrevne indhold er uændret, og at signaturen er lavet med det viste certifikat. Det kontrollerer ikke, om den myndighed, der har udstedt certifikatet, er til at stole på, eller om certifikatet er blevet tilbagekaldt.
   json-minify:
     title: JSON minificering
     description: Minificer og komprimer din JSON ved at fjerne unødvendige mellemrum.
@@ -5865,6 +5869,29 @@ tools:
       tv-show-details: Detaljer om tv-programmet
   pdf-signature-details:
     text:
+      status-valid: Signaturen er gyldig
+      status-valid-details: Det underskrevne indhold er ikke blevet ændret, siden det blev underskrevet.
+      status-changed: Indholdet er blevet ændret
+      status-changed-details: Filens indhold er ikke det, der blev underskrevet.
+      status-invalid: Signaturen er ikke gyldig
+      status-invalid-details: Signaturen er ikke lavet med det certifikat, den leveres med.
+      status-unknown: Signaturen kunne ikke kontrolleres
+      status-unknown-details: "{error}"
+      certificate-not-valid: Certifikatet var udløbet, eller endnu ikke gyldigt, på datoen for signaturen.
+      signed-by: Underskrevet af
+      timestamp-authority: Tidsstemplingsmyndighed
+      date: Dato
+      date-from-signer: Dato ifølge underskriveren
+      date-confirmed-by: Dato bekræftet af
+      invalid-timestamp: Tidsstemplet for denne signatur er ikke gyldigt
+      reason: Årsag
+      location: Sted
+      contact: Kontakt
+      algorithm: Algoritme
+      signed-part: Underskrevet del
+      whole-file: Hele filen
+      added-later: Filen, som den var, da den blev underskrevet. {size} blev tilføjet senere, hvilket er normalt, når der følger flere signaturer, tidsstempler eller valideringsdata
+      serial-number: Serienummer
       view-pem-cert: Se PEM-certifikat
       certificate-index-1: Certifikat {0}
       pem-certificate: PEM-certifikat

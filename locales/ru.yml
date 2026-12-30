@@ -1507,6 +1507,10 @@ tools:
     texts:
       title-drag-and-drop-a-pdf-file-here-or-click-to-select-a-file: Перетащите PDF-файл сюда или щелкните, чтобы выбрать файл.
       tag-no-signatures-found-in-the-provided-file: В предоставленном файле подписи не найдены.
+      message-cannot-read-file: Не удалось прочитать этот файл.
+      title-signature: Подпись ({index} из {count})
+      title-timestamp: Метка времени ({index} из {count})
+      note-trust: Этот инструмент проверяет, что подписанное содержимое не изменено и что подпись создана с помощью показанного сертификата. Он не проверяет, можно ли доверять центру, выдавшему сертификат, и не был ли сертификат отозван.
   json-minify:
     title: Минимизация JSON
     description: Минимизируйте и сжимайте ваш JSON, удаляя ненужные пробелы.
@@ -6331,6 +6335,29 @@ tools:
       tv-show-details: Подробности телешоу
   pdf-signature-details:
     text:
+      status-valid: Подпись действительна
+      status-valid-details: Подписанное содержимое не менялось с момента подписания.
+      status-changed: Содержимое было изменено
+      status-changed-details: Содержимое файла отличается от того, что было подписано.
+      status-invalid: Подпись недействительна
+      status-invalid-details: Подпись создана не с помощью приложенного к ней сертификата.
+      status-unknown: Не удалось проверить подпись
+      status-unknown-details: "{error}"
+      certificate-not-valid: На дату подписания срок действия сертификата уже истек или еще не начался.
+      signed-by: Кем подписано
+      timestamp-authority: Центр меток времени
+      date: Дата
+      date-from-signer: Дата по данным подписавшего
+      date-confirmed-by: Кем подтверждена дата
+      invalid-timestamp: Метка времени этой подписи недействительна
+      reason: Причина
+      location: Место
+      contact: Контакты
+      algorithm: Алгоритм
+      signed-part: Подписанная часть
+      whole-file: Весь файл
+      added-later: "Файл в том виде, в каком он был подписан. Позже добавлено {size}: это нормально, если далее следуют другие подписи, метки времени или данные для проверки"
+      serial-number: Серийный номер
       view-pem-cert: Посмотреть сертификат PEM
       certificate-index-1: Сертификат {0}
       pem-certificate: сертификат ПЕМ

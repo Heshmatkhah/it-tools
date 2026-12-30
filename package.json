@@ -320,7 +320,6 @@
     "parse-torrent": "^11.0.24",
     "paseto-ts": "^2.0.8",
     "path2d-polyfill": "^3.2.2",
-    "pdf-signature-reader": "^1.4.3",
     "pdfjs-dist": "^4.10.38",
     "picomatch": "^4.0.7",
     "pinia": "^4.1.1",

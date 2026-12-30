@@ -1512,6 +1512,10 @@ tools:
     texts:
       title-drag-and-drop-a-pdf-file-here-or-click-to-select-a-file: Tarraing agus scaoil comhad PDF anseo, nó cliceáil chun comhad a roghnú
       tag-no-signatures-found-in-the-provided-file: Ní bhfuarthas aon síniú sa chomhad a cuireadh ar fáil.
+      message-cannot-read-file: Níorbh fhéidir an comhad seo a léamh.
+      title-signature: Síniú ({index} as {count})
+      title-timestamp: Stampa ama ({index} as {count})
+      note-trust: Seiceálann an uirlis seo nár athraíodh an t-ábhar sínithe, agus gur leis an teastas a thaispeántar a rinneadh an síniú. Ní sheiceálann sí an bhfuil an t-údarás a d'eisigh an teastas iontaofa, ná ar cúlghaireadh an teastas.
   json-sort-master:
     title: Máistir sórtála JSON
     description: Sórtáil do JSON de réir eochracha agus luachanna.
@@ -6420,6 +6424,29 @@ tools:
       tv-show-details: Sonraí faoi chlár teilifíse
   pdf-signature-details:
     text:
+      status-valid: Tá an síniú bailí
+      status-valid-details: Níor athraíodh an t-ábhar sínithe ó síníodh é.
+      status-changed: Athraíodh an t-ábhar
+      status-changed-details: Ní hionann ábhar an chomhaid agus an t-ábhar a síníodh.
+      status-invalid: Níl an síniú bailí
+      status-invalid-details: Ní leis an teastas atá ag gabháil leis a rinneadh an síniú.
+      status-unknown: Níorbh fhéidir an síniú a sheiceáil
+      status-unknown-details: "{error}"
+      certificate-not-valid: Bhí an teastas imithe in éag, nó ní raibh sé bailí fós, ar dháta an tsínithe.
+      signed-by: Sínithe ag
+      timestamp-authority: Údarás stampála ama
+      date: Dáta
+      date-from-signer: Dáta, de réir an tsínitheora
+      date-confirmed-by: Dáta deimhnithe ag
+      invalid-timestamp: Níl stampa ama an tsínithe seo bailí
+      reason: Fáth
+      location: Áit
+      contact: Teagmháil
+      algorithm: Algartam
+      signed-part: An chuid sínithe
+      whole-file: An comhad iomlán
+      added-later: An comhad mar a bhí nuair a síníodh é. Cuireadh {size} leis níos déanaí, rud atá gnách nuair a leanann tuilleadh sínithe, stampaí ama nó sonraí bailíochtaithe é
+      serial-number: Sraithuimhir
       view-pem-cert: Féach ar theastas PEM
       certificate-index-1: Teastas {0}
       pem-certificate: Teastas PEM

@@ -1023,6 +1023,10 @@ tools:
     texts:
       title-drag-and-drop-a-pdf-file-here-or-click-to-select-a-file: Przeciągnij i upuść plik PDF tutaj lub kliknij, aby wybrać plik
       tag-no-signatures-found-in-the-provided-file: W dostarczonym pliku nie znaleziono żadnych podpisów.
+      message-cannot-read-file: Nie udało się odczytać tego pliku.
+      title-signature: Podpis ({index} z {count})
+      title-timestamp: Znacznik czasu ({index} z {count})
+      note-trust: To narzędzie sprawdza, czy podpisana treść nie została zmieniona i czy podpis złożono przy użyciu pokazanego certyfikatu. Nie sprawdza, czy wystawca certyfikatu jest godny zaufania ani czy certyfikat został unieważniony.
   json-sort-master:
     title: Główny sortownik JSON
     description: Posortuj JSON według kluczy i wartości.
@@ -5495,6 +5499,29 @@ tools:
       tv-show-details: Szczegóły programu telewizyjnego
   pdf-signature-details:
     text:
+      status-valid: Podpis jest prawidłowy
+      status-valid-details: Podpisana treść nie została zmieniona od chwili podpisania.
+      status-changed: Treść została zmieniona
+      status-changed-details: Treść pliku nie jest tą, która została podpisana.
+      status-invalid: Podpis jest nieprawidłowy
+      status-invalid-details: Podpisu nie złożono przy użyciu dołączonego do niego certyfikatu.
+      status-unknown: Nie udało się sprawdzić podpisu
+      status-unknown-details: "{error}"
+      certificate-not-valid: "W dniu złożenia podpisu certyfikat był nieważny: już wygasł albo jeszcze nie obowiązywał."
+      signed-by: Podpisane przez
+      timestamp-authority: Urząd znacznika czasu
+      date: Data
+      date-from-signer: Data według podpisującego
+      date-confirmed-by: Data potwierdzona przez
+      invalid-timestamp: Znacznik czasu tego podpisu jest nieprawidłowy
+      reason: Powód
+      location: Miejsce
+      contact: Kontakt
+      algorithm: Algorytm
+      signed-part: Podpisana część
+      whole-file: Cały plik
+      added-later: Plik w postaci z chwili podpisania. Później dodano {size}, co jest normalne, gdy następują kolejne podpisy, znaczniki czasu lub dane walidacyjne
+      serial-number: Numer seryjny
       view-pem-cert: Wyświetl certyfikat PEM
       certificate-index-1: Certyfikat {0}
       pem-certificate: Certyfikat PEM

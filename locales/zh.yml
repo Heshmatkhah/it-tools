@@ -950,6 +950,10 @@ tools:
     texts:
       title-drag-and-drop-a-pdf-file-here-or-click-to-select-a-file: 将 PDF 文件拖放到此处，或点击选择文件
       tag-no-signatures-found-in-the-provided-file: 提供的文件中未找到签名。
+      message-cannot-read-file: 无法读取此文件。
+      title-signature: 签名（第 {index} 个，共 {count} 个）
+      title-timestamp: 时间戳（第 {index} 个，共 {count} 个）
+      note-trust: 此工具检查已签名的内容是否未被更改，以及签名是否由所显示的证书生成。它不检查颁发证书的机构是否可信，也不检查证书是否已被吊销。
   json-sort-master:
     title: JSON 排序大师
     description: 按键和值对 JSON 进行排序。
@@ -5283,6 +5287,29 @@ tools:
       tv-show-details: 电视节目详情
   pdf-signature-details:
     text:
+      status-valid: 签名有效
+      status-valid-details: 已签名的内容自签名后未被更改。
+      status-changed: 内容已被更改
+      status-changed-details: 文件的内容与签名时的内容不一致。
+      status-invalid: 签名无效
+      status-invalid-details: 签名不是由其附带的证书生成的。
+      status-unknown: 无法检查签名
+      status-unknown-details: "{error}"
+      certificate-not-valid: 在签名日期，证书已过期或尚未生效。
+      signed-by: 签名者
+      timestamp-authority: 时间戳机构
+      date: 日期
+      date-from-signer: 日期（由签名者提供）
+      date-confirmed-by: 日期确认方
+      invalid-timestamp: 此签名的时间戳无效
+      reason: 原因
+      location: 位置
+      contact: 联系方式
+      algorithm: 算法
+      signed-part: 签名覆盖范围
+      whole-file: 整个文件
+      added-later: 签名时的文件。之后又添加了 {size}，如果后续还有其他签名、时间戳或验证数据，这是正常现象
+      serial-number: 序列号
       view-pem-cert: 查看 PEM 证书
       certificate-index-1: 证书 {0}
       pem-certificate: PEM 证书

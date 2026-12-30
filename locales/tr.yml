@@ -1256,6 +1256,10 @@ tools:
         Bir PDF dosyasını buraya sürükleyip bırakın veya bir dosya seçmek için
         tıklayın
       tag-no-signatures-found-in-the-provided-file: Sağlanan dosyada imza bulunamadı.
+      message-cannot-read-file: Bu dosya okunamadı.
+      title-signature: İmza ({index} / {count})
+      title-timestamp: Zaman damgası ({index} / {count})
+      note-trust: Bu araç, imzalanan içeriğin değişmediğini ve imzanın gösterilen sertifikayla atıldığını denetler. Sertifikayı veren kuruluşun güvenilir olup olmadığını veya sertifikanın iptal edilip edilmediğini denetlemez.
   json-sort-master:
     title: JSON sıralama ustası
     description: JSON'unuzu anahtarlara ve değerlere göre sıralayın.
@@ -5747,6 +5751,29 @@ tools:
       tv-show-details: TV şovu detayları
   pdf-signature-details:
     text:
+      status-valid: İmza geçerli
+      status-valid-details: İmzalanan içerik, imzalandığından beri değiştirilmedi.
+      status-changed: İçerik değiştirilmiş
+      status-changed-details: Dosyanın içeriği, imzalanan içerik değil.
+      status-invalid: İmza geçerli değil
+      status-invalid-details: İmza, beraberindeki sertifikayla atılmamış.
+      status-unknown: İmza denetlenemedi
+      status-unknown-details: "{error}"
+      certificate-not-valid: İmza tarihinde sertifikanın süresi dolmuştu veya sertifika henüz geçerli değildi.
+      signed-by: İmzalayan
+      timestamp-authority: Zaman damgası otoritesi
+      date: Tarih
+      date-from-signer: İmzalayana göre tarih
+      date-confirmed-by: Tarihi onaylayan
+      invalid-timestamp: Bu imzanın zaman damgası geçerli değil
+      reason: Neden
+      location: Yer
+      contact: İletişim
+      algorithm: Algoritma
+      signed-part: İmzalanan kısım
+      whole-file: Dosyanın tamamı
+      added-later: Dosyanın imzalandığı andaki hâli. Sonradan {size} eklendi; ardından başka imzalar, zaman damgaları veya doğrulama verileri geldiğinde bu normaldir
+      serial-number: Seri numarası
       view-pem-cert: PEM sertifikasını görüntüle
       certificate-index-1: Sertifika {0}
       pem-certificate: PEM sertifikası

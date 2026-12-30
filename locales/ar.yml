@@ -1517,6 +1517,10 @@ tools:
     texts:
       title-drag-and-drop-a-pdf-file-here-or-click-to-select-a-file: اسحب وأفلِت ملف PDF هنا، أو انقر لتحديد ملف
       tag-no-signatures-found-in-the-provided-file: لم يتم العثور على أي توقيعات في الملف المقدم.
+      message-cannot-read-file: تعذّرت قراءة هذا الملف.
+      title-signature: التوقيع ({index} من {count})
+      title-timestamp: الطابع الزمني ({index} من {count})
+      note-trust: تتحقق هذه الأداة من أن المحتوى الموقَّع لم يتغير، ومن أن التوقيع أُنشئ بالشهادة المعروضة. ولا تتحقق مما إذا كانت الجهة التي أصدرت الشهادة موثوقة، أو ما إذا كانت الشهادة قد أُلغيت.
   json-sort-master:
     title: أداة ترتيب JSON
     description: ترتيب JSON حسب القيم أو المفاتيح .
@@ -5847,6 +5851,29 @@ tools:
       tv-show-details: تفاصيل البرنامج التلفزيوني
   pdf-signature-details:
     text:
+      status-valid: التوقيع صالح
+      status-valid-details: لم يتغير المحتوى الموقَّع منذ توقيعه.
+      status-changed: تم تغيير المحتوى
+      status-changed-details: محتوى الملف ليس هو المحتوى الذي تم توقيعه.
+      status-invalid: التوقيع غير صالح
+      status-invalid-details: لم يُنشأ التوقيع بالشهادة المرفقة به.
+      status-unknown: تعذّر التحقق من التوقيع
+      status-unknown-details: "{error}"
+      certificate-not-valid: كانت الشهادة منتهية الصلاحية، أو لم تصبح سارية بعد، في تاريخ التوقيع.
+      signed-by: وقّعه
+      timestamp-authority: سلطة الطابع الزمني
+      date: التاريخ
+      date-from-signer: التاريخ، وفقًا للموقِّع
+      date-confirmed-by: أكّد التاريخ
+      invalid-timestamp: الطابع الزمني لهذا التوقيع غير صالح
+      reason: السبب
+      location: الموقع
+      contact: جهة الاتصال
+      algorithm: الخوارزمية
+      signed-part: الجزء الموقَّع
+      whole-file: الملف بالكامل
+      added-later: الملف كما كان عند توقيعه. أُضيف {size} لاحقًا، وهذا طبيعي عندما تليه توقيعات أو طوابع زمنية أو بيانات تحقق أخرى
+      serial-number: الرقم التسلسلي
       view-pem-cert: عرض شهادة PEM
       certificate-index-1: شهادة {0}
       pem-certificate: شهادة PEM

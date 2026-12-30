@@ -43,12 +43,6 @@ declare module 'unicode-emoji-json' {
   export default emoji;
 }
 
-declare module 'pdf-signature-reader' {
-  const verifySignature: (pdf: ArrayBuffer) => { signatures: SignatureInfo[] };
-
-  export default verifySignature;
-}
-
 declare module 'units-converter' {
   interface ITo {
     to(unit: string): { value: number };

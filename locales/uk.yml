@@ -1488,6 +1488,10 @@ tools:
     texts:
       title-drag-and-drop-a-pdf-file-here-or-click-to-select-a-file: Перетягніть PDF-файл сюди або клацніть, щоб вибрати файл
       tag-no-signatures-found-in-the-provided-file: У наданому файлі не знайдено підписів.
+      message-cannot-read-file: Не вдалося прочитати цей файл.
+      title-signature: Підпис ({index} з {count})
+      title-timestamp: Позначка часу ({index} з {count})
+      note-trust: Цей інструмент перевіряє, що підписаний вміст не змінено і що підпис створено за допомогою показаного сертифіката. Він не перевіряє, чи можна довіряти центру, який видав сертифікат, і чи не було сертифікат відкликано.
   json-minify:
     title: Мінімізація JSON
     description: Мінімізуйте та стискайте ваш JSON, видаляючи непотрібні пробіли.
@@ -6301,6 +6305,29 @@ tools:
       tv-show-details: Деталі телешоу
   pdf-signature-details:
     text:
+      status-valid: Підпис дійсний
+      status-valid-details: Підписаний вміст не змінювався з моменту підписання.
+      status-changed: Вміст було змінено
+      status-changed-details: Вміст файлу відрізняється від того, що було підписано.
+      status-invalid: Підпис недійсний
+      status-invalid-details: Підпис створено не за допомогою доданого до нього сертифіката.
+      status-unknown: Не вдалося перевірити підпис
+      status-unknown-details: "{error}"
+      certificate-not-valid: На дату підписання термін дії сертифіката вже закінчився або ще не почався.
+      signed-by: Ким підписано
+      timestamp-authority: Центр позначок часу
+      date: Дата
+      date-from-signer: Дата за даними підписувача
+      date-confirmed-by: Ким підтверджено дату
+      invalid-timestamp: Позначка часу цього підпису недійсна
+      reason: Причина
+      location: Місце
+      contact: Контакти
+      algorithm: Алгоритм
+      signed-part: Підписана частина
+      whole-file: Увесь файл
+      added-later: "Файл у тому вигляді, у якому його було підписано. Пізніше додано {size}: це нормально, якщо далі йдуть інші підписи, позначки часу або дані для перевірки"
+      serial-number: Серійний номер
       view-pem-cert: Переглянути сертифікат PEM
       certificate-index-1: Сертифікат {0}
       pem-certificate: Сертифікат PEM
