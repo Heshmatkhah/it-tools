@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./svg-previewer.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/PictureInPicture')),
   createdAt: new Date('2025-12-14'),
-  category: 'Images',
+  category: 'Images & video',
 });

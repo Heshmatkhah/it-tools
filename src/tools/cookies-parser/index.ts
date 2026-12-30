@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./cookies-parser.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Cookie')),
   createdAt: new Date('2025-05-01'),
-  category: 'Forensic',
+  category: 'Digital forensics',
 });

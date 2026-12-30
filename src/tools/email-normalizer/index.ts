@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./email-normalizer.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Mail')),
   createdAt: new Date('2024-08-15'),
-  category: 'Converters',
+  category: 'Format & encoding converters',
 });

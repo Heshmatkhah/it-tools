@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./rsa-ecdsa-signing.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Lock')),
   createdAt: new Date('2024-05-01'),
-  category: 'Crypto',
+  category: 'Encryption & hashing',
 });

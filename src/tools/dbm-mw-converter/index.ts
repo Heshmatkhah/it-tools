@@ -9,5 +9,6 @@ export const tool = defineTool({
   component: () => import('./dbm-mw-converter.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/DeviceAudioTape')),
   createdAt: new Date('2025-10-03'),
-  category: 'Converters',
+  category: 'Unit converters',
+  formerCategory: 'Converters',
 });

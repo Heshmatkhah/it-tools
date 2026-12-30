@@ -10,5 +10,6 @@ export const tool = defineTool({
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Devices')),
   createdAt: new Date('2023-04-06'),
   npmPackages: ['oui-data'],
-  category: 'Network',
+  category: 'IP & subnets',
+  formerCategory: 'Network',
 });

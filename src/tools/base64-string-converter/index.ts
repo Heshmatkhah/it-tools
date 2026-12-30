@@ -10,5 +10,5 @@ export const tool = defineTool({
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/FileDigit')),
   redirectFrom: ['/file-to-base64', '/base64-converter'],
   npmPackages: ['js-base64'],
-  category: 'Converters',
+  category: 'Format & encoding converters',
 });

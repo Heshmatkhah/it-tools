@@ -9,5 +9,6 @@ export const tool = defineTool({
   component: () => import('./curl-generator.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Download')),
   createdAt: new Date('2025-04-21'),
-  category: 'Network',
+  category: 'Development',
+  formerCategory: 'Network',
 });

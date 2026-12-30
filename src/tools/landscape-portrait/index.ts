@@ -10,5 +10,5 @@ export const tool = defineTool({
   component: () => import('./landscape-portrait.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/ArrowsShuffle')),
   createdAt: new Date('2026-12-26'),
-  category: 'Images',
+  category: 'Images & video',
 });

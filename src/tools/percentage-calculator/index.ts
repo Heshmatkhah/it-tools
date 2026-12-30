@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./percentage-calculator.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Percentage')),
   createdAt: new Date('2023-06-18'),
-  category: 'Measurement',
+  category: 'Calculators',
 });

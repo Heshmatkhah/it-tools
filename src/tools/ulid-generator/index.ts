@@ -21,5 +21,6 @@ export const tool = defineTool({
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/SortDescendingNumbers')),
   createdAt: new Date('2023-09-11'),
   npmPackages: ['ulid'],
-  category: 'Converters',
+  category: 'Generators',
+  formerCategory: 'Converters',
 });

@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./heic-converter.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Photo')),
   createdAt: new Date('2024-04-28'),
-  category: 'Images',
+  category: 'Images & video',
 });

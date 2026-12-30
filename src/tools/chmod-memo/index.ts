@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./chmod-memo.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/FileInvoice')),
   createdAt: new Date('2025-11-11'),
-  category: 'Cheatsheets',
+  category: 'Cheat sheets',
 });

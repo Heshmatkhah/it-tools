@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./speed-converter.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Speedboat')),
   createdAt: new Date('2026-01-30'),
-  category: 'Physics',
+  category: 'Unit converters',
 });

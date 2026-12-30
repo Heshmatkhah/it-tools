@@ -9,5 +9,6 @@ export const tool = defineTool({
   component: () => import('./x-vr-spamcause-decoder.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/RecordMail')),
   createdAt: new Date('2024-08-15'),
-  category: 'Network',
+  category: 'DNS & email',
+  formerCategory: 'Network',
 });

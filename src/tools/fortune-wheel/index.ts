@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./fortune-wheel.vue'),
   icon: defineAsyncComponent(() => import('@tabler/icons-vue/dist/esm/icons/IconWheel.mjs')),
   createdAt: new Date('2025-02-24'),
-  category: 'Gaming',
+  category: 'Random pickers',
 });

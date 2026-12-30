@@ -9,6 +9,6 @@ export const tool = defineTool({
   component: () => import('./ocr-image.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Scan')),
   createdAt: new Date('2024-03-09'),
-  category: 'Images',
+  category: 'Images & video',
   externAccessDescription: t('tools.ocr-image.externalAccess'),
 });

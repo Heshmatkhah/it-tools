@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./floating-point-number-converter.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/ArrowsLeftRight')),
   createdAt: new Date('2024-10-12'),
-  category: 'Forensic',
+  category: 'Digital forensics',
 });

@@ -5,9 +5,9 @@ export const tool = defineTool({
   name: t('tools.bash-memo.title'),
   path: '/bash-memo',
   description: t('tools.bash-memo.description'),
-  keywords: ['bash', 'shell'],
+  keywords: ['cheatsheet', 'bash', 'shell'],
   component: () => import('./bash-memo.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Command')),
   createdAt: new Date('2025-05-08'),
-  category: 'Cheatsheets',
+  category: 'Cheat sheets',
 });

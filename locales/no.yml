@@ -176,10 +176,30 @@ tools:
     physics: Fysikk
     cheatsheets: Jukseark
     forensic: Rettsmedisin
-    finance: Finansiere
+    finance: Finans
     default: Misligholde
     toml: TOML
     automation: Automasjon
+    ai-tools: KI-verktøy
+    calculators: Kalkulatorer
+    cheat-sheets: Jukseark
+    connection-tests: Tilkoblingstester
+    date-time: Dato og tid
+    device-tests: Maskinvaretester
+    digital-forensics: Digital etterforskning
+    dns-email: DNS og e-post
+    docker-kubernetes: Docker og Kubernetes
+    encryption-hashing: Kryptering og hashing
+    format-encoding-converters: Format- og kodingskonverterere
+    health-sport: Helse og sport
+    images-video: Bilder og video
+    industrial-automation: Industriell automasjon
+    ip-subnets: IP og subnett
+    linux-system: Linux og system
+    qr-barcodes: QR og strekkoder
+    random-pickers: Tilfeldige valg
+    unit-converters: Enhetskonverterere
+    validators-lookup: Validering og oppslag
   password-strength-analyser:
     title: Analyseverktøy for passordstyrke
     description: Oppdag styrken av passordet ditt med dette kun-klient-maskin
@@ -426,7 +446,8 @@ tools:
       hashed-in-elapsed-period: Hashet i {elapsedPeriod}
       compared-in-elapsed-period: Sammenlignet i {elapsedPeriod}
   crontab-generator:
-    title: Crontab-generator
+    title: Forklaring av Cron-uttrykk
+    formerTitle: Crontab-generator
     description: Verifiser og generer crontab og få den mennesklig leselige
       beskrivelsen av cron timeplanen.
     texts:
@@ -8454,7 +8475,8 @@ tools:
       label-encoding: Koding
       button-generate: Generer ny nøkkel
   short-urls-expander:
-    title: Utvider for korte URL-er
+    title: Utvider for korte lenker
+    formerTitle: Utvider for korte URL-er
     description: Utvid korte nettadresser for å målrette mot fullstendige nettadresser
     texts:
       label-short-urls-to-expand: "Korte nettadresser for utvidelse:"

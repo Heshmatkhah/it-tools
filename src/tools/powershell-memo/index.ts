@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./powershell-memo.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Command')),
   createdAt: new Date('2026-05-11'),
-  category: 'Cheatsheets',
+  category: 'Cheat sheets',
 });

@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./sensitive-data-masker.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/ShieldLock')),
   createdAt: new Date('2024-06-16'),
-  category: 'Forensic',
+  category: 'Digital forensics',
 });

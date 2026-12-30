@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./docker-pangolin-labels.vue'),
   icon: defineAsyncComponent(() => import('@vicons/material/es/NetworkCheckSharp')),
   createdAt: new Date('2026-02-08'),
-  category: 'Docker',
+  category: 'Docker & Kubernetes',
 });

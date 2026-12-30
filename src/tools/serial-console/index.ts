@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./serial-console.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/DeviceAnalytics')),
   createdAt: new Date('2025-11-11'),
-  category: 'Forensic',
+  category: 'Digital forensics',
 });

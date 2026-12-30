@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./age-crypto.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/EyeOff')),
   createdAt: new Date('2025-05-08'),
-  category: 'Crypto',
+  category: 'Encryption & hashing',
 });

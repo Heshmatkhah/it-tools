@@ -9,5 +9,6 @@ export const tool = defineTool({
   component: () => import('./ip-include-exclude.vue'),
   icon: defineAsyncComponent(() => import('@vicons/material/es/UnfoldMoreOutlined')),
   createdAt: new Date('2024-08-15'),
-  category: 'Network',
+  category: 'IP & subnets',
+  formerCategory: 'Network',
 });

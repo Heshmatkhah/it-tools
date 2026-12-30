@@ -10,7 +10,8 @@ export const tool = defineTool({
   component: () => import('./explainshell.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Terminal2')),
   createdAt: new Date('2026-01-30'),
-  category: 'Data',
+  category: 'Linux & system',
+  formerCategory: 'Data',
   externAccessDescription: t('tools.explainshell.externalAccess'),
   requiresInternet: (settings) => !getToolsSettingString(settings, 'explainchain', 'url'),
 });

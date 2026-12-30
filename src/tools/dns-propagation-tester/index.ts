@@ -9,7 +9,8 @@ export const tool = defineTool({
   component: () => import('./dns-propagation-tester.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/World')),
   createdAt: new Date('2026-05-11'),
-  category: 'Forensic',
+  category: 'DNS & email',
+  formerCategory: 'Forensic',
   externAccessDescription: t('tools.dns-propagation-tester.externalAccess'),
   requiresInternet: true,
 });

@@ -8,5 +8,6 @@ export const tool = defineTool({
   keywords: ['mic', 'microphone', 'test', 'check', 'troubleshoot', 'sound'],
   component: () => import('./mic-tester.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Microphone')),
-  category: 'Network',
+  category: 'Device tests',
+  formerCategory: 'Network',
 });

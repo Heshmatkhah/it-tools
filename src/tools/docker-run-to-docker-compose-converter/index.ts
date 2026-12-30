@@ -8,5 +8,5 @@ export const tool = defineTool({
   keywords: ['docker', 'run', 'compose', 'yaml', 'yml', 'convert', 'deamon'],
   component: () => import('./docker-run-to-docker-compose-converter.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/BrandDocker')),
-  category: 'Docker',
+  category: 'Docker & Kubernetes',
 });

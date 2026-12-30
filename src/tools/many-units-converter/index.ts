@@ -30,5 +30,6 @@ export const tool = defineTool({
   component: () => import('./many-units-converter.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Calculator')),
   createdAt: new Date('2024-08-15'),
-  category: 'Converters',
+  category: 'Unit converters',
+  formerCategory: 'Converters',
 });

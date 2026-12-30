@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./regex-memo.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/BrandJavascript')),
   createdAt: new Date('2024-09-20'),
-  category: 'Cheatsheets',
+  category: 'Cheat sheets',
 });

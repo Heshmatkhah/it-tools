@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./gif-to-mp4.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/VideoPlus')),
   createdAt: new Date('2026-03-15'),
-  category: 'Images',
+  category: 'Images & video',
 });

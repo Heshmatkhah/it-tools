@@ -25,5 +25,5 @@ export const tool = defineTool({
   component: () => import('./crc-calculator.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/EyeOff')),
   createdAt: new Date('2024-05-11'),
-  category: 'Crypto',
+  category: 'Encryption & hashing',
 });

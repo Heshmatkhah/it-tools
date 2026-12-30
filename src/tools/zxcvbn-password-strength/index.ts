@@ -10,5 +10,6 @@ export const tool = defineTool({
   component: () => import('./zxcvbn-password-strength.vue'),
   icon: PasswordIcon,
   createdAt: new Date('2025-08-15'),
-  category: 'Network',
+  category: 'Encryption & hashing',
+  formerCategory: 'Network',
 });

@@ -9,5 +9,6 @@ export const tool = defineTool({
   component: () => import('./url-builder.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/WorldUpload')),
   createdAt: new Date('2026-07-04'),
-  category: 'Forensic',
+  category: 'Web',
+  formerCategory: 'Forensic',
 });

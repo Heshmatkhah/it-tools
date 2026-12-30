@@ -9,5 +9,6 @@ export const tool = defineTool({
   component: () => import('./dmarc-report-analyzer.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/World')),
   createdAt: new Date('2025-03-09'),
-  category: 'Forensic',
+  category: 'DNS & email',
+  formerCategory: 'Forensic',
 });

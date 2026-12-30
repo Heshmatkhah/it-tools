@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./sed-memo.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/FileText')),
   createdAt: new Date('2025-08-17'),
-  category: 'Cheatsheets',
+  category: 'Cheat sheets',
 });

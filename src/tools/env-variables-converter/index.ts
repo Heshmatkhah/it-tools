@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./env-variables-converter.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Terminal')),
   createdAt: new Date('2024-08-15'),
-  category: 'Converters',
+  category: 'Format & encoding converters',
 });

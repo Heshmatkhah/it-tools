@@ -178,6 +178,26 @@ tools:
     finance: Finance
     default: Défaut
     toml: TOML
+    ai-tools: Outils d'IA
+    calculators: Calculatrices
+    cheat-sheets: Aides-mémoires
+    connection-tests: Tests de connexion
+    date-time: Date et heure
+    device-tests: Tests de périphériques
+    digital-forensics: Investigation numérique
+    dns-email: DNS et e-mail
+    docker-kubernetes: Docker et Kubernetes
+    encryption-hashing: Chiffrement et hachage
+    format-encoding-converters: Convertisseurs de format et d'encodage
+    health-sport: Santé et sport
+    images-video: Images et vidéo
+    industrial-automation: Automatisation industrielle
+    ip-subnets: IP et sous-réseaux
+    linux-system: Linux et système
+    qr-barcodes: QR et codes-barres
+    random-pickers: Tirages au sort
+    unit-converters: Convertisseurs d'unités
+    validators-lookup: Validation et recherche
   current-loop-4-20ma-converter:
     title: Convertisseur 4-20 mA
     description: Convertir un courant 4-20 mA (ou 0-20 mA) en valeur physique et
@@ -1227,7 +1247,8 @@ tools:
       tag-example: "Exemple :"
       tag-meaning: "Signification :"
       tag-symbol: "Symbole :"
-    title: Générateur de crontab
+    title: Explication d'expressions Cron
+    formerTitle: Générateur de crontab
   csr-generator:
     description: Générateur de demandes de signature de certificat (format PEM)
     texts:
@@ -8861,7 +8882,8 @@ tools:
       label-encoding: Encodage
       button-generate: Générer une nouvelle clé
   short-urls-expander:
-    title: Extension d'URL courtes
+    title: Extension de liens courts
+    formerTitle: Extension d'URL courtes
     description: Développer les URL courtes pour obtenir des URL complètes
     texts:
       label-short-urls-to-expand: "URL courtes à développer :"

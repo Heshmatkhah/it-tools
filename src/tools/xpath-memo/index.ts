@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./xpath-memo.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Brackets')),
   createdAt: new Date('2024-08-15'),
-  category: 'Cheatsheets',
+  category: 'Cheat sheets',
 });

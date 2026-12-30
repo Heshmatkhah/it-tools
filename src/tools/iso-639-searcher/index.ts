@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./iso-639-searcher.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Language')),
   createdAt: new Date('2026-02-21'),
-  category: 'Data',
+  category: 'Validators & lookup',
 });

@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./illuminance-converter.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Sun')),
   createdAt: new Date('2025-02-09'),
-  category: 'Physics',
+  category: 'Unit converters',
 });

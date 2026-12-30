@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./csr-generator.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/ArrowsShuffle')),
   createdAt: new Date('2024-02-25'),
-  category: 'Crypto',
+  category: 'Encryption & hashing',
 });

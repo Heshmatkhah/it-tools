@@ -9,5 +9,6 @@ export const tool = defineTool({
   component: () => import('./ufw-generator.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Firetruck')),
   createdAt: new Date('2026-03-07'),
-  category: 'Network',
+  category: 'Linux & system',
+  formerCategory: 'Network',
 });

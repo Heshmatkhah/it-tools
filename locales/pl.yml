@@ -170,12 +170,32 @@ tools:
     converters: Konwertery
     barcodes: Kody kreskowe
     physics: Fizyka
-    cheatsheets: ściągawki
+    cheatsheets: Ściągawki
     forensic: Sądowy
     finance: Finanse
     default: Domyślny
     toml: TOML
     automation: Automatyzacja
+    ai-tools: Narzędzia AI
+    calculators: Kalkulatory
+    cheat-sheets: Ściągawki
+    connection-tests: Testy połączeń
+    date-time: Data i godzina
+    device-tests: Testy urządzeń
+    digital-forensics: Informatyka śledcza
+    dns-email: DNS i e-mail
+    docker-kubernetes: Docker i Kubernetes
+    encryption-hashing: Szyfrowanie i haszowanie
+    format-encoding-converters: Konwertery formatów i kodowania
+    health-sport: Zdrowie i sport
+    images-video: Obrazy i wideo
+    industrial-automation: Automatyka przemysłowa
+    ip-subnets: IP i podsieci
+    linux-system: Linux i system
+    qr-barcodes: Kody QR i kreskowe
+    random-pickers: Losowanie
+    unit-converters: Konwertery jednostek
+    validators-lookup: Walidacja i wyszukiwanie
   token-generator:
     title: Generator tokenów
     description: "Generuje losowy ciąg znaków z wybranych przez Ciebie znaków:
@@ -371,7 +391,8 @@ tools:
       hashed-in-elapsed-period: Zhashowano w okresie {elapsedPeriod}
       compared-in-elapsed-period: Porównanie w okresie {elapsedPeriod}
   crontab-generator:
-    title: Generator Crontab
+    title: Objaśnianie wyrażeń cron
+    formerTitle: Generator Crontab
     description: Sprawdź poprawność i wygeneruj plik crontab oraz pobierz czytelny
       dla człowieka opis harmonogramu cron.
     texts:
@@ -8518,7 +8539,8 @@ tools:
       label-encoding: Kodowanie
       button-generate: Wygeneruj nowy klucz
   short-urls-expander:
-    title: Rozszerzacz krótkich adresów URL
+    title: Rozwijanie krótkich linków
+    formerTitle: Rozszerzacz krótkich adresów URL
     description: Rozszerz krótkie adresy URL, aby kierować je do pełnych adresów URL
     texts:
       label-short-urls-to-expand: "Krótkie adresy URL do rozwinięcia:"

@@ -6,6 +6,7 @@ export const tool = defineTool({
   path: '/git-memo',
   description: t('tools.git-memo.description'),
   keywords: [
+    'cheatsheet',
     'git',
     'push',
     'force',
@@ -24,5 +25,5 @@ export const tool = defineTool({
   ],
   component: () => import('./git-memo.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/BrandGit')),
-  category: 'Cheatsheets',
+  category: 'Cheat sheets',
 });

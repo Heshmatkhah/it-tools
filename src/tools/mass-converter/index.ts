@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./mass-converter.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Atom')),
   createdAt: new Date('2024-08-15'),
-  category: 'Physics',
+  category: 'Unit converters',
 });

@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./charset-detector.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/FileText')),
   createdAt: new Date('2025-03-09'),
-  category: 'Forensic',
+  category: 'Digital forensics',
 });

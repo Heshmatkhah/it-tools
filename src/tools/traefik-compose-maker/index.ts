@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./traefik-compose-maker.vue'),
   icon: defineAsyncComponent(() => import('@vicons/material/es/NetworkCheckSharp')),
   createdAt: new Date('2024-03-30'),
-  category: 'Docker',
+  category: 'Docker & Kubernetes',
 });

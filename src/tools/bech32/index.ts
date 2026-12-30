@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./bech32.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/ZoomMoney')),
   createdAt: new Date('2026-02-21'),
-  category: 'Crypto',
+  category: 'Encryption & hashing',
 });

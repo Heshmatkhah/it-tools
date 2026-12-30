@@ -114,16 +114,36 @@ tools:
     datetime: 날짜시간
     gaming: 노름
     images: 이미지
-    generators: 발전기
+    generators: 생성기
     converters: 변환기
     barcodes: 바코드
     physics: 물리학
     cheatsheets: 치트시트
     forensic: 법의학
-    finance: 재원
+    finance: 금융
     default: 기본
     toml: 톰
     automation: 오토메이션
+    ai-tools: AI 도구
+    calculators: 계산기
+    cheat-sheets: 치트시트
+    connection-tests: 연결 테스트
+    date-time: 날짜 및 시간
+    device-tests: 장치 테스트
+    digital-forensics: 디지털 포렌식
+    dns-email: DNS 및 이메일
+    docker-kubernetes: Docker 및 Kubernetes
+    encryption-hashing: 암호화 및 해싱
+    format-encoding-converters: 형식 및 인코딩 변환기
+    health-sport: 건강 및 스포츠
+    images-video: 이미지 및 동영상
+    industrial-automation: 산업 자동화
+    ip-subnets: IP 및 서브넷
+    linux-system: Linux 및 시스템
+    qr-barcodes: QR 및 바코드
+    random-pickers: 무작위 추첨
+    unit-converters: 단위 변환기
+    validators-lookup: 검증 및 조회
   password-strength-analyser:
     title: 비밀번호 강도 분석기
     description: 클라이언트 사이드에서만 동작하는 비밀번호 강도 분석 및 해킹 예상 시간 추정 도구입니다.
@@ -362,7 +382,8 @@ tools:
       hashed-in-elapsed-period: "{elapsedPeriod}에 해시됨"
       compared-in-elapsed-period: "{elapsedPeriod}에 비교됨"
   crontab-generator:
-    title: Crontab 생성기
+    title: 크론 표현식 설명기
+    formerTitle: Crontab 생성기
     description: 크론탭을 검증·생성하고 스케줄을 사람이 읽기 쉬운 설명으로 제공합니다.
     texts:
       meaning-any-value: 모든 값
@@ -8058,7 +8079,8 @@ tools:
       label-encoding: 인코딩
       button-generate: 새 키 생성
   short-urls-expander:
-    title: 짧은 URL 확장기
+    title: 짧은 링크 확장기
+    formerTitle: 짧은 URL 확장기
     description: 짧은 URL을 확장하여 전체 URL을 타겟팅합니다.
     texts:
       label-short-urls-to-expand: "확장할 수 있는 짧은 URL:"

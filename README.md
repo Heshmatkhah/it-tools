@@ -150,7 +150,7 @@ You can filter available tools by mounting `tools-filter.json` in `/usr/share/ng
 }
 ```
 
-Category matches on category (English) names ; Tools matches on tools path/url.
+Category matches on the English names of the groups in the menu (for example `Encryption & hashing`). The names from before the menu was reorganized (for example `Crypto` or `Network`) still match the tools that were in these groups. Tools matches on tools path/url.
 
 See [docker-tools-filter-and-home-content](https://github.com/sharevb/it-tools/tree/chore/all-my-stuffs/docker-tools-filter-and-home-content)
 

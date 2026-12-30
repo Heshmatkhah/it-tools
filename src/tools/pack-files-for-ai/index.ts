@@ -9,5 +9,6 @@ export const tool = defineTool({
   component: () => import('./pack-files-for-ai.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/BatteryCharging')),
   createdAt: new Date('2025-08-23'),
-  category: 'Text',
+  category: 'AI tools',
+  formerCategory: 'Text',
 });

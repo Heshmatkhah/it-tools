@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./qr-contact-info-generator.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Qrcode')),
   createdAt: new Date('2025-03-09'),
-  category: 'Barcodes',
+  category: 'QR & barcodes',
 });

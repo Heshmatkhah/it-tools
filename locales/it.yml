@@ -358,7 +358,8 @@ tools:
       hashed-in-elapsed-period: Hash calcolato in {elapsedPeriod}
       compared-in-elapsed-period: Confrontato in {elapsedPeriod}
   crontab-generator:
-    title: Generatore di crontab
+    title: Spiegazione di espressioni Cron
+    formerTitle: Generatore di crontab
     description: Convalida e genera crontab e ottieni la descrizione in linguaggio
       leggibile della pianificazione cron.
     texts:
@@ -5565,6 +5566,26 @@ tools:
     default: Predefinito
     toml: TOML
     automation: Automazione
+    ai-tools: Strumenti IA
+    calculators: Calcolatrici
+    cheat-sheets: Cheatsheet
+    connection-tests: Test di connessione
+    date-time: Data e ora
+    device-tests: Test dei dispositivi
+    digital-forensics: Informatica forense
+    dns-email: DNS ed e-mail
+    docker-kubernetes: Docker e Kubernetes
+    encryption-hashing: Crittografia e hash
+    format-encoding-converters: Convertitori di formato e codifica
+    health-sport: Salute e sport
+    images-video: Immagini e video
+    industrial-automation: Automazione industriale
+    ip-subnets: IP e sottoreti
+    linux-system: Linux e sistema
+    qr-barcodes: QR e codici a barre
+    random-pickers: Estrazioni casuali
+    unit-converters: Convertitori di unità
+    validators-lookup: Convalida e ricerca
   websocket-tester:
     title: Tester Websocket
     description: Consente di testare le connessioni WebSocket
@@ -8627,7 +8648,8 @@ tools:
       label-encoding: Codifica
       button-generate: Genera una nuova chiave
   short-urls-expander:
-    title: Espansore di URL brevi
+    title: Espansore di link brevi
+    formerTitle: Espansore di URL brevi
     description: Espandi gli url brevi negli url completi di destinazione
     texts:
       label-short-urls-to-expand: "URL brevi da espandere:"

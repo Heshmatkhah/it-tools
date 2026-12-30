@@ -9,6 +9,6 @@ export const tool = defineTool({
   component: () => import('./docker-image-downloader.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/FileDownload')),
   createdAt: new Date('2026-01-18'),
-  category: 'Docker',
+  category: 'Docker & Kubernetes',
   externAccessDescription: t('tools.docker-image-downloader.externalAccess'),
 });

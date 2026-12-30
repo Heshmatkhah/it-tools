@@ -172,7 +172,8 @@ tools:
       stop: توقف
       reset: بازنشانی
   password-generator:
-    title: تولید گذرواژه
+    title: ساخت گذرواژه
+    formerTitle: تولید گذرواژه
     description: تولید گذرواژه‌های تصادفی و امن به‌صورت محلی، با مجموعه نویسه و طول دلخواه.
     uppercase: حروف بزرگ (ABC...)
     lowercase: حروف کوچک (abc...)
@@ -192,9 +193,10 @@ tools:
     copy: کپی
     refresh: تولید گذرواژه‌های جدید
     copied: گذرواژه در کلیپ‌بورد کپی شد
-    linkToPassphraseGenerator: گذرواژه‌ای می‌خواهید که به خاطر سپردنش آسان باشد؟ ابزار تولید عبارت عبور را امتحان کنید
+    linkToPassphraseGenerator: گذرواژه‌ای می‌خواهید که به خاطر سپردنش آسان باشد؟ ابزار ساخت عبارت عبور را امتحان کنید
   token-generator:
-    title: تولید توکن
+    title: ساخت توکن
+    formerTitle: تولید توکن
     description: "تولید رشته تصادفی با نویسه‌های دلخواه: حروف بزرگ یا کوچک، اعداد و/یا نمادها."
     uppercase: حروف بزرگ (ABC...)
     lowercase: حروف کوچک (abc...)
@@ -251,7 +253,8 @@ tools:
       tag-const-billamount-ref: const billAmount = ref
       tag-: "%"
   svg-placeholder-generator:
-    title: تولید تصویر جای‌نگهدار SVG
+    title: ساخت تصویر جای‌نگهدار SVG
+    formerTitle: تولید تصویر جای‌نگهدار SVG
     description: تولید تصاویر SVG برای استفاده به‌عنوان جای‌نگهدار در برنامه‌های شما.
     texts:
       label-width-in-px: عرض (px)
@@ -343,7 +346,8 @@ tools:
       hashed-in-elapsed-period: در {elapsedPeriod} هش شد
       compared-in-elapsed-period: در {elapsedPeriod} مقایسه شد
   crontab-generator:
-    title: تولید crontab
+    title: توضیح عبارت Cron
+    formerTitle: تولید crontab
     description: اعتبارسنجی و تولید crontab و دریافت توضیح خوانای زمان‌بندی cron.
     texts:
       meaning-any-value: هر مقدار
@@ -441,6 +445,7 @@ tools:
       tag-add-a-measure: افزودن اندازه‌گیری
   git-memo:
     title: راهنمای سریع Git
+    menuTitle: Git
     description: Git یک نرم‌افزار مدیریت نسخه غیرمتمرکز است. با این راهنمای سریع، به رایج‌ترین فرمان‌های git دسترسی سریع خواهید داشت.
   slugify-string:
     title: تبدیل رشته به slug
@@ -476,7 +481,8 @@ tools:
       title-error-while-decrypting: خطا هنگام رمزگشایی
       label-your-decrypted-text: "متن رمزگشایی‌شده شما:"
   random-port-generator:
-    title: تولید پورت تصادفی
+    title: ساخت پورت تصادفی
+    formerTitle: تولید پورت تصادفی
     description: تولید شماره پورت تصادفی خارج از بازه پورت‌های «شناخته‌شده» (0-1023).
     texts:
       text-port-copied-to-the-clipboard: پورت در کلیپ‌بورد کپی شد
@@ -515,7 +521,8 @@ tools:
       tag-min-arabic-to-roman-value: = MIN_ARABIC_TO_ROMAN && value
       tag-copy: کپی
   hmac-generator:
-    title: تولید HMAC
+    title: ساخت HMAC
+    formerTitle: تولید HMAC
     description: محاسبه کد احراز اصالت پیام مبتنی بر هش (HMAC) با یک کلید محرمانه و تابع هش دلخواه شما.
     texts:
       label-plain-text: متن ساده
@@ -538,7 +545,8 @@ tools:
       label-hmac-of-your-text: HMAC متن شما
       tag-copy-hmac: کپی HMAC
   bip39-generator:
-    title: تولید عبارت عبور BIP39
+    title: ساخت عبارت عبور BIP39
+    formerTitle: تولید عبارت عبور BIP39
     description: تولید عبارت عبور BIP39 از یک عبارت یادآور موجود یا تصادفی، یا دریافت عبارت یادآور از عبارت عبور.
     texts:
       message-entropy-length-should-be-16-32-and-be-a-multiple-of-4: طول آنتروپی باید >= 16 و <= 32 و مضربی از 4 باشد
@@ -725,7 +733,8 @@ tools:
       input-placeholder-paste-your-js-object-here: شیء JS خود را اینجا جای‌گذاری کنید...
       output-label-json-from-your-javascript-object: JSON حاصل از شیء JavaScript شما
   numeronym-generator:
-    title: تولید عددواژه (numeronym)
+    title: ساخت عددواژه (numeronym)
+    formerTitle: تولید عددواژه (numeronym)
     description: عددواژه (numeronym) واژه‌ای است که در آن از عدد برای ساختن کوته‌نوشت استفاده می‌شود. برای نمونه، «i18n» عددواژه «internationalization» است که در آن 18 تعداد حروف میان نخستین i و آخرین n واژه را نشان می‌دهد.
     texts:
       placeholder-enter-a-word-e-g-internationalization: یک واژه وارد کنید، مثلاً 'internationalization'
@@ -828,7 +837,8 @@ tools:
       input-placeholder-paste-your-toml-here: TOML خود را اینجا جای‌گذاری کنید...
       output-label-json-from-your-toml: JSON حاصل از TOML شما
   lorem-ipsum-generator:
-    title: تولید لورم ایپسوم
+    title: ساخت لورم ایپسوم
+    formerTitle: تولید لورم ایپسوم
     description: لورم ایپسوم متنی جای‌نگهدار است که معمولاً برای نمایش شکل ظاهری یک سند یا قلم، بدون تکیه بر محتوای معنادار، به کار می‌رود
     texts:
       text-lorem-ipsum-copied-to-the-clipboard: لورم ایپسوم در کلیپ‌بورد کپی شد
@@ -843,7 +853,8 @@ tools:
       tag-refresh: تازه‌سازی
       tag-print-ie-use-a-pdf-printer-to-get-a-pdf-file: چاپ (برای دریافت فایل PDF از چاپگر PDF استفاده کنید)
   qrcode-generator:
-    title: تولید کد QR
+    title: ساخت کد QR
+    formerTitle: تولید کد QR
     description: تولید و دانلود کد QR برای یک URL (یا متن ساده) با رنگ پس‌زمینه و پیش‌زمینه دلخواه.
     error-resistance: "مقاومت در برابر خطا:"
     background-color: "رنگ پس‌زمینه:"
@@ -853,7 +864,8 @@ tools:
     button:
       download: دانلود کد QR
   wifi-qrcode-generator:
-    title: تولید کد QR وای‌فای
+    title: ساخت کد QR وای‌فای
+    formerTitle: تولید کد QR وای‌فای
     description: تولید و دانلود کد QR برای اتصال سریع به شبکه‌های WiFi.
   xml-formatter:
     title: قالب‌بندی XML
@@ -872,7 +884,8 @@ tools:
     title: مبدل دما
     description: تبدیل درجه‌های دما میان Kelvin، Celsius، Fahrenheit، Rankine، Delisle، Newton، Réaumur و Rømer.
   rsa-key-pair-generator:
-    title: تولید جفت کلید RSA
+    title: ساخت جفت کلید RSA
+    formerTitle: تولید جفت کلید RSA
     description: تولید یک جفت کلید خصوصی و عمومی RSA تصادفی و جدید با قالب pem.
     texts:
       label-pem: PEM
@@ -959,10 +972,12 @@ tools:
       tag-previous-block: بلوک قبلی
       tag-next-block: بلوک بعدی
   og-meta-generator:
-    title: تولید متای Open Graph
+    title: ساخت متای Open Graph
+    formerTitle: تولید متای Open Graph
     description: تولید تگ‌های متای HTML برای Open Graph و شبکه‌های اجتماعی وب‌سایت شما.
   ipv6-ula-generator:
-    title: تولید IPv6 ULA
+    title: ساخت IPv6 ULA
+    formerTitle: تولید IPv6 ULA
     description: نشانی‌های IP محلی و غیرقابل مسیریابی شبکه خود را مطابق RFC4193 تولید کنید.
     texts:
       text-method: "این ابزار از نخستین روش پیشنهادی IETF استفاده می‌کند: ترکیب زمان فعلی و نشانی MAC با sha1 هش می‌شود و 40 بیت پایینی آن برای تولید ULA تصادفی شما به کار می‌رود."
@@ -1064,7 +1079,8 @@ tools:
       input-placeholder-paste-your-text-here: متن خود را اینجا جای‌گذاری کنید...
       output-label-json-string-conversion-of-your-input: رشته JSON حاصل از ورودی شما
   ulid-generator:
-    title: تولید ULID
+    title: ساخت ULID
+    formerTitle: تولید ULID
     description: تولید شناسه یکتای جهانی تصادفی با قابلیت مرتب‌سازی الفبایی (ULID).
     texts:
       label-raw: خام
@@ -1099,7 +1115,8 @@ tools:
       output-label-json-from-your-yaml: JSON حاصل از YAML شما
       label-nestify-a-b-c-to-nested-objects: تودرتو کردن ('a.b.c' به اشیای تودرتو)
   uuid-generator:
-    title: تولید UUID
+    title: ساخت UUID
+    formerTitle: تولید UUID
     description: شناسه یکتای جهانی (UUID) عددی 128 بیتی است که برای شناسایی اطلاعات در سیستم‌های رایانه‌ای به کار می‌رود. تعداد UUIDهای ممکن 16^32 است، یعنی 2^128 یا حدود 3.4x10^38 (که عدد بسیار بزرگی است!).
     texts:
       message-invalid-uuid: UUID نامعتبر است
@@ -1117,7 +1134,8 @@ tools:
       uppercase: حروف بزرگ
       no-hyphen: بدون خط تیره
   nanoid-generator:
-    title: تولید NanoID
+    title: ساخت NanoID
+    formerTitle: تولید NanoID
     description: تولید شناسه‌های تصادفی، یکتا و مناسب URL برای برنامه‌های شما.
     uppercase: حروف بزرگ
     lowercase: حروف کوچک
@@ -1241,7 +1259,8 @@ tools:
       tag-word-wrap: شکستن خودکار خط‌ها؟
       tag-ignore-whitespaces: نادیده گرفتن فاصله‌های انتهای خط؟
   otp-generator:
-    title: تولید کد OTP
+    title: ساخت کد OTP
+    formerTitle: تولید کد OTP
     description: تولید و اعتبارسنجی OTP (گذرواژه یک‌بارمصرف) مبتنی بر زمان و مبتنی بر رویداد برای احراز هویت چندعاملی.
   url-encoder:
     title: کدگذاری/کدگشایی رشته‌های url
@@ -1471,7 +1490,8 @@ tools:
       tag-clear-ratio: پاک کردن نسبت
       tag-clear-all: پاک کردن همه
   barcode-generator:
-    title: تولید بارکد
+    title: ساخت بارکد
+    formerTitle: تولید بارکد
     description: تولید بارکد
     texts:
       label-text: "متن:"
@@ -1625,6 +1645,7 @@ tools:
       title-wheel: چرخه
   common-regex-memo:
     title: راهنمای سریع regexهای رایج
+    menuTitle: regexهای رایج
     description: راهنمای سریع الگوهای رایج regex
   countdown:
     title: شمارش معکوس
@@ -1658,7 +1679,8 @@ tools:
       tag-or: یا
       tag-an-error-occured-hashing-file: هنگام محاسبه هش فایل خطایی رخ داد.
   csr-generator:
-    title: تولید CSR
+    title: ساخت CSR
+    formerTitle: تولید CSR
     description: تولید درخواست امضای گواهی (قالب PEM)
     texts:
       message-common-name-domain-name-must-not-be-empty: نام مشترک/نام دامنه نباید خالی باشد
@@ -1695,6 +1717,7 @@ tools:
       label-output-prettified-css: "CSS قالب‌بندی‌شده خروجی:"
   css-selectors-memo:
     title: راهنمای سریع انتخابگرهای CSS
+    menuTitle: انتخابگرهای CSS
     description: راهنمای سریع نحو انتخابگرهای CSS
   css-xpath-converter:
     title: تبدیل CSS و XPath
@@ -1997,6 +2020,7 @@ tools:
       tag-validation-successful: اعتبارسنجی موفق بود!
   docker-memo:
     title: راهنمای سریع Docker
+    menuTitle: Docker
     description: راهنمای سریع فرمان‌های Docker
   docker-run-to-kubernetes:
     title: تبدیل Docker run به Kubernetes
@@ -2038,7 +2062,8 @@ tools:
       title-lines-errors: خطاهای خط‌ها
       tag-supports-comment-line-hh-mm-ss-fff-3d-1h-3s-p4dt12h20m20-3s: "موارد پشتیبانی‌شده: توضیح (# line)، HH:MM:SS.FFF، 3d 1h 3s...، P4DT12H20M20.3S.."
   ecdsa-key-pair-generator:
-    title: تولید جفت کلید ECDSA
+    title: ساخت جفت کلید ECDSA
+    formerTitle: تولید جفت کلید ECDSA
     description: تولید کلیدهای خصوصی و عمومی ECDSA تصادفی و جدید (با عبارت عبور یا بدون آن).
     texts:
       label-nistp256: nistp256
@@ -2063,7 +2088,8 @@ tools:
       tag-fingerprint: اثر انگشت
       tag-md5-fingerprint: اثر انگشت (MD5)
   ed25519-key-pair-generator:
-    title: تولید جفت کلید Ed25519
+    title: ساخت جفت کلید Ed25519
+    formerTitle: تولید جفت کلید Ed25519
     description: تولید کلیدهای خصوصی و عمومی Ed25519 تصادفی و جدید (با عبارت عبور یا بدون آن).
     texts:
       label-pem: PEM
@@ -2618,6 +2644,7 @@ tools:
       label-output-prettified-js: "خروجی JS قالب‌بندی‌شده:"
   jq-memo:
     title: راهنمای سریع jq
+    menuTitle: jq
     description: راهنمای سریع دستورهای jq
   jq-tester:
     title: آزمایش jq/JSONPath
@@ -2779,9 +2806,11 @@ tools:
       output-label-your-schema: Schema شما
   jsonpath-memo:
     title: راهنمای سریع نحو JSONPath
+    menuTitle: نحو JSONPath
     description: راهنمای سریع نحو JSONPath
   jwt-generator:
-    title: تولید JWT
+    title: ساخت JWT
+    formerTitle: تولید JWT
     description: تولید و ویرایش توکن JWT
     texts:
       message-invalid-json-string: رشته JSON نامعتبر است
@@ -2892,12 +2921,14 @@ tools:
       title-other-units-conversion-tools: ابزارهای دیگر تبدیل واحد
   markdown-cheatsheet:
     title: راهنمای سریع Markdown
+    menuTitle: Markdown
     description: راهنمای سریع Markdown
   markdown-editor:
     title: ویرایشگر Markdown
     description: ویرایشگر ساده Markdown
   markdown-toc-generator:
-    title: تولید فهرست مطالب Markdown
+    title: ساخت فهرست مطالب Markdown
+    formerTitle: تولید فهرست مطالب Markdown
     description: تولید فهرست مطالب (TOC) از یک فایل/محتوای Markdown
     texts:
       title-options: گزینه‌ها
@@ -3058,6 +3089,7 @@ tools:
     externalAccess: این ابزار IPv4/6 را با API سایت https://www.ipify.org/ دریافت و اطلاعات IP را از https://cdn.jsdelivr.net/npm/{'@'}iplookup/country-extra/ دانلود می‌کند
   nano-memo:
     title: راهنمای سریع Nano
+    menuTitle: Nano
     description: راهنمای سریع ویرایشگر Nano
   nginx-formatter:
     title: قالب‌بندی Nginx
@@ -3089,7 +3121,8 @@ tools:
       tag-ocr: OCR
     externalAccess: داده‌های زبانی OCR برای انگلیسی و چینی ساده‌شده همراه برنامه است. زبان‌های دیگر از https://cdn.jsdelivr.net (یا مخزن جایگزین تنظیم‌شده داده‌های زبانی) دانلود می‌شوند.
   option43-generator:
-    title: تولید Option43
+    title: ساخت Option43
+    formerTitle: تولید Option43
     description: تولید پیکربندی Option43 در DHCP برای Wifi
     texts:
       text-raw-values: "مقادیر خام:"
@@ -3156,7 +3189,8 @@ tools:
       json-content: محتوای JSON
       table-view: نمای جدولی
   passphrase-generator:
-    title: تولید عبارت عبور
+    title: ساخت عبارت عبور
+    formerTitle: تولید عبارت عبور
     description: تولید عبارت‌های عبور تصادفی و به‌خاطرسپردنی
     texts:
       text-passphrase-s-copied-to-clipboard: عبارت(های) عبور در کلیپ‌بورد کپی شد!
@@ -3176,8 +3210,8 @@ tools:
       label-min-passphrase-len: "حداقل طول عبارت عبور:"
       tag-passphrase: عبارت عبور
       tag-strength: قدرت
-      link-to-token-generator: برای تولید گذرواژه یا توکن از «تولید توکن» استفاده کنید
-      link-to-passphase-generator: برای تولید عبارت عبور از «تولید عبارت عبور» استفاده کنید
+      link-to-token-generator: برای تولید گذرواژه یا توکن از «ساخت توکن» استفاده کنید
+      link-to-passphase-generator: برای تولید عبارت عبور از «ساخت عبارت عبور» استفاده کنید
       very-weak: بسیار ضعیف
       weak: ضعیف
       fair: متوسط
@@ -3273,7 +3307,8 @@ tools:
       tag-signing-private-key-optional: کلید خصوصی امضا (اختیاری)
       tag-signing-public-key-optional: کلید عمومی امضا (اختیاری)
   pgp-key-pair-generator:
-    title: تولید کلید PGP
+    title: ساخت کلید PGP
+    formerTitle: تولید کلید PGP
     description: تولید کلیدهای خصوصی و عمومی تصادفی PGP (با عبارت عبور یا بدون آن).
   php-array-to-json:
     title: تبدیل آرایه PHP به JSON
@@ -3284,7 +3319,8 @@ tools:
       input-placeholder-paste-your-php-array-here: آرایه PHP خود را اینجا بچسبانید...
       output-label-json-version: نسخه JSON
   pin-code-generator:
-    title: تولید کد PIN
+    title: ساخت کد PIN
+    formerTitle: تولید کد PIN
     description: تولید کدهای PIN (رقمی) یکتا
     texts:
       label-number-of-digits: تعداد ارقام ({count})
@@ -3743,7 +3779,8 @@ tools:
       tag-see-mdn-for-more-info: برای اطلاعات بیشتر MDN را ببینید
       tag-test-searchable-url: آزمایش URL قابل جستجو
   utm-url-generator:
-    title: تولید URL با UTM
+    title: ساخت URL با UTM
+    formerTitle: تولید URL با UTM
     description: تولید یک URL با پارامترهای utm_
     texts:
       message-invalid-url-string: رشته URL نامعتبر است
@@ -3859,7 +3896,8 @@ tools:
       title-week-number-in-month-to-date: شماره هفته در ماه به تاریخ
       label-month: "ماه:"
   wpa-psk-generator:
-    title: تولید WPA PSK
+    title: ساخت WPA PSK
+    formerTitle: تولید WPA PSK
     description: تولید کلید پیش‌اشتراکی WPA برای تبدیل عبارت عبور و SSID به کلید خام ("raw") 256 بیتی
     texts:
       message-ssid-must-not-be-empty: SSID نباید خالی باشد.
@@ -3878,7 +3916,8 @@ tools:
       placeholder-your-x-vr-spamcause-header-value: مقدار سرآیند X-VR-SPAMCAUSE شما...
       label-decoded: کدگشایی‌شده
   x509-certificate-generator:
-    title: تولید گواهی X509
+    title: ساخت گواهی X509
+    formerTitle: تولید گواهی X509
     description: تولید یک گواهی SSL/x509 خودامضا
     texts:
       message-common-name-domain-name-must-not-be-empty: نام مشترک/نام دامنه نباید خالی باشد
@@ -3910,6 +3949,7 @@ tools:
       rsa-bits: "بیت‌های RSA:"
   xpath-memo:
     title: راهنمای سریع نحو XPath
+    menuTitle: نحو XPath
     description: راهنمای سریع نحو XPath
   xpath-tester:
     title: آزمایش XPath
@@ -3936,7 +3976,8 @@ tools:
     input-placeholder: URL ورودی Outlook SafeLink شما...
     output: "URL کدگشایی‌شده خروجی:"
   ascii-text-drawer:
-    title: تولید متن هنر ASCII
+    title: ساخت متن هنر ASCII
+    formerTitle: تولید متن هنر ASCII
     description: ساخت متن هنر ASCII با فونت‌ها و سبک‌های فراوان.
     text: "متن شما:"
     placeholder: متن شما برای رسم
@@ -3992,6 +4033,7 @@ tools:
       tag-print-ie-use-a-pdf-printer-to-get-a-pdf-file: چاپ (برای دریافت فایل PDF از چاپگر PDF استفاده کنید)
   regex-memo:
     title: راهنمای سریع Regex
+    menuTitle: Regex
     description: راهنمای سریع عبارت باقاعده (Regex) در Javascript
   age-crypto:
     title: رمزنگاری AGE
@@ -4056,9 +4098,11 @@ tools:
       tag-clear: پاک کردن
   bash-memo:
     title: راهنمای سریع Bash
+    menuTitle: Bash
     description: دستورهای رایج Bash
   bimi-dns-generator:
-    title: تولید BIMI DNS
+    title: ساخت BIMI DNS
+    formerTitle: تولید BIMI DNS
     description: تولید رکورد DNS TXT برای BIMI
     texts:
       title-bimi-dns-record-generator: تولید رکورد BIMI DNS
@@ -4083,7 +4127,8 @@ tools:
       label-bmi: "شاخص BMI:"
       label-category: "دسته:"
   citation-generator:
-    title: تولید ارجاع
+    title: ساخت ارجاع
+    formerTitle: تولید ارجاع
     description: تولید ارجاع به مقاله‌ها/کتاب‌ها در قالب MLA یا APA
     texts:
       message-fill-fields: لطفاً عنوان، ناشر، سال و نویسندگان را وارد کنید
@@ -4163,7 +4208,8 @@ tools:
       tag-convert: تبدیل
       label-xlsx: XLSX
   curl-generator:
-    title: تولید دستور Curl
+    title: ساخت دستور Curl
+    formerTitle: تولید دستور Curl
     description: تولید خط فرمان CURL
     texts:
       option-request-compressed-response: درخواست پاسخ فشرده
@@ -4201,7 +4247,8 @@ tools:
       tag-json-body: بدنه JSON
       tag-multipart-form-data: Multipart Form-Data
   data-faker:
-    title: تولید داده ساختگی
+    title: ساخت داده ساختگی
+    formerTitle: تولید داده ساختگی
     description: تولید داده ساختگی با استفاده از الگوی JSON
     texts:
       label-json: JSON
@@ -4240,7 +4287,8 @@ tools:
       tag-word: واژه
       tag-count: تعداد
   dkim-dns-generator:
-    title: تولید DKIM DNS
+    title: ساخت DKIM DNS
+    formerTitle: تولید DKIM DNS
     description: تولید رکورد DNS TXT برای DKIM
     texts:
       label-1024-bit-less-secure-but-faster: 1024 بیتی (امنیت کمتر، اما سریع‌تر)
@@ -4259,7 +4307,8 @@ tools:
       title-pem-rsa-private-key: کلید خصوصی RSA در قالب PEM
       tag-refresh-certificate: تازه‌سازی گواهی
   dmarc-dns-generator:
-    title: تولید DMARC DNS
+    title: ساخت DMARC DNS
+    formerTitle: تولید DMARC DNS
     description: تولید رکورد DNS TXT برای DMARC
     texts:
       label-none: هیچ‌کدام
@@ -4308,7 +4357,8 @@ tools:
       title-converted-data: داده تبدیل‌شده
       tag-convert: تبدیل
   firewalld-generator:
-    title: تولید خط فرمان firewalld
+    title: ساخت خط فرمان firewalld
+    formerTitle: تولید خط فرمان firewalld
     description: تولید دستورهای خط فرمان firewalld
     texts:
       label-service: سرویس
@@ -4352,7 +4402,8 @@ tools:
       spin-the-wheel: گردونه را بچرخانید!
       checkbox-remove-winner-after-spin: حذف برنده پس از چرخش
   fstab-generator:
-    title: تولید FStab
+    title: ساخت FStab
+    formerTitle: تولید FStab
     description: تولید سطر /etc/fstab
     texts:
       label-do-not-include-in-backups: در پشتیبان‌گیری گنجانده نشود
@@ -4376,9 +4427,11 @@ tools:
       title-generated-etc-fstab-line: سطر /etc/fstab تولیدشده
   git-semantic-commit-memo:
     title: راهنمای سریع کامیت معنایی Git
+    menuTitle: کامیت معنایی Git
     description: راهنمای سریع ثبت کامیت با پیشوندهای معنایی
   htaccess-generator:
-    title: تولید HTAccess
+    title: ساخت HTAccess
+    formerTitle: تولید HTAccess
     description: تولید فایل .htaccess
     texts:
       label-seconds: ثانیه
@@ -4438,7 +4491,8 @@ tools:
       label-your-html-to-minify-can-paste-from-clipboard: "HTML شما برای فشرده‌سازی (می‌توانید از کلیپ‌بورد جای‌گذاری کنید):"
       label-output-minified-html: "خروجی HTML فشرده‌شده:"
   iptables-generator:
-    title: تولید Iptables
+    title: ساخت Iptables
+    formerTitle: تولید Iptables
     description: تولید دستورهای iptables
     texts:
       label-accept: ACCEPT
@@ -4574,9 +4628,11 @@ tools:
       tag-make-all-properties-optional: اختیاری کردن همه ویژگی‌ها
   k8s-memo:
     title: راهنمای سریع K8s
+    menuTitle: K8s
     description: دستورهای کاربردی Kubernetes
   nginx-memo:
     title: راهنمای سریع Nginx
+    menuTitle: Nginx
     description: پیکربندی و دستورهای کاربردی Nginx
   paseto-encryption:
     title: Paseto/PASERK محلی
@@ -4664,7 +4720,7 @@ tools:
       label-total-pages: "تعداد کل صفحه‌ها:"
       tag-extract-text: استخراج متن
   pgp-keygen:
-    title: تولید کلید PGP
+    title: ساخت کلید PGP
     description: تولید کلیدهای خصوصی و عمومی تصادفی PGP (با عبارت عبور یا بدون آن).
     texts:
       message-invalid-bits: تعداد بیت‌ها باید در بازه 256 <= bits <= 16384 و مضربی از 8 باشد
@@ -4722,7 +4778,8 @@ tools:
       input-placeholder-paste-your-double-quoted-string-here: رشته با نقل قول جفتی خود را اینجا جای‌گذاری کنید...
       output-label-single-quoted-string: رشته با نقل قول تکی
   rsync-generator:
-    title: تولید Rsync
+    title: ساخت Rsync
+    formerTitle: تولید Rsync
     description: تولید دستور rsync
     texts:
       option-simulates-the-sync-without-making-changes: همگام‌سازی را بدون اعمال تغییرات شبیه‌سازی می‌کند
@@ -4785,7 +4842,8 @@ tools:
       title-your-escaped-string-in-target-language: رشته escape شده شما در زبان مقصد
       tag-single-linize: تبدیل به یک سطر
   tcpdump-generator:
-    title: تولید TCPDump
+    title: ساخت TCPDump
+    formerTitle: تولید TCPDump
     description: تولید دستور tcpdump
     texts:
       option-basic-packet-information: اطلاعات پایه بسته.
@@ -4895,6 +4953,7 @@ tools:
       title-generated-compose-entry: ورودی Compose تولیدشده
   vim-memo:
     title: راهنمای سریع VIM
+    menuTitle: VIM
     description: دستورهای ویرایشگر متن Vim
   date-time-converter:
     texts:
@@ -5100,7 +5159,8 @@ tools:
     text:
       invalid-safelinks-url-provided: URL واردشده SafeLinks نامعتبر است
   mac-address-generator:
-    title: تولید نشانی MAC
+    title: ساخت نشانی MAC
+    formerTitle: تولید نشانی MAC
     description: تعداد و پیشوند را وارد کنید. نشانی‌های MAC با حروف دلخواه شما (بزرگ یا کوچک) تولید می‌شوند
     texts:
       label-uppercase: حروف بزرگ
@@ -5198,7 +5258,7 @@ tools:
     datetime: تاریخ و زمان
     gaming: بازی
     images: تصاویر
-    generators: تولیدکننده‌ها
+    generators: سازنده‌ها
     converters: مبدل‌ها
     barcodes: بارکدها
     physics: فیزیک
@@ -5207,6 +5267,26 @@ tools:
     finance: مالی
     default: پیش‌فرض
     toml: TOML
+    ai-tools: ابزارهای هوش مصنوعی
+    calculators: ماشین‌حساب‌ها
+    cheat-sheets: راهنماهای سریع
+    connection-tests: آزمایش اتصال
+    date-time: تاریخ و زمان
+    device-tests: آزمایش دستگاه
+    digital-forensics: جرم‌یابی دیجیتال
+    dns-email: DNS و ایمیل
+    docker-kubernetes: Docker و Kubernetes
+    encryption-hashing: رمزنگاری و هش
+    format-encoding-converters: تبدیل قالب و کدگذاری
+    health-sport: سلامت و ورزش
+    images-video: تصویر و ویدیو
+    industrial-automation: اتوماسیون صنعتی
+    ip-subnets: IP و زیرشبکه
+    linux-system: لینوکس و سیستم
+    qr-barcodes: QR و بارکد
+    random-pickers: قرعه و تاس
+    unit-converters: تبدیل واحدها
+    validators-lookup: اعتبارسنجی و جستجو
   current-loop-4-20ma-converter:
     title: مبدل 4-20 mA
     description: تبدیل جریان 4-20 mA (یا 0-20 mA) به مقدار مهندسی و برعکس، همراه با عیب‌یابی حلقه بر پایه NAMUR NE 43.
@@ -5393,7 +5473,8 @@ tools:
         fixed-line: تلفن ثابت
         mobile: تلفن همراه
   ical-generator:
-    title: تولید ICAL
+    title: ساخت ICAL
+    formerTitle: تولید ICAL
     description: تولید فایل ICAL/ICS از اطلاعات رویداد
     texts:
       placeholder-generated-if-empty: در صورت خالی بودن تولید می‌شود
@@ -5461,7 +5542,8 @@ tools:
       book: کتاب
       article: مقاله
   qr-contact-info-generator:
-    title: تولید کد QR اطلاعات تماس
+    title: ساخت کد QR اطلاعات تماس
+    formerTitle: تولید کد QR اطلاعات تماس
     description: تولید و دانلود کد QR برای اطلاعات تماس (vCard) و سفارشی‌سازی رنگ پس‌زمینه و پیش‌زمینه.
     texts:
       label-full-name: نام کامل
@@ -5649,7 +5731,8 @@ tools:
       link-qr-code-open-embeddable-link: باز کردن پیوند قابل جاسازی
       label-qr-code-image-viewer: کد QR قابل جاسازی
   basic-auth-generator:
-    title: تولید Basic auth
+    title: ساخت Basic auth
+    formerTitle: تولید Basic auth
     description: تولید سرآیند basic auth با کدگذاری base64 از نام کاربری و گذرواژه.
     button:
       copy: کپی سرآیند
@@ -6014,7 +6097,8 @@ tools:
         hmac-using-sha-384: HMAC با SHA-384
         hmac-using-sha-256: HMAC با SHA-256
   htpasswd-generator:
-    title: تولید Htpasswd/htaccess
+    title: ساخت Htpasswd/htaccess
+    formerTitle: تولید Htpasswd/htaccess
     description: تولید نام کاربری/گذرواژه برای htpassword/htaccess
     texts:
       message-empty: نام کاربری و گذرواژه نباید خالی باشند
@@ -6409,7 +6493,8 @@ tools:
       try-again-with-repairjsonlabel: دوباره با «{0}» امتحان کنید
       repair-json: تعمیر JSON
   spf-dns-generator:
-    title: تولید رکورد SPF DNS
+    title: ساخت رکورد SPF DNS
+    formerTitle: تولید رکورد SPF DNS
     description: تولید رکورد TXT برای SPF DNS
     text:
       mechanisms: "سازوکارها:"
@@ -6768,7 +6853,8 @@ tools:
       tag-hexadecimal: شانزده‌شانزدهی
       tag-decimal: دهدهی
     copied: اعداد در کلیپ‌بورد کپی شدند!
-    title: تولید اعداد تصادفی
+    title: ساخت اعداد تصادفی
+    formerTitle: تولید اعداد تصادفی
     description: تولید اعداد تصادفی (دهدهی، هگزادسیمال). با تعیین نویسه‌های غیرمجاز می‌توانید اعداد را در مبناهای دیگر تولید کنید.
   charset-detector:
     title: تشخیص/کدگشایی مجموعه نویسه متن
@@ -6787,7 +6873,8 @@ tools:
       tag-lang: زبان
       tag-decode: کدگشایی
   django-secret-generator:
-    title: تولید کلید مخفی Django
+    title: ساخت کلید مخفی Django
+    formerTitle: تولید کلید مخفی Django
     description: تولید کلید مخفی برای Django
     texts:
       text-django-secret-key-copied-to-clipboard: کلید مخفی Django در کلیپ‌بورد کپی شد
@@ -6853,6 +6940,7 @@ tools:
     externalAccess: این ابزار IP واردشده را بررسی می‌کند و آن را از طریق https://cloudflare-dns.com/dns-query به DNSBL می‌فرستد
   docker-compose-memo:
     title: راهنمای سریع Docker Compose
+    menuTitle: Docker Compose
     description: راهنمای سریع قالب Docker Compose
   docker-inspect-to-docker-run:
     title: تبدیل Docker inspect به Docker run
@@ -6862,9 +6950,11 @@ tools:
       title-the-following-errors-occured: "خطاهای زیر رخ داد:"
   docker-swarm-memo:
     title: راهنمای سریع Docker SWARM
+    menuTitle: Docker SWARM
     description: راهنمای سریع حالت Docker Swarm
   dockerfile-memo:
     title: راهنمای سریع Dockerfile
+    menuTitle: Dockerfile
     description: راهنمای سریع نحو Dockerfile و ساخت ایمیج
   env-variables-converter:
     title: مبدل قالب متغیرهای محیطی
@@ -6875,7 +6965,8 @@ tools:
       label-output-type: "نوع خروجی:"
       title-output: خروجی
   favicon-generator:
-    title: تولید Favicon
+    title: ساخت Favicon
+    formerTitle: تولید Favicon
     description: تولید Favicon و سرآیند متناظر آن
     texts:
       title-favicon-pack-generator: تولید بسته Favicon
@@ -7031,7 +7122,8 @@ tools:
       compare-by-url: مقایسه با URL
       compare-by-upload: مقایسه با بارگذاری
   logrotate-generator:
-    title: تولید پیکربندی LogRotate برای Apache
+    title: ساخت پیکربندی LogRotate برای Apache
+    formerTitle: تولید پیکربندی LogRotate برای Apache
     description: تولید پیکربندی چرخش فایل‌های لاگ Apache
     texts:
       label-path: "مسیر:"
@@ -7104,7 +7196,8 @@ tools:
       postRotate: اسکریپتی که پس از چرخش هر فایل اجرا می‌شود.
       lastAction: اسکریپتی که پس از پایان چرخش اجرا می‌شود.
   mailto-generator:
-    title: تولید Mailto
+    title: ساخت Mailto
+    formerTitle: تولید Mailto
     description: "تولید href پیوند mailto:"
     texts:
       title-mailto-link-generator: تولید پیوند Mailto
@@ -7275,7 +7368,8 @@ tools:
       number-notation: عدد ← نمادگذاری
       notation-number: نمادگذاری ← عدد
   sed-command-generator:
-    title: تولید دستور Sed
+    title: ساخت دستور Sed
+    formerTitle: تولید دستور Sed
     description: تولید دستورهای sed در یونیکس
     texts:
       label-command-type: "نوع دستور:"
@@ -7306,6 +7400,7 @@ tools:
       tag-suppress-automatic-printing-n: جلوگیری از چاپ خودکار (-n)
   sed-memo:
     title: راهنمای سریع Sed
+    menuTitle: Sed
     description: راهنمای سریع دستور sed در یونیکس
   social-link-sharer:
     title: اشتراک‌گذاری پیوند در شبکه‌های اجتماعی
@@ -7331,7 +7426,8 @@ tools:
       tag-copy-all-links: 📋 کپی همه پیوندها
       tag-all-platforms: 🔗 همه پلتفرم‌ها
   sql-parameters:
-    title: تولید SQL با پارامتر
+    title: ساخت SQL با پارامتر
+    formerTitle: تولید SQL با پارامتر
     description: آماده‌سازی دستور SQL از روی یک پرس‌وجوی SQL پارامتری و پارامترهای آن
     texts:
       message-missing-named: مقدار پارامتر نام‌دار "{name}" وارد نشده است
@@ -7456,7 +7552,8 @@ tools:
       year: سال
       weekday: روز هفته
   wireguard-config-generator:
-    title: تولید پیکربندی Wireguard
+    title: ساخت پیکربندی Wireguard
+    formerTitle: تولید پیکربندی Wireguard
     description: تولید فایل‌های پیکربندی سرور و کلاینت‌های Wireguard
     texts:
       placeholder-put-your-input-configuration-here: پیکربندی ورودی خود را اینجا وارد کنید...
@@ -7572,6 +7669,7 @@ tools:
       tag-click-table-cells-above-to-freeze-unfreeze: (برای ثابت نگه داشتن یا آزاد کردن، روی خانه‌های جدول بالا کلیک کنید)
   zpool-memo:
     title: راهنمای سریع ZPool
+    menuTitle: ZPool
     description: دستورهای کاربردی و اطلاعات OpenZFS/ZPool
   zxcvbn-password-strength:
     title: قدرت گذرواژه با Zxcvbn
@@ -7652,7 +7750,8 @@ tools:
       texts:
         power-in-milliwatts-must-be-greater-than-0: توان بر حسب میلی‌وات باید بزرگ‌تر از 0 باشد
   diceware-generator:
-    title: تولید گذرواژه Diceware
+    title: ساخت گذرواژه Diceware
+    formerTitle: تولید گذرواژه Diceware
     description: تولید گذرواژه تصادفی با روش Diceware
     texts:
       label-english: انگلیسی
@@ -7801,9 +7900,11 @@ tools:
       title-bitmask: ماسک بیتی
   chmod-memo:
     title: راهنمای سریع دستور chmod
+    menuTitle: دستور chmod
     description: راهنمای سریع تغییر مجوزها در Linux
   css-gradient-generator:
-    title: تولید گرادیان CSS
+    title: ساخت گرادیان CSS
+    formerTitle: تولید گرادیان CSS
     description: تولید کد CSS گرادیان برای مجموعه‌ای از گام‌ها و رنگ‌ها
     texts:
       label-gradient-type: "نوع گرادیان:"
@@ -7903,7 +8004,8 @@ tools:
       texts:
         unsupported-format-or-invalid-content: قالب پشتیبانی‌نشده یا محتوای نامعتبر
   gitignore-generator:
-    title: تولید GitIgnore
+    title: ساخت GitIgnore
+    formerTitle: تولید GitIgnore
     description: تولید .gitignore برای مجموعه‌ای از قالب‌های آماده رایج
     texts:
       placeholder-select-templates-e-g-node-python-vue: قالب‌های آماده را انتخاب کنید (مثلاً node، python، vue)
@@ -8150,7 +8252,8 @@ tools:
       label-separators: جداکننده‌ها و علامت درصد عربی و فارسی (۱۲٬۳۴۵٫۶۷ به 12,345.67)
       label-styled-numbers: اعداد بالانویس، زیرنویس و دایره‌دار (x² به x2، ① به 1)
   secret-key-generator:
-    title: تولید کلید مخفی
+    title: ساخت کلید مخفی
+    formerTitle: تولید کلید مخفی
     description: تولید یک کلید مخفی تصادفی برای امضای نشست‌ها، توکن‌ها یا webhookها، با اندازه و کدگذاری مورد نیاز برنامه شما
     texts:
       label-size: اندازه کلید
@@ -8158,7 +8261,8 @@ tools:
       label-encoding: کدگذاری
       button-generate: تولید کلید جدید
   short-urls-expander:
-    title: گسترش URLهای کوتاه
+    title: گسترش پیوندهای کوتاه
+    formerTitle: گسترش URLهای کوتاه
     description: تبدیل URLهای کوتاه به URL کامل مقصد
     texts:
       label-short-urls-to-expand: "URLهای کوتاه برای گسترش:"
@@ -8229,7 +8333,8 @@ tools:
       error-oracle-password-double-quote: گذرواژه‌های Oracle نمی‌توانند شامل علامت نقل‌قول دوتایی (") باشند
       error-oracle-account-double-quote: نام حساب‌های Oracle نمی‌تواند شامل علامت نقل‌قول دوتایی (") باشد
   database-table-generator:
-    title: تولید جدول پایگاه داده
+    title: ساخت جدول پایگاه داده
+    formerTitle: تولید جدول پایگاه داده
     description: تولید دستور SQL CREATE TABLE برای پایگاه‌های داده رایج
     texts:
       label-mysql: MySQL
@@ -8252,7 +8357,8 @@ tools:
       tag-add-table: افزودن جدول
       tag-generate-sql: تولید SQL
   gitattributes-generator:
-    title: تولید Gitattributes
+    title: ساخت Gitattributes
+    formerTitle: تولید Gitattributes
     description: تولید .gitattributes از پیکربندی‌های رایج https://github.com/alexkaratarakis/gitattributes
     texts:
       label-gitattributes-templates: "قالب‌های آماده Gitattributes:"
@@ -8300,13 +8406,15 @@ tools:
       tag-enter-a-word-and-select-a-language-to-load-wiktionary: برای بارگیری Wiktionary یک واژه وارد کنید و یک زبان انتخاب کنید
     externalAccess: این ابزار تعریف واژه‌ها را در https://www.wiktionary.org/ (بر اساس زبان) داخل یک iframe جستجو می‌کند.
   ptr-dns-generator:
-    title: تولید PTR DNS
+    title: ساخت PTR DNS
+    formerTitle: تولید PTR DNS
     description: تولید رکوردهای PTR در DNS
     texts:
       label-ip-address-ipv4-or-ipv6: "نشانی IP (IPv4 یا IPv6):"
       placeholder-e-g-192-168-1-10-or-2001-db8-1: مثلاً 192.168.1.10 یا 2001:db8::1
   screen-memo:
     title: راهنمای سریع دستور Screen
+    menuTitle: دستور Screen
     description: راهنمای سریع دستور screen در Linux
   svg-previewer:
     title: پیش‌نمایش SVG
@@ -8322,6 +8430,7 @@ tools:
       tag-const-svgcontent-ref: const svgContent = ref
   tmux-memo:
     title: راهنمای سریع دستور Tmux
+    menuTitle: دستور Tmux
     description: راهنمای سریع دستور tmux در Linux
   trigo-viewer:
     title: نمایش منحنی مثلثاتی/معادله
@@ -8335,6 +8444,7 @@ tools:
       tag-reset-zoom: بازنشانی بزرگ‌نمایی
   zellij-memo:
     title: راهنمای سریع دستور Zellij
+    menuTitle: دستور Zellij
     description: راهنمای سریع دستور zellij در Linux
   dead-pixel:
     texts:
@@ -8534,6 +8644,7 @@ tools:
       title-output-text: متن خروجی
   rj45-memo:
     title: راهنمای سریع سیم‌کشی RJ45 Cat6
+    menuTitle: سیم‌کشی RJ45 Cat6
     description: راهنمای سریع و کامل سیم‌کشی RJ45 Cat6
     externalAccess: "null"
   rsvp-reader:
@@ -8999,7 +9110,8 @@ tools:
       text-to-encrypt-e-g-db-password: متن برای رمزنگاری (مثلاً گذرواژه پایگاه داده)
       encrypted-value-e-g-enc-or-raw-jasypt-string: مقدار رمزنگاری‌شده (مثلاً ENC(...)) یا رشته خام Jasypt
   k8s-rbac-generator:
-    title: تولید RBAC برای Kubernetes
+    title: ساخت RBAC برای Kubernetes
+    formerTitle: تولید RBAC برای Kubernetes
     description: تولید YAML سیاست RBAC برای k8s
     externalAccess: "null"
     texts:
@@ -9107,7 +9219,8 @@ tools:
       input-placeholder-put-your-shell-commands-to-linearize-here: دستورهای shell خود را برای تک‌سطری کردن اینجا وارد کنید...
       output-label-linearized-shell-commands: دستورهای shell تک‌سطری‌شده
   ufw-generator:
-    title: تولید دستور UFW
+    title: ساخت دستور UFW
+    formerTitle: تولید دستور UFW
     description: تولید خط فرمان‌های UFW
     externalAccess: "null"
     texts:
@@ -9143,7 +9256,8 @@ tools:
     description: ابزاری برای طراحی سریع شبکه‌ها و همکاری با دیگران روی آن طراحی. تمرکز آن بر سرعت بخشیدن به کار مدیران شبکه است، نه ریاضیات آموزشی زیرشبکه‌بندی.
     externalAccess: "null"
   zalgo:
-    title: تولید متن/بنر Zalgo
+    title: ساخت متن/بنر Zalgo
+    formerTitle: تولید متن/بنر Zalgo
     description: تولید متن Zalgo و پاک‌سازی متن‌های تولیدشده با Zalgo
     externalAccess: "null"
     texts:
@@ -9223,7 +9337,8 @@ tools:
       tag-download-pdf: دانلود PDF
       tag-failed: ناموفق
   shutdown-command-generator:
-    title: تولید دستور خاموش کردن
+    title: ساخت دستور خاموش کردن
+    formerTitle: تولید دستور خاموش کردن
     description: تولید دستور خاموش کردن برای سیستم‌عامل‌های مختلف
     externalAccess: "null"
     texts:
@@ -9538,7 +9653,8 @@ tools:
       tag-reverse-lookup: جستجوی معکوس
       tag-run-soa-axfr: اجرای SOA + AXFR
   dockerfile-label-generator:
-    title: تولید برچسب Dockerfile
+    title: ساخت برچسب Dockerfile
+    formerTitle: تولید برچسب Dockerfile
     description: ابزاری ساده برای تولید برچسب (label) برای Dockerfile.
     externalAccess: "null"
     texts:
@@ -9607,7 +9723,8 @@ tools:
       tag-check-hsts: بررسی HSTS
       tag-check-redirect: بررسی تغییر مسیر
   k6-script-generator:
-    title: تولید اسکریپت آزمایش بار K6
+    title: ساخت اسکریپت آزمایش بار K6
+    formerTitle: تولید اسکریپت آزمایش بار K6
     description: تولید اسکریپت‌های آزمایش بار k6 با پیش‌تنظیم‌های رایج
     externalAccess: "null"
     texts:
@@ -9664,7 +9781,8 @@ tools:
       label-your-markdown-to-preview: "Markdown شما برای پیش‌نمایش:"
       label-rendered-preview: "پیش‌نمایش:"
   markdown-table-generator:
-    title: تولید جدول Markdown
+    title: ساخت جدول Markdown
+    formerTitle: تولید جدول Markdown
     description: ساخت جدول‌های Markdown به سبک GitHub با ویرایشگر دیداری.
     externalAccess: "null"
     texts:
@@ -9743,6 +9861,7 @@ tools:
       tag-don-t-match-trailing-slashes-with-single-stars: اسلش پایانی با ستاره تکی تطبیق داده نشود
   powershell-memo:
     title: راهنمای سریع Powershell
+    menuTitle: Powershell
     description: Powershell یک زبان اسکریپت‌نویسی و پوسته خط فرمان قدرتمند برای مدیریت سیستم و خودکارسازی است. این ابزار مجموعه گسترده‌ای از cmdletها و قابلیت‌ها دارد که به کاربران امکان می‌دهد کارها را در سیستم‌های Windows به شکلی کارآمد مدیریت و خودکار کنند.
     externalAccess: "null"
   running-pace-calculator:
@@ -9885,7 +10004,8 @@ tools:
         random-tool: ابزار تصادفی
         tools: ابزارها
   restic-command-generator:
-    title: تولید دستور Restic
+    title: ساخت دستور Restic
+    formerTitle: تولید دستور Restic
     description: "تولید دستورهای restic CLI برای بازیابی یک مخزن Backrest یا restic ساده: یک اسنپ‌شات کامل، فقط بعضی فایل‌ها یا mount قابل مرور."
     texts:
       intro: "فقط تولید دستور: هیچ چیزی اینجا اجرا نمی‌شود و آنچه می‌نویسید از مرورگر شما خارج نمی‌شود. مخزن خود را مشخص کنید، آنچه را باید بازیابی شود انتخاب کنید و قطعه‌کد shell را کپی کنید."
@@ -10047,7 +10167,8 @@ tools:
       hint-backrest: "مخزن Backrest یک مخزن restic ساده است: اگر رابط وب از دست رفته باشد، URI و گذرواژه را از config.json بخوانید و با فایل اجرایی restic که Backrest از قبل دانلود کرده است با آن کار کنید."
   external-self-hosted-required: نیازمند سرویس بیرونی با میزبانی شخصی
   epc-qrcode-generator:
-    title: تولید QRCode برای EPC
+    title: ساخت QRCode برای EPC
+    formerTitle: تولید QRCode برای EPC
     description: تولید کد QR شورای پرداخت اروپا (EPC) برای آغاز انتقال اعتباری SEPA
     externalAccess: "null"
     texts:
@@ -10216,7 +10337,8 @@ tools:
     description: "پاک‌سازی خروجی ترمینال و Claude Code: حذف شماره سطرها، کدهای ANSI، کادرکشی، نشانه‌های فهرست، نشانه‌های diff و فاصله‌های اضافی."
     externalAccess: "null"
   cli-banner-generator:
-    title: تولید بنر CLI
+    title: ساخت بنر CLI
+    formerTitle: تولید بنر CLI
     description: تولید بنرهای ASCII و پیام روز (MOTD) برای برنامه‌های CLI، ترمینال یا روتر شما.
     externalAccess: "null"
     texts:

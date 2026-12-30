@@ -181,6 +181,26 @@ tools:
     default: За замовчуванням
     toml: TOML
     automation: Автоматизація
+    ai-tools: Інструменти ШІ
+    calculators: Калькулятори
+    cheat-sheets: Шпаргалки
+    connection-tests: Перевірка з'єднання
+    date-time: Дата та час
+    device-tests: Перевірка пристроїв
+    digital-forensics: Цифрова криміналістика
+    dns-email: DNS та пошта
+    docker-kubernetes: Docker та Kubernetes
+    encryption-hashing: Шифрування та хешування
+    format-encoding-converters: Конвертери форматів і кодувань
+    health-sport: Здоров'я та спорт
+    images-video: Зображення та відео
+    industrial-automation: Промислова автоматизація
+    ip-subnets: IP та підмережі
+    linux-system: Linux та система
+    qr-barcodes: QR та штрихкоди
+    random-pickers: Випадковий вибір
+    unit-converters: Конвертери одиниць
+    validators-lookup: Перевірка та пошук
   password-strength-analyser:
     title: Аналізатор надійності пароля
     description: Дізнайтеся про надійність свого пароля за допомогою цього
@@ -428,7 +448,8 @@ tools:
       hashed-in-elapsed-period: Хешовано за {elapsedPeriod}
       compared-in-elapsed-period: Порівняно за {elapsedPeriod}
   crontab-generator:
-    title: Генератор Crontab
+    title: Пояснення виразів Cron
+    formerTitle: Генератор Crontab
     description: Перевіряйте та генеруйте crontab і отримуйте опис розкладу cron у
       зручному для читання форматі.
     texts:
@@ -8466,7 +8487,8 @@ tools:
       label-encoding: Кодування
       button-generate: Згенерувати новий ключ
   short-urls-expander:
-    title: Розширювач коротких URL-адрес
+    title: Розкриття коротких посилань
+    formerTitle: Розширювач коротких URL-адрес
     description: Розгорнути короткі URL-адреси для цільового відображення повних URL-адрес
     texts:
       label-short-urls-to-expand: "Короткі URL-адреси для розгортання:"

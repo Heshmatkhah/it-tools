@@ -43,7 +43,7 @@ test.describe('Tool - Landscape ↔ Portrait', () => {
   });
 
   test('Has correct title', async ({ page }) => {
-    await expect(page).toHaveTitle('Landscape ↔ Portrait - IT Tools');
+    await expect(page).toHaveTitle('Landscape ↔ portrait - IT Tools');
   });
 
   test('Converts a landscape photo to portrait by default', async ({ page }) => {

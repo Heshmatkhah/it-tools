@@ -38,5 +38,5 @@ export const tool = defineTool({
   component: () => import('./file-hasher.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/EyeOff')),
   createdAt: new Date('2024-05-11'),
-  category: 'Crypto',
+  category: 'Encryption & hashing',
 });

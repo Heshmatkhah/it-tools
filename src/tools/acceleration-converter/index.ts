@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./acceleration-converter.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Run')),
   createdAt: new Date('2026-01-30'),
-  category: 'Physics',
+  category: 'Unit converters',
 });

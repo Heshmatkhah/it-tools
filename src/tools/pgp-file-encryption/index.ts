@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./pgp-file-encryption.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/CloudLock')),
   createdAt: new Date('2026-03-07'),
-  category: 'Crypto',
+  category: 'Encryption & hashing',
 });

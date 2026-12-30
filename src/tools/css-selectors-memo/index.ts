@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./css-selectors-memo.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/BrandCss3')),
   createdAt: new Date('2024-08-15'),
-  category: 'Cheatsheets',
+  category: 'Cheat sheets',
 });

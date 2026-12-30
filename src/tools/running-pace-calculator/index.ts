@@ -9,5 +9,6 @@ export const tool = defineTool({
   component: () => import('./running-pace-calculator.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Run')),
   createdAt: new Date('2026-06-21'),
-  category: 'Data',
+  category: 'Health & sport',
+  formerCategory: 'Data',
 });

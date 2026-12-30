@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./text-to-binary.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Binary')),
   createdAt: new Date('2023-10-15'),
-  category: 'Converters',
+  category: 'Format & encoding converters',
 });

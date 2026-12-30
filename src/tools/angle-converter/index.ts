@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./angle-converter.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Angle')),
   createdAt: new Date('2024-08-15'),
-  category: 'Physics',
+  category: 'Unit converters',
 });

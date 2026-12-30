@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./docker-compose-to-quadlets.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/BrandDocker')),
   createdAt: new Date('2025-07-19'),
-  category: 'Docker',
+  category: 'Docker & Kubernetes',
 });

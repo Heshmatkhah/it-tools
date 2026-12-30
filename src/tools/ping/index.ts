@@ -9,6 +9,7 @@ export const tool = defineTool({
   component: () => import('./ping.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/DoorEnter')),
   createdAt: new Date('2026-07-12'),
-  category: 'Network',
+  category: 'Connection tests',
+  formerCategory: 'Network',
   externAccessDescription: t('tools.ping.externalAccess'),
 });

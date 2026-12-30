@@ -9,6 +9,6 @@ export const tool = defineTool({
   component: () => import('./geo-coordinates-converter.vue'),
   icon: defineAsyncComponent(() => import('@tabler/icons-vue/dist/esm/icons/IconWorldPin.mjs')),
   createdAt: new Date('2026-01-09'),
-  category: 'Converters',
+  category: 'Format & encoding converters',
   externAccessDescription: t('tools.geo-coordinates-converter.externalAccess'),
 });

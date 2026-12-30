@@ -9,5 +9,6 @@ export const tool = defineTool({
   component: () => import('./ipv4-address-converter.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Binary')),
   createdAt: new Date('2023-04-08'),
-  category: 'Network',
+  category: 'IP & subnets',
+  formerCategory: 'Network',
 });

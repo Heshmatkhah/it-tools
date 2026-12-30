@@ -169,7 +169,7 @@ tools:
     datetime: Ngày giờ
     gaming: Chơi game
     images: Hình ảnh
-    generators: Máy phát điện
+    generators: Trình tạo
     converters: Bộ chuyển đổi
     barcodes: Mã vạch
     physics: Vật lý
@@ -179,6 +179,26 @@ tools:
     default: Mặc định
     toml: TOML
     automation: Tự động hóa
+    ai-tools: Công cụ AI
+    calculators: Công cụ tính toán
+    cheat-sheets: Phiếu gian lận
+    connection-tests: Kiểm tra kết nối
+    date-time: Ngày và giờ
+    device-tests: Kiểm tra thiết bị
+    digital-forensics: Pháp y kỹ thuật số
+    dns-email: DNS và email
+    docker-kubernetes: Docker và Kubernetes
+    encryption-hashing: Mã hóa và băm
+    format-encoding-converters: Chuyển đổi định dạng và bảng mã
+    health-sport: Sức khỏe và thể thao
+    images-video: Hình ảnh và video
+    industrial-automation: Tự động hóa công nghiệp
+    ip-subnets: IP và mạng con
+    linux-system: Linux và hệ thống
+    qr-barcodes: QR và mã vạch
+    random-pickers: Chọn ngẫu nhiên
+    unit-converters: Chuyển đổi đơn vị
+    validators-lookup: Kiểm tra và tra cứu
   password-strength-analyser:
     title: Bộ phân tích độ mạnh mật khẩu
     description: Khám phá độ mạnh của mật khẩu của bạn với công cụ phân tích độ mạnh
@@ -427,7 +447,8 @@ tools:
       hashed-in-elapsed-period: Đã băm trong {elapsedPeriod}
       compared-in-elapsed-period: So sánh trong {elapsedPeriod}
   crontab-generator:
-    title: Trình tạo Crontab
+    title: Giải thích biểu thức Cron
+    formerTitle: Trình tạo Crontab
     description: Xác thực và tạo crontab và lấy mô tả đọc được của lịch trình cron.
     texts:
       meaning-any-value: Giá trị bất kỳ
@@ -8446,7 +8467,8 @@ tools:
       label-encoding: Mã hóa
       button-generate: Tạo khóa mới
   short-urls-expander:
-    title: Mở rộng URL ngắn
+    title: Mở rộng liên kết ngắn
+    formerTitle: Mở rộng URL ngắn
     description: Mở rộng các url ngắn để nhắm mục tiêu đến các url đầy đủ
     texts:
       label-short-urls-to-expand: "URL ngắn để mở rộng:"

@@ -9,5 +9,6 @@ export const tool = defineTool({
   component: () => import('./option43-generator.vue'),
   icon: defineAsyncComponent(() => import('@vicons/material/es/RouterOutlined')),
   createdAt: new Date('2024-03-09'),
-  category: 'Network',
+  category: 'IP & subnets',
+  formerCategory: 'Network',
 });

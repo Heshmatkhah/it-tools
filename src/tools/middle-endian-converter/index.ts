@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./middle-endian-converter.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Binary')),
   createdAt: new Date('2025-08-15'),
-  category: 'Forensic',
+  category: 'Digital forensics',
 });

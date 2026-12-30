@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./k8s-rbac-generator.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/ShieldChevron')),
   createdAt: new Date('2026-03-07'),
-  category: 'Docker',
+  category: 'Docker & Kubernetes',
 });

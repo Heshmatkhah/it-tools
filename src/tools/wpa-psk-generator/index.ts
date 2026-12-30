@@ -9,5 +9,6 @@ export const tool = defineTool({
   component: () => import('./wpa-psk-generator.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Wifi')),
   createdAt: new Date('2024-08-15'),
-  category: 'Network',
+  category: 'Encryption & hashing',
+  formerCategory: 'Network',
 });

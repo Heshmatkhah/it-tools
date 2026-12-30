@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./docker-compose-converter.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/BrandDocker')),
   createdAt: new Date('2024-01-04'),
-  category: 'Docker',
+  category: 'Docker & Kubernetes',
 });

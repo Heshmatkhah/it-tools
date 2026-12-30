@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./saml-parser.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Key')),
   createdAt: new Date('2026-07-04'),
-  category: 'Crypto',
+  category: 'Encryption & hashing',
 });

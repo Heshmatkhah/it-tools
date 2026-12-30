@@ -10,5 +10,5 @@ export const tool = defineTool({
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Lock')),
   redirectFrom: ['/cypher'],
   npmPackages: ['crypto-es', '@noble/ciphers'],
-  category: 'Crypto',
+  category: 'Encryption & hashing',
 });

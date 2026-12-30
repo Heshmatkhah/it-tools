@@ -21,5 +21,6 @@ export const tool = defineTool({
   component: () => import('./restic-command-generator.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/DatabaseImport')),
   createdAt: new Date('2026-09-11'),
-  category: 'Network',
+  category: 'Linux & system',
+  formerCategory: 'Network',
 });

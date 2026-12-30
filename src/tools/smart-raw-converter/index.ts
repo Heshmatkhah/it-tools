@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./smart-raw-converter.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Disc')),
   createdAt: new Date('2024-07-14'),
-  category: 'Forensic',
+  category: 'Digital forensics',
 });

@@ -9,5 +9,6 @@ export const tool = defineTool({
   component: () => import('./shutdown-command-generator.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/SunOff')),
   createdAt: new Date('2026-04-07'),
-  category: 'Network',
+  category: 'Linux & system',
+  formerCategory: 'Network',
 });

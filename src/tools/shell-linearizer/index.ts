@@ -9,5 +9,6 @@ export const tool = defineTool({
   component: () => import('./shell-linearizer.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Terminal2')),
   createdAt: new Date('2026-02-14'),
-  category: 'Network',
+  category: 'Linux & system',
+  formerCategory: 'Network',
 });

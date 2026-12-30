@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./unicode-search.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/FileText')),
   createdAt: new Date('2024-08-15'),
-  category: 'Data',
+  category: 'Validators & lookup',
 });

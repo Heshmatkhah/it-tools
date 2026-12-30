@@ -24,5 +24,6 @@ export const tool = defineTool({
   ],
   component: () => import('./keycode-info.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Keyboard')),
-  category: 'Forensic',
+  category: 'Device tests',
+  formerCategory: 'Forensic',
 });

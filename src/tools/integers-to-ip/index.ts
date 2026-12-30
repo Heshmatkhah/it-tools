@@ -9,5 +9,6 @@ export const tool = defineTool({
   component: () => import('./integers-to-ip.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Binary')),
   createdAt: new Date('2024-07-14'),
-  category: 'Network',
+  category: 'IP & subnets',
+  formerCategory: 'Network',
 });

@@ -10,7 +10,7 @@ export const tool = defineTool({
   component: () => import('./remove-background.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/PictureInPictureOff')),
   createdAt: new Date('2026-03-15'),
-  category: 'Images',
+  category: 'Images & video',
   externAccessDescription: t('tools.remove-background.externalAccess'),
   requiresInternet: (settings) => !getToolsSettingString(settings, 'transformers', 'models-url'),
 });

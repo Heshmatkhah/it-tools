@@ -25,5 +25,5 @@ export const tool = defineTool({
   component: () => import('./jwt-parser.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Key')),
   npmPackages: ['jwt-decode'],
-  category: 'Crypto',
+  category: 'Encryption & hashing',
 });

@@ -9,5 +9,6 @@ export const tool = defineTool({
   component: () => import('./raid-calculator.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Database')),
   createdAt: new Date('2024-07-27'),
-  category: 'Network',
+  category: 'Linux & system',
+  formerCategory: 'Network',
 });

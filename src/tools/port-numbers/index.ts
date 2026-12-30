@@ -9,5 +9,6 @@ export const tool = defineTool({
   component: () => import('./port-numbers.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/PlugConnected')),
   createdAt: new Date('2024-04-20'),
-  category: 'Network',
+  category: 'Connection tests',
+  formerCategory: 'Network',
 });

@@ -9,5 +9,6 @@ export const tool = defineTool({
   component: () => import('./ipv4-subnets-list.vue'),
   icon: defineAsyncComponent(() => import('@vicons/material/es/RouterOutlined')),
   createdAt: new Date('2025-12-06'),
-  category: 'Network',
+  category: 'IP & subnets',
+  formerCategory: 'Network',
 });

@@ -9,7 +9,8 @@ export const tool = defineTool({
   component: () => import('./dnsbl-checker.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/MailForward')),
   createdAt: new Date('2025-08-15'),
-  category: 'Network',
+  category: 'DNS & email',
+  formerCategory: 'Network',
   externAccessDescription: t('tools.dnsbl-checker.externalAccess'),
   requiresInternet: true,
 });

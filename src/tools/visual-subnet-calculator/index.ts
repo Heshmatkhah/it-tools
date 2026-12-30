@@ -9,5 +9,6 @@ export const tool = defineTool({
   component: () => import('./visual-subnet-calculator.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/WorldUpload')),
   createdAt: new Date('2026-03-15'),
-  category: 'Network',
+  category: 'IP & subnets',
+  formerCategory: 'Network',
 });

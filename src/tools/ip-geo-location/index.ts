@@ -9,7 +9,8 @@ export const tool = defineTool({
   component: () => import('./ip-geo-location.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/World')),
   createdAt: new Date('2024-01-17'),
-  category: 'Network',
+  category: 'IP & subnets',
+  formerCategory: 'Network',
   externAccessDescription: t('tools.ip-geo-location.externalAccess'),
   requiresInternet: true,
 });

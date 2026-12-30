@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./geo-distance-calculator.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/WorldLatitude')),
   createdAt: new Date('2025-01-01'),
-  category: 'Measurement',
+  category: 'Calculators',
 });

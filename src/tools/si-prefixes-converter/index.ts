@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./si-prefixes-converter.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/MathSymbols')),
   createdAt: new Date('2026-01-11'),
-  category: 'Physics',
+  category: 'Unit converters',
 });

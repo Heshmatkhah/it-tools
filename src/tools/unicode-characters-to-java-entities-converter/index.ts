@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./unicode-characters-to-java-entities.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/TextWrapDisabled')),
   createdAt: new Date('2024-05-16'),
-  category: 'Converters',
+  category: 'Format & encoding converters',
 });

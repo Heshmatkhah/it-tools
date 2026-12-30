@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./sharepoint-decoder.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Mailbox')),
   createdAt: new Date('2025-02-09'),
-  category: 'Forensic',
+  category: 'Digital forensics',
 });

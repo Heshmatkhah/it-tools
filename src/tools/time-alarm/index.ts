@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./time-alarm.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Alarm')),
   createdAt: new Date('2025-03-09'),
-  category: 'Datetime',
+  category: 'Date & time',
 });

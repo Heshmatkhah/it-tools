@@ -8,5 +8,6 @@ export const tool = defineTool({
   keywords: ['ipv4', 'subnet', 'calculator', 'mask', 'network', 'cidr', 'netmask', 'bitmask', 'broadcast', 'address'],
   component: () => import('./ipv4-subnet-calculator.vue'),
   icon: defineAsyncComponent(() => import('@vicons/material/es/RouterOutlined')),
-  category: 'Network',
+  category: 'IP & subnets',
+  formerCategory: 'Network',
 });

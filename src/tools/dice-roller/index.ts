@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./dice-roller.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Dice')),
   createdAt: new Date('2025-02-09'),
-  category: 'Gaming',
+  category: 'Random pickers',
 });

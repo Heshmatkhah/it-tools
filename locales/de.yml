@@ -198,6 +198,26 @@ tools:
     default: Standard
     toml: TOML
     automation: Automatisierung
+    ai-tools: KI-Werkzeuge
+    calculators: Rechner
+    cheat-sheets: Spickzettel
+    connection-tests: Verbindungstests
+    date-time: Datum und Uhrzeit
+    device-tests: Gerätetests
+    digital-forensics: Digitale Forensik
+    dns-email: DNS und E-Mail
+    docker-kubernetes: Docker und Kubernetes
+    encryption-hashing: Verschlüsselung und Hashing
+    format-encoding-converters: Format- und Kodierungskonverter
+    health-sport: Gesundheit und Sport
+    images-video: Bilder und Video
+    industrial-automation: Industrieautomation
+    ip-subnets: IP und Subnetze
+    linux-system: Linux und System
+    qr-barcodes: QR- und Barcodes
+    random-pickers: Zufallsauswahl
+    unit-converters: Einheitenumrechner
+    validators-lookup: Prüfen und Nachschlagen
   password-strength-analyser:
     title: Passwortstärken-Analysator
     description: Ermittle die Stärke deines Passworts mit diesem Client-seitigen
@@ -452,7 +472,8 @@ tools:
       hashed-in-elapsed-period: Gezählt in {elapsedPeriod}
       compared-in-elapsed-period: Vergleich in {elapsedPeriod}
   crontab-generator:
-    title: Crontab-Generator
+    title: Cron-Ausdrucks-Erklärung
+    formerTitle: Crontab-Generator
     description: Überprüfe und generiere Crontab und erhalte die menschenlesbare
       Beschreibung des Cron-Zeitplans.
     texts:
@@ -8706,7 +8727,8 @@ tools:
       label-encoding: Kodierung
       button-generate: Neuen Schlüssel generieren
   short-urls-expander:
-    title: Kurz-URL-Expander
+    title: Kurzlink-Expander
+    formerTitle: Kurz-URL-Expander
     description: Kurze URLs in vollständige URLs umwandeln
     texts:
       label-short-urls-to-expand: "Kurze URLs zum Erweitern:"

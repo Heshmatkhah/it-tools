@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./dockerfile-memo.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/BrandDocker')),
   createdAt: new Date('2025-08-17'),
-  category: 'Cheatsheets',
+  category: 'Cheat sheets',
 });

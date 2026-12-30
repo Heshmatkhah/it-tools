@@ -9,7 +9,8 @@ export const tool = defineTool({
   component: () => import('./iana-whois-checker.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/World')),
   createdAt: new Date('2025-10-03'),
-  category: 'Network',
+  category: 'DNS & email',
+  formerCategory: 'Network',
   externAccessDescription: t('tools.iana-whois-checker.externalAccess'),
   requiresInternet: true,
 });

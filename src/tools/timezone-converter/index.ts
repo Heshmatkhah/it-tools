@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./timezone-converter.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/CalendarTime')),
   createdAt: new Date('2024-08-15'),
-  category: 'Datetime',
+  category: 'Date & time',
 });

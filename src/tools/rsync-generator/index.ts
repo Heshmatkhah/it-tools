@@ -9,5 +9,6 @@ export const tool = defineTool({
   component: () => import('./rsync-generator.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/TransferIn')),
   createdAt: new Date('2024-04-20'),
-  category: 'Network',
+  category: 'Linux & system',
+  formerCategory: 'Network',
 });

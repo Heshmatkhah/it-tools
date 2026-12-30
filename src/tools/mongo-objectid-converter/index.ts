@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./mongo-objectid-converter.vue'),
   icon: defineAsyncComponent(() => import('@tabler/icons-vue/dist/esm/icons/IconBrandMongodb.mjs')),
   createdAt: new Date('2024-08-15'),
-  category: 'Forensic',
+  category: 'Digital forensics',
 });

@@ -10,5 +10,5 @@ export const tool = defineTool({
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/TableExport')),
   createdAt: new Date('2025-05-01'),
   redirectFrom: ['/csv-to-json'],
-  category: 'Converters',
+  category: 'Format & encoding converters',
 });

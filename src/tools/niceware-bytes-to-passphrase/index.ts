@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./niceware-bytes-to-passphrase.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Binary')),
   createdAt: new Date('2025-10-05'),
-  category: 'Crypto',
+  category: 'Encryption & hashing',
 });

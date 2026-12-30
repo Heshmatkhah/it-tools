@@ -10,7 +10,8 @@ export const tool = defineTool({
   component: () => import('./currency-converter.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Currency')),
   createdAt: new Date('2024-08-15'),
-  category: 'Data',
+  category: 'Finance',
+  formerCategory: 'Data',
   externAccessDescription: t('tools.currency-converter.externalAccess'),
   requiresInternet: (settings) => !getToolsSettingString(settings, 'currency-converter', 'url'),
 });

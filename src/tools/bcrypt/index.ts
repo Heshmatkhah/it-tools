@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./bcrypt.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/LockSquare')),
   npmPackages: ['bcryptjs'],
-  category: 'Crypto',
+  category: 'Encryption & hashing',
 });

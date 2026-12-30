@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./image-exif-reader.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/FileInfo')),
   createdAt: new Date('2024-01-09'),
-  category: 'Images',
+  category: 'Images & video',
 });

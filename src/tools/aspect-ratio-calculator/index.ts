@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./aspect-ratio-calculator.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/AspectRatio')),
   createdAt: new Date('2024-08-14'),
-  category: 'Measurement',
+  category: 'Calculators',
 });

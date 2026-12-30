@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./watermarker.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Copyright')),
   createdAt: new Date('2025-06-22'),
-  category: 'Images',
+  category: 'Images & video',
 });

@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./git-semantic-commit-memo.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/GitCommit')),
   createdAt: new Date('2025-05-01'),
-  category: 'Cheatsheets',
+  category: 'Cheat sheets',
 });

@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./hmac-generator.vue'),
   icon: defineAsyncComponent(() => import('@vicons/material/es/ShortTextRound')),
   npmPackages: ['crypto-es'],
-  category: 'Crypto',
+  category: 'Encryption & hashing',
 });

@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./isbn-validator-and-parser.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Books')),
   createdAt: new Date('2024-01-10'),
-  category: 'Data',
+  category: 'Validators & lookup',
 });

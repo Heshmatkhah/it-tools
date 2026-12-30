@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./base64-file-converter.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/FileDigit')),
   npmPackages: ['js-base64'],
-  category: 'Converters',
+  category: 'Format & encoding converters',
 });

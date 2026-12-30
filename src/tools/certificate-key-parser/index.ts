@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./certificate-key-parser.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/FileCertificate')),
   createdAt: new Date('2024-02-22'),
-  category: 'Crypto',
+  category: 'Encryption & hashing',
 });

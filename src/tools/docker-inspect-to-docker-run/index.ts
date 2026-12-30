@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./docker-inspect-to-docker-run.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/BrandDocker')),
   createdAt: new Date('2025-08-15'),
-  category: 'Docker',
+  category: 'Docker & Kubernetes',
 });

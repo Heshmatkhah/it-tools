@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./crop-image.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Crop')),
   createdAt: new Date('2026-06-06'),
-  category: 'Images',
+  category: 'Images & video',
 });

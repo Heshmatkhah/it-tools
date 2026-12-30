@@ -9,5 +9,6 @@ export const tool = defineTool({
   component: () => import('./energy-computer.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Engine')),
   createdAt: new Date('2024-08-15'),
-  category: 'Converters',
+  category: 'Calculators',
+  formerCategory: 'Converters',
 });

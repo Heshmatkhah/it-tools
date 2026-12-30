@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./card-picker.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/PlayCard')),
   createdAt: new Date('2025-02-09'),
-  category: 'Gaming',
+  category: 'Random pickers',
 });

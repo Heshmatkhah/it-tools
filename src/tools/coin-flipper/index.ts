@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./coin-flipper.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Coin')),
   createdAt: new Date('2025-02-09'),
-  category: 'Gaming',
+  category: 'Random pickers',
 });

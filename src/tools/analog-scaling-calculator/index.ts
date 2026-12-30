@@ -21,5 +21,5 @@ export const tool = defineTool({
   component: () => import('./analog-scaling-calculator.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/AdjustmentsHorizontal')),
   createdAt: new Date('2026-11-03'),
-  category: 'Automation',
+  category: 'Industrial automation',
 });

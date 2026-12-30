@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./image-comparer.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/GitCompare')),
   createdAt: new Date('2025-08-15'),
-  category: 'Images',
+  category: 'Images & video',
 });

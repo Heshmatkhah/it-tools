@@ -9,5 +9,6 @@ export const tool = defineTool({
   component: () => import('./gpt-token-estimator.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/CurrencyDollar')),
   createdAt: new Date('2024-08-15'),
-  category: 'Text',
+  category: 'AI tools',
+  formerCategory: 'Text',
 });
