@@ -1,26 +1,27 @@
 <script setup lang="ts">
 import { useI18n } from 'vue-i18n';
-import verifyPDF from 'pdf-signature-reader';
-import type { SignatureInfo } from './pdf-signature-checker.types';
+import { type PdfSignatureReport, checkPdfSignatures } from './pdf-signature-checker.service';
 import { formatBytes } from '@/utils/convert';
 
 const { t } = useI18n();
 
-const signatures = ref<SignatureInfo[]>([]);
+const signatures = ref<PdfSignatureReport[]>([]);
 const status = ref<'idle' | 'parsed' | 'error' | 'loading'>('idle');
 const file = ref<File | null>(null);
 
 async function onVerifyClicked(uploadedFile: File) {
   file.value = uploadedFile;
-  const fileBuffer = await uploadedFile.arrayBuffer();
-
+  signatures.value = [];
   status.value = 'loading';
+
   try {
-    const { signatures: parsedSignatures } = verifyPDF(fileBuffer);
-    signatures.value = parsedSignatures || [];
-    status.value = 'parsed';
-  } catch (e) {
-    signatures.value = [];
+    const reports = await checkPdfSignatures(new Uint8Array(await uploadedFile.arrayBuffer()));
+    // Another file can be chosen in the meantime
+    if (file.value === uploadedFile) {
+      signatures.value = reports;
+      status.value = 'parsed';
+    }
+  } catch {
     status.value = 'error';
   }
 }
@@ -37,7 +38,7 @@ async function onVerifyClicked(uploadedFile: File) {
 
       <c-card v-if="file" mt-4 flex gap-2>
         <div font-bold>
-          {{ file.name }}
+          <bdi>{{ file.name }}</bdi>
         </div>
 
         <div>
@@ -45,19 +46,29 @@ async function onVerifyClicked(uploadedFile: File) {
         </div>
       </c-card>
 
-      <div v-if="status === 'error'">
-        <c-alert mt-4>
-          {{ t('tools.pdf-signature-checker.texts.tag-no-signatures-found-in-the-provided-file') }}
-        </c-alert>
-      </div>
+      <c-alert v-if="status === 'error'" type="error" mt-4>
+        {{ t('tools.pdf-signature-checker.texts.message-cannot-read-file') }}
+      </c-alert>
+      <c-alert v-else-if="status === 'parsed' && signatures.length === 0" mt-4>
+        {{ t('tools.pdf-signature-checker.texts.tag-no-signatures-found-in-the-provided-file') }}
+      </c-alert>
     </div>
   </div>
 
-  <div v-if="status === 'parsed' && signatures.length" style="flex: 0 0 100%" mt-5 flex flex-col gap-4>
-    <div v-for="(signature, index) of signatures" :key="index">
-      <div mb-2 font-bold>Signature {{ index + 1 }} certificates :</div>
-
+  <div v-if="signatures.length" style="flex: 0 0 100%" mt-5 flex flex-col gap-4>
+    <c-card
+      v-for="(signature, index) of signatures"
+      :key="index"
+      :title="
+        t(`tools.pdf-signature-checker.texts.title-${signature.type}`, { index: index + 1, count: signatures.length })
+      "
+      data-test-id="signature"
+    >
       <pdf-signature-details :signature="signature" />
+    </c-card>
+
+    <div text-13px op-70>
+      {{ t('tools.pdf-signature-checker.texts.note-trust') }}
     </div>
   </div>
 </template>

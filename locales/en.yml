@@ -1086,6 +1086,13 @@ tools:
     texts:
       title-drag-and-drop-a-pdf-file-here-or-click-to-select-a-file: Drag and drop a PDF file here, or click to select a file
       tag-no-signatures-found-in-the-provided-file: No signatures found in the provided file.
+      message-cannot-read-file: This file could not be read.
+      title-signature: 'Signature ({index} of {count})'
+      title-timestamp: 'Timestamp ({index} of {count})'
+      note-trust: >-
+        This tool checks that the signed content is unchanged, and that the signature was made with the certificate
+        shown. It does not check whether the authority that issued the certificate can be trusted, or whether the
+        certificate was revoked.
   json-sort-master:
     title: JSON sort master
     description: Sort your JSON by keys and values.
@@ -5664,6 +5671,31 @@ tools:
       tv-show-details: TV show details
   pdf-signature-details:
     text:
+      status-valid: The signature is valid
+      status-valid-details: The signed content has not been changed since it was signed.
+      status-changed: The content was changed
+      status-changed-details: The content of the file is not the one that was signed.
+      status-invalid: The signature is not valid
+      status-invalid-details: The signature was not made with the certificate it comes with.
+      status-unknown: The signature could not be checked
+      status-unknown-details: '{error}'
+      certificate-not-valid: The certificate was expired, or not valid yet, on the date of the signature.
+      signed-by: Signed by
+      timestamp-authority: Timestamp authority
+      date: Date
+      date-from-signer: Date, according to the signer
+      date-confirmed-by: Date confirmed by
+      invalid-timestamp: The timestamp of this signature is not valid
+      reason: Reason
+      location: Location
+      contact: Contact
+      algorithm: Algorithm
+      signed-part: Signed part
+      whole-file: The whole file
+      added-later: >-
+        The file as it was when signed. {size} were added later, which is normal when more signatures, timestamps or
+        validation data follow
+      serial-number: Serial number
       view-pem-cert: View PEM cert
       certificate-index-1: Certificate {0}
       pem-certificate: PEM certificate
