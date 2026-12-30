@@ -8370,10 +8370,6 @@ tools:
       failed: Fehlgeschlagen
       no-redirect: Keine Weiterleitung
       expanded: Erweiterte
-    externalAccess: Dieses Tool verwendet eine CORS Anywhere-Instanz (standardmäßig
-      https://cors.tools-libre.org), um eine HEAD-HTTP-Anfrage zu senden (es
-      werden keine Daten heruntergeladen), um HTTP-Header und Weiterleitungen zu
-      erhalten.
   amortization-calculator:
     title: Tilgungsrechner
     description: Berechnen Sie Tilgungspläne mit monatlichen Zahlungsaufschlüsselungen.

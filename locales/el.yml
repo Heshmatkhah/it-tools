@@ -8442,10 +8442,6 @@ tools:
       failed: Αποτυχημένος
       no-redirect: Χωρίς ανακατεύθυνση
       expanded: Αναπτυγμένος
-    externalAccess: Αυτό το εργαλείο χρησιμοποιεί μια παρουσία CORS Anywhere (από
-      προεπιλογή, https://cors.outils-libre.org) για την αποστολή αιτήματος HEAD
-      http (χωρίς λήψη δεδομένων) για τη λήψη κεφαλίδων και ανακατευθύνσεων
-      HTTP.
   copy:
     text:
       copied-to-the-clipboard: Αντιγράφηκε στο πρόχειρο

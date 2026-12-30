@@ -8213,10 +8213,6 @@ tools:
       failed: Fracassado
       no-redirect: Sem redirecionamento
       expanded: Expandido
-    externalAccess: Esta ferramenta utiliza uma instância do CORS Anywhere (por
-      padrão, https://cors.outils-libre.org) para enviar uma requisição HTTP
-      HEAD (sem download de dados) para obter os cabeçalhos HTTP e
-      redirecionamentos.
   amortization-calculator:
     title: Calculadora de Amortização
     description: Calcule tabelas de amortização de empréstimos com detalhamento dos
