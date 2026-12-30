@@ -92,14 +92,14 @@ const numberFormat = computed(
     new Intl.NumberFormat(
       locale.value,
       form.value.currency
-        ? { style: 'currency', currency: form.value.currency }
-        : { minimumFractionDigits: 2, maximumFractionDigits: 2 },
+        ? { style: 'currency', currency: form.value.currency, numberingSystem: 'latn' }
+        : { minimumFractionDigits: 2, maximumFractionDigits: 2, numberingSystem: 'latn' },
     ),
 );
 const decimals = computed(() => numberFormat.value.resolvedOptions().maximumFractionDigits ?? 2);
 const formatMoney = (value: number) => numberFormat.value.format(value);
 const formatRate = (value: number) =>
-  `${new Intl.NumberFormat(locale.value, { maximumFractionDigits: 3 }).format(value)} %`;
+  `${new Intl.NumberFormat(locale.value, { maximumFractionDigits: 3, numberingSystem: 'latn' }).format(value)} %`;
 
 const unknown = computed(() => (form.value.type === 'annuity' ? form.value.unknown : 'payment'));
 

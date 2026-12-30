@@ -12,7 +12,10 @@ const text = (key: string, values: Record<string, unknown> = {}) =>
   t(`tools.pdf-signature-details.text.${key}`, values);
 
 const formatDate = (date?: Date) =>
-  date && new Intl.DateTimeFormat(locale.value, { dateStyle: 'medium', timeStyle: 'long' }).format(date);
+  date &&
+  new Intl.DateTimeFormat(locale.value, { dateStyle: 'medium', timeStyle: 'long', numberingSystem: 'latn' }).format(
+    date,
+  );
 
 const tableHeaders = {
   validityPeriod: text('validity-period'),

@@ -1,0 +1,11 @@
+tools:
+  uuid-converter:
+    title: مبدل UUID
+    description: تبدیل UUID با خط تیره یا بدون آن به سایر نمادهای رایج SQL و برعکس.
+    uuid: UUID
+    uuidhexupper: نماد HEX (حروف بزرگ)
+    uuidhexlower: نماد HEX (حروف کوچک)
+    uuidversion: نسخه RFC
+    input:
+      label: ورودی شما
+      placeholder: UUID شما با خط تیره یا بدون آن

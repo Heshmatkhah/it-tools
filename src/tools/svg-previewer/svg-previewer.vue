@@ -70,7 +70,7 @@ async function onFileUploaded(uploadedFile: File) {
           @error="invalid = true"
         />
       </div>
-      <NEmpty v-else description="No SVG loaded yet" />
+      <NEmpty v-else :description="$t('tools.svg-previewer.texts.message-no-svg')" />
     </NCard>
   </div>
 </template>
