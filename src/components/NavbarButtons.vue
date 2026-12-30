@@ -38,6 +38,7 @@ const localesLong: Record<string, string> = {
   'zh-TW': '繁體中文',
   vi: 'Tiếng Việt',
   ar: 'عربي',
+  fa: 'فارسی',
   hi: 'हिन्दी',
   id: 'Bahasa Indonesia',
 };
