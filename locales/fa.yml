@@ -1027,6 +1027,10 @@ tools:
     texts:
       title-drag-and-drop-a-pdf-file-here-or-click-to-select-a-file: فایل PDF را بکشید و اینجا رها کنید یا برای انتخاب فایل کلیک کنید
       tag-no-signatures-found-in-the-provided-file: در فایل داده‌شده امضایی پیدا نشد.
+      message-cannot-read-file: این فایل خوانده نشد.
+      title-signature: امضا ({index} از {count})
+      title-timestamp: مهر زمانی ({index} از {count})
+      note-trust: این ابزار بررسی می‌کند که محتوای امضاشده تغییر نکرده باشد و امضا با گواهی نمایش‌داده‌شده ساخته شده باشد. اعتماد به مرجع صادرکننده گواهی و باطل شدن گواهی بررسی نمی‌شود.
   json-sort-master:
     title: مرتب‌سازی JSON
     description: JSON خود را بر اساس کلیدها و مقادیر مرتب کنید.
@@ -4905,6 +4909,7 @@ tools:
       format-julian-date-yyyy-ddd: تاریخ ژولینی (YYYY/DDD)
       format-win32-filetime-ldap-18-digits-timestamp: مهر زمانی 18 رقمی Win32 FileTime/LDAP
       format-net-ticks: تیک‌های .Net
+      format-jalali: جلالی
       message-this-date-is-invalid-for-this-format: این تاریخ برای این قالب نامعتبر است
       placeholder-put-your-date-string-here: رشته تاریخ خود را اینجا وارد کنید...
       placeholder-invalid-date: تاریخ نامعتبر...
@@ -5479,6 +5484,29 @@ tools:
       tv-show-details: جزئیات برنامه تلویزیونی
   pdf-signature-details:
     text:
+      status-valid: امضا معتبر است
+      status-valid-details: محتوای امضاشده از زمان امضا تغییر نکرده است.
+      status-changed: محتوا تغییر کرده است
+      status-changed-details: محتوای فایل همان محتوایی نیست که امضا شده است.
+      status-invalid: امضا معتبر نیست
+      status-invalid-details: امضا با گواهی همراه آن ساخته نشده است.
+      status-unknown: بررسی امضا ممکن نشد
+      status-unknown-details: "{error}"
+      certificate-not-valid: گواهی در تاریخ امضا منقضی شده بود یا هنوز معتبر نبود.
+      signed-by: امضاکننده
+      timestamp-authority: مرجع مهر زمانی
+      date: تاریخ
+      date-from-signer: تاریخ، به گفته امضاکننده
+      date-confirmed-by: تاریخ تأییدشده توسط
+      invalid-timestamp: مهر زمانی این امضا معتبر نیست
+      reason: دلیل
+      location: مکان
+      contact: تماس
+      algorithm: الگوریتم
+      signed-part: بخش امضاشده
+      whole-file: کل فایل
+      added-later: فایل به همان شکلی که هنگام امضا بود. {size} بعداً افزوده شده است که با افزوده شدن امضاها، مهرهای زمانی یا داده‌های اعتبارسنجی بعدی، عادی است
+      serial-number: شماره سریال
       view-pem-cert: مشاهده گواهی PEM
       certificate-index-1: گواهی {0}
       pem-certificate: گواهی PEM
@@ -8025,6 +8053,110 @@ tools:
       title-recombined-secret: راز بازسازی‌شده
       tag-split-secret: تقسیم راز
       tag-recombine: بازسازی
+  loan-calculator:
+    title: محاسبه وام
+    description: محاسبه اقساط، سود و جدول کامل بازپرداخت وام، با پرداخت‌های اضافی، کارمزدها، دوره‌های فقط سود و تاریخ‌های میلادی یا جلالی. همچنین مبلغ، مدت یا نرخ را از روی قسط به دست می‌آورد
+    texts:
+      title-loan: وام
+      title-more-options: گزینه‌های بیشتر
+      title-extra-payments: پرداخت‌های اضافی
+      title-summary: خلاصه
+      title-schedule: جدول اقساط
+      label-type: نوع وام
+      label-unknown: مقدار مورد محاسبه
+      label-amount: مبلغ وام
+      label-rate: نرخ سود سالانه
+      label-term: مدت
+      label-duration: "{payments} قسط ({years} سال، {months} ماه)"
+      label-regular-payment: قسط عادی
+      label-first-payment: اولین قسط
+      label-frequency: تناوب پرداخت
+      label-currency: ارز
+      label-no-currency: هیچ‌کدام
+      label-calendar: تقویم
+      label-start-date: تاریخ شروع
+      label-first-payment-date: تاریخ اولین قسط
+      label-interest-only-payments: اقساط فقط سود در ابتدای دوره
+      label-day-count: روش شمارش روزها
+      label-upfront-fee: کارمزد ابتدای وام
+      label-payment-fee: کارمزد همراه هر قسط
+      label-end-of-month: پرداخت در آخرین روز ماه
+      label-extra-amount: مبلغ
+      label-extra-date: تاریخ
+      label-extra-first-date: تاریخ اولین پرداخت
+      label-extra-frequency: تناوب
+      label-extra-count: تعداد دفعات
+      label-last-payment-date: تاریخ آخرین قسط
+      label-total-interest: کل سود
+      label-total-fees: کل کارمزدها
+      label-total-paid: کل پرداختی
+      label-remaining-balance: مانده بدهی در پایان
+      label-effective-rate: نرخ مؤثر سالانه با احتساب کارمزدها
+      label-interest-saved: سود صرفه‌جویی‌شده با پرداخت‌های اضافی
+      label-payments-saved: کاهش تعداد اقساط
+      placeholder-first-payment-date: یک دوره پس از شروع
+      placeholder-extra-count: تا پایان
+      option-annuity: اقساط برابر (سالواره)
+      option-linear: اصل وام برابر در هر قسط (خطی)
+      option-interest-only: فقط سود
+      option-years: سال
+      option-months: ماه
+      option-once: یک‌بار
+      option-monthly: ماهانه
+      option-quarterly: هر 3 ماه
+      option-half-yearly: هر 6 ماه
+      option-yearly: سالانه
+      option-gregorian: میلادی
+      option-jalali: جلالی (ایرانی)
+      option-30e-360-isda: ماه‌های 30 روزه (30E/360 ISDA)
+      option-30e-360: ماه‌های 30 روزه، فوریه واقعی (30E/360)
+      option-actual-365: روزهای واقعی / 365
+      option-actual-360: روزهای واقعی / 360
+      option-actual-actual: روزهای واقعی / سال واقعی
+      option-shorter-term: پایان زودتر وام
+      option-lower-payment: کاهش مبلغ اقساط بعدی
+      option-by-payment: به تفکیک قسط
+      option-by-year: به تفکیک سال
+      column-date: تاریخ
+      column-year: سال
+      column-payment: قسط
+      column-interest: سود
+      column-principal: اصل وام
+      column-extra: پرداخت اضافی
+      column-balance: مانده
+      button-add-extra-payment: افزودن پرداخت اضافی
+      button-remove: حذف
+      button-reset: بازنشانی
+      button-download-csv: دانلود CSV
+      message-invalid-date: این تاریخ معتبر نیست. از قالبی مانند 2026-12-30 یا 1405/10/09 استفاده کنید
+      message-first-payment-before-start: اولین قسط باید پس از شروع وام باشد
+      message-extra-before-start: پرداخت اضافی باید پس از شروع وام باشد
+      message-invalid-amount: مبلغ وام باید بیشتر از 0 باشد
+      message-invalid-rate: نرخ سود باید بین 0 و 1000 باشد
+      message-invalid-payment: قسط عادی باید بیشتر از 0 باشد
+      message-invalid-term: مدت باید بین 1 تا {max} قسط ایجاد کند
+      message-invalid-interest-only: تعداد اقساط فقط سود باید کمتر از تعداد کل اقساط باشد
+      message-payment-too-low: این قسط آن‌قدر کم است که وام هرگز تسویه نمی‌شود
+      message-no-rate: مجموع این اقساط حتی به مبلغ وام هم نمی‌رسد
+  unicode-number-converter:
+    title: مبدل اعداد Unicode
+    description: تبدیل اعداد هر خطی (فارسی، عربی، هندی، چینی، ژاپنی، تایلندی...) به ارقام معمول 0-9، بدون تغییر بقیه متن
+    texts:
+      label-input: متن شما
+      placeholder-input: متن دارای عدد خود را اینجا وارد کنید...
+      label-output: متن با ارقام 0-9
+      label-chinese-numerals: اعداد چینی و ژاپنی (三百二十五 به 325)
+      note-chinese-numerals: این گزینه را برای متن معمولی خاموش کنید، زیرا در آن این نویسه‌ها بخشی از واژه‌ها هم هستند
+      label-separators: جداکننده‌ها و علامت درصد عربی و فارسی (۱۲٬۳۴۵٫۶۷ به 12,345.67)
+      label-styled-numbers: اعداد بالانویس، زیرنویس و دایره‌دار (x² به x2، ① به 1)
+  secret-key-generator:
+    title: تولید کلید مخفی
+    description: تولید یک کلید مخفی تصادفی برای امضای نشست‌ها، توکن‌ها یا webhookها، با اندازه و کدگذاری مورد نیاز برنامه شما
+    texts:
+      label-size: اندازه کلید
+      label-size-option: "{bits} بیت ({bytes} بایت)"
+      label-encoding: کدگذاری
+      button-generate: تولید کلید جدید
   short-urls-expander:
     title: گسترش URLهای کوتاه
     description: تبدیل URLهای کوتاه به URL کامل مقصد
@@ -8050,6 +8182,7 @@ tools:
       failed: ناموفق
       no-redirect: بدون تغییر مسیر
       expanded: گسترش یافت
+    externalAccess: این ابزار پیوندها را به نمونه CORS Anywhere که پیکربندی کرده‌اید می‌فرستد و آن نمونه برای دریافت سرآیندهای HTTP و تغییر مسیرها یک درخواست HTTP از نوع HEAD ارسال می‌کند (هیچ داده‌ای دانلود نمی‌شود)
   copy:
     text:
       copied-to-the-clipboard: در کلیپ‌بورد کپی شد
@@ -8179,11 +8312,13 @@ tools:
     title: پیش‌نمایش SVG
     description: پیش‌نمایش فایل‌های SVG
     texts:
+      message-no-svg: هنوز SVG بارگیری نشده است
       title-upload-a-svg-file: بارگذاری یک فایل SVG
       title-raw-svg-content: "محتوای خام SVG:"
       placeholder-paste-raw-svg-content-here: محتوای خام SVG را اینجا جای‌گذاری کنید...
       label-select-background: "پس‌زمینه را انتخاب کنید:"
       title-svg-preview: پیش‌نمایش SVG
+      tag-invalid-svg: این SVG معتبر نیست، بنابراین قابل نمایش نیست.
       tag-const-svgcontent-ref: const svgContent = ref
   tmux-memo:
     title: راهنمای سریع دستور Tmux
