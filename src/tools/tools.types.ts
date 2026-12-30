@@ -21,6 +21,8 @@ export interface Tool {
   requiresInternet?: boolean | ((settings: ToolsSettings) => boolean);
   footer?: string;
   category: string;
+  /** Path of the tool of the same category to be listed just after, whatever their names are in each language. */
+  listedAfter?: string;
   externalHTMLContent?: string;
 }
 
