@@ -9,5 +9,6 @@ export const tool = defineTool({
   component: () => import('./cron-expression-builder.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Clock')),
   createdAt: new Date('2026-07-11'),
-  category: 'Default',
+  category: 'Network',
+  listedAfter: '/crontab-generator',
 });

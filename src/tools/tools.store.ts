@@ -27,7 +27,17 @@ export const useToolStore = defineStore('tools', () => {
   );
 
   const toolsByCategory = computed<ToolCategory[]>(() => {
-    const orderedTools = _.orderBy(tools.value, ['category', 'name'], ['asc', 'asc']);
+    const nameByPath = new Map(tools.value.map(({ path, name }) => [path, name]));
+    const orderedTools = _.orderBy(
+      tools.value,
+      [
+        'category',
+        ({ name, listedAfter }) => nameByPath.get(listedAfter ?? '') ?? name,
+        ({ listedAfter }) => nameByPath.has(listedAfter ?? ''),
+        'name',
+      ],
+      ['asc', 'asc', 'asc', 'asc'],
+    );
     return Object.entries(_.groupBy(orderedTools, (tool) => tool.category)).map(([name, components]) => ({
       name,
       components,
