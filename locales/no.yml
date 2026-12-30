@@ -1499,6 +1499,10 @@ tools:
     texts:
       title-drag-and-drop-a-pdf-file-here-or-click-to-select-a-file: Dra og slipp en PDF-fil hit, eller klikk for å velge en fil
       tag-no-signatures-found-in-the-provided-file: Ingen signaturer funnet i den oppgitte filen.
+      message-cannot-read-file: Denne filen kunne ikke leses.
+      title-signature: Signatur ({index} av {count})
+      title-timestamp: Tidsstempel ({index} av {count})
+      note-trust: Dette verktøyet kontrollerer at det signerte innholdet er uendret, og at signaturen ble laget med sertifikatet som vises. Det kontrollerer ikke om utstederen av sertifikatet er til å stole på, eller om sertifikatet er trukket tilbake.
   json-minify:
     title: JSON minifiser
     description: Minifiser og komprimer JSON ved å fjerne unødvendige mellomrom.
@@ -5997,6 +6001,29 @@ tools:
       tv-show-details: Detaljer om TV-programmet
   pdf-signature-details:
     text:
+      status-valid: Signaturen er gyldig
+      status-valid-details: Det signerte innholdet er ikke endret siden det ble signert.
+      status-changed: Innholdet er endret
+      status-changed-details: Innholdet i filen er ikke det som ble signert.
+      status-invalid: Signaturen er ikke gyldig
+      status-invalid-details: Signaturen ble ikke laget med sertifikatet som følger med den.
+      status-unknown: Signaturen kunne ikke kontrolleres
+      status-unknown-details: "{error}"
+      certificate-not-valid: Sertifikatet var utløpt, eller ennå ikke gyldig, på signaturdatoen.
+      signed-by: Signert av
+      timestamp-authority: Tidsstempelutsteder
+      date: Dato
+      date-from-signer: Dato, ifølge underskriveren
+      date-confirmed-by: Dato bekreftet av
+      invalid-timestamp: Tidsstempelet til denne signaturen er ikke gyldig
+      reason: Årsak
+      location: Sted
+      contact: Kontakt
+      algorithm: Algoritme
+      signed-part: Signert del
+      whole-file: Hele filen
+      added-later: Filen slik den var da den ble signert. {size} ble lagt til senere, noe som er normalt når det følger flere signaturer, tidsstempler eller valideringsdata
+      serial-number: Serienummer
       view-pem-cert: Se PEM-sertifikat
       certificate-index-1: Sertifikat {0}
       pem-certificate: PEM-sertifikat

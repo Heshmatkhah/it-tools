@@ -1024,6 +1024,10 @@ tools:
     texts:
       title-drag-and-drop-a-pdf-file-here-or-click-to-select-a-file: Seret dan lepas file PDF di sini, atau klik untuk memilih file.
       tag-no-signatures-found-in-the-provided-file: Tidak ditemukan tanda tangan dalam file yang diberikan.
+      message-cannot-read-file: File ini tidak dapat dibaca.
+      title-signature: Tanda tangan ({index} dari {count})
+      title-timestamp: Stempel waktu ({index} dari {count})
+      note-trust: Alat ini memeriksa bahwa konten yang ditandatangani tidak berubah, dan bahwa tanda tangan dibuat dengan sertifikat yang ditampilkan. Alat ini tidak memeriksa apakah otoritas yang menerbitkan sertifikat dapat dipercaya, atau apakah sertifikat telah dicabut.
   json-sort-master:
     title: Master pengurutan JSON
     description: Urutkan JSON Anda berdasarkan kunci dan nilai.
@@ -5692,6 +5696,29 @@ tools:
       tv-show-details: Detail acara TV
   pdf-signature-details:
     text:
+      status-valid: Tanda tangan valid
+      status-valid-details: Konten yang ditandatangani tidak berubah sejak ditandatangani.
+      status-changed: Konten telah diubah
+      status-changed-details: Isi file bukan isi yang ditandatangani.
+      status-invalid: Tanda tangan tidak valid
+      status-invalid-details: Tanda tangan tidak dibuat dengan sertifikat yang disertakan bersamanya.
+      status-unknown: Tanda tangan tidak dapat diperiksa
+      status-unknown-details: "{error}"
+      certificate-not-valid: Sertifikat sudah kedaluwarsa, atau belum berlaku, pada tanggal penandatanganan.
+      signed-by: Ditandatangani oleh
+      timestamp-authority: Otoritas stempel waktu
+      date: Tanggal
+      date-from-signer: Tanggal, menurut penanda tangan
+      date-confirmed-by: Tanggal dikonfirmasi oleh
+      invalid-timestamp: Stempel waktu tanda tangan ini tidak valid
+      reason: Alasan
+      location: Lokasi
+      contact: Kontak
+      algorithm: Algoritma
+      signed-part: Bagian yang ditandatangani
+      whole-file: Seluruh file
+      added-later: File sebagaimana adanya saat ditandatangani. {size} ditambahkan kemudian, dan ini normal jika ada tanda tangan, stempel waktu, atau data validasi lain sesudahnya
+      serial-number: Nomor seri
       view-pem-cert: Lihat sertifikat PEM
       certificate-index-1: Sertifikat {0}
       pem-certificate: Sertifikat PEM

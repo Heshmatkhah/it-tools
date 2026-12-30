@@ -1018,6 +1018,10 @@ tools:
     texts:
       title-drag-and-drop-a-pdf-file-here-or-click-to-select-a-file: Trascina un file PDF qui oppure clicca per selezionarlo
       tag-no-signatures-found-in-the-provided-file: Nessuna firma trovata nel file fornito.
+      message-cannot-read-file: Impossibile leggere questo file.
+      title-signature: Firma ({index} di {count})
+      title-timestamp: Marca temporale ({index} di {count})
+      note-trust: Questo strumento verifica che il contenuto firmato non sia stato modificato e che la firma sia stata creata con il certificato mostrato. Non verifica se l'autorità che ha emesso il certificato sia attendibile, né se il certificato sia stato revocato.
   json-sort-master:
     title: Ordina JSON
     description: Ordina il tuo JSON per chiavi e valori.
@@ -5652,6 +5656,29 @@ tools:
       tv-show-details: Dettagli della serie TV
   pdf-signature-details:
     text:
+      status-valid: La firma è valida
+      status-valid-details: Il contenuto firmato non è stato modificato dopo la firma.
+      status-changed: Il contenuto è stato modificato
+      status-changed-details: Il contenuto del file non è quello che è stato firmato.
+      status-invalid: La firma non è valida
+      status-invalid-details: La firma non è stata creata con il certificato che la accompagna.
+      status-unknown: Impossibile verificare la firma
+      status-unknown-details: "{error}"
+      certificate-not-valid: Alla data della firma il certificato era scaduto o non ancora valido.
+      signed-by: Firmato da
+      timestamp-authority: Autorità di marcatura temporale
+      date: Data
+      date-from-signer: Data, secondo il firmatario
+      date-confirmed-by: Data confermata da
+      invalid-timestamp: La marca temporale di questa firma non è valida
+      reason: Motivo
+      location: Luogo
+      contact: Contatto
+      algorithm: Algoritmo
+      signed-part: Parte firmata
+      whole-file: L'intero file
+      added-later: Il file com'era al momento della firma. {size} sono stati aggiunti in seguito, il che è normale quando seguono altre firme, marche temporali o dati di convalida
+      serial-number: Numero di serie
       view-pem-cert: Vedi il certificato PEM
       certificate-index-1: Certificato {0}
       pem-certificate: Certificato PEM

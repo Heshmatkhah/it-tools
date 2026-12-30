@@ -1432,6 +1432,10 @@ tools:
     texts:
       title-drag-and-drop-a-pdf-file-here-or-click-to-select-a-file: Sleep een PDF-bestand hierheen of klik om een bestand te selecteren
       tag-no-signatures-found-in-the-provided-file: Er zijn geen handtekeningen gevonden in het verstrekte bestand.
+      message-cannot-read-file: Dit bestand kan niet worden gelezen.
+      title-signature: Handtekening ({index} van {count})
+      title-timestamp: Tijdstempel ({index} van {count})
+      note-trust: Deze tool controleert of de ondertekende inhoud ongewijzigd is en of de handtekening met het getoonde certificaat is gemaakt. De tool controleert niet of de autoriteit die het certificaat heeft uitgegeven te vertrouwen is, of dat het certificaat is ingetrokken.
   json-minify:
     title: JSON verkleinen
     description: Minimaliseer en comprimeer je JSON door onnodige witruimtes te verwijderen.
@@ -6021,6 +6025,29 @@ tools:
       tv-show-details: TV-programmadetails
   pdf-signature-details:
     text:
+      status-valid: De handtekening is geldig
+      status-valid-details: De ondertekende inhoud is sinds de ondertekening niet gewijzigd.
+      status-changed: De inhoud is gewijzigd
+      status-changed-details: De inhoud van het bestand is niet de inhoud die is ondertekend.
+      status-invalid: De handtekening is niet geldig
+      status-invalid-details: De handtekening is niet gemaakt met het bijgevoegde certificaat.
+      status-unknown: De handtekening kan niet worden gecontroleerd
+      status-unknown-details: "{error}"
+      certificate-not-valid: Het certificaat was verlopen, of nog niet geldig, op de datum van de handtekening.
+      signed-by: Ondertekend door
+      timestamp-authority: Tijdstempelautoriteit
+      date: Datum
+      date-from-signer: Datum volgens de ondertekenaar
+      date-confirmed-by: Datum bevestigd door
+      invalid-timestamp: De tijdstempel van deze handtekening is niet geldig
+      reason: Reden
+      location: Locatie
+      contact: Contact
+      algorithm: Algoritme
+      signed-part: Ondertekend deel
+      whole-file: Het hele bestand
+      added-later: Het bestand zoals het was bij de ondertekening. Later is {size} toegevoegd, wat normaal is als er nog handtekeningen, tijdstempels of validatiegegevens volgen
+      serial-number: Serienummer
       view-pem-cert: Bekijk PEM-certificaat
       certificate-index-1: Certificaat {0}
       pem-certificate: PEM-certificaat

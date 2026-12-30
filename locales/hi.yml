@@ -1028,6 +1028,10 @@ tools:
     texts:
       title-drag-and-drop-a-pdf-file-here-or-click-to-select-a-file: यहां एक पीडीएफ फाइल को खींचकर छोड़ें, या फाइल चुनने के लिए क्लिक करें।
       tag-no-signatures-found-in-the-provided-file: दी गई फाइल में कोई हस्ताक्षर नहीं मिले।
+      message-cannot-read-file: यह फ़ाइल पढ़ी नहीं जा सकी।
+      title-signature: हस्ताक्षर ({count} में से {index})
+      title-timestamp: टाइमस्टैम्प ({count} में से {index})
+      note-trust: यह टूल जांचता है कि हस्ताक्षरित सामग्री बदली नहीं गई है, और हस्ताक्षर दिखाए गए प्रमाणपत्र से ही किया गया है। यह इसकी जांच नहीं करता कि प्रमाणपत्र जारी करने वाली संस्था भरोसेमंद है या नहीं, या प्रमाणपत्र रद्द किया गया था या नहीं।
   json-sort-master:
     title: JSON सॉर्ट मास्टर
     description: अपने JSON को कुंजी और मानों के आधार पर क्रमबद्ध करें।
@@ -5679,6 +5683,29 @@ tools:
       tv-show-details: टीवी शो का विवरण
   pdf-signature-details:
     text:
+      status-valid: हस्ताक्षर मान्य है
+      status-valid-details: हस्ताक्षर किए जाने के बाद से हस्ताक्षरित सामग्री बदली नहीं गई है।
+      status-changed: सामग्री बदली गई है
+      status-changed-details: फ़ाइल की सामग्री वह नहीं है जिस पर हस्ताक्षर किए गए थे।
+      status-invalid: हस्ताक्षर मान्य नहीं है
+      status-invalid-details: हस्ताक्षर उसके साथ दिए गए प्रमाणपत्र से नहीं किया गया था।
+      status-unknown: हस्ताक्षर की जांच नहीं की जा सकी
+      status-unknown-details: "{error}"
+      certificate-not-valid: हस्ताक्षर की तारीख को प्रमाणपत्र की अवधि समाप्त हो चुकी थी, या वह अभी मान्य नहीं हुआ था।
+      signed-by: हस्ताक्षरकर्ता
+      timestamp-authority: टाइमस्टैम्प प्राधिकरण
+      date: तारीख
+      date-from-signer: हस्ताक्षरकर्ता के अनुसार तारीख
+      date-confirmed-by: तारीख की पुष्टि करने वाला
+      invalid-timestamp: इस हस्ताक्षर का टाइमस्टैम्प मान्य नहीं है
+      reason: कारण
+      location: स्थान
+      contact: संपर्क
+      algorithm: एल्गोरिथम
+      signed-part: हस्ताक्षरित भाग
+      whole-file: पूरी फ़ाइल
+      added-later: फ़ाइल, जैसी वह हस्ताक्षर के समय थी। {size} बाद में जोड़े गए, जो आगे और हस्ताक्षर, टाइमस्टैम्प या सत्यापन डेटा होने पर सामान्य है
+      serial-number: क्रम संख्या
       view-pem-cert: पीईएम प्रमाणपत्र देखें
       certificate-index-1: प्रमाणपत्र {0}
       pem-certificate: पीईएम प्रमाणपत्र

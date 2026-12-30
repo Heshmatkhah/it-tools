@@ -1576,6 +1576,10 @@ tools:
         Ziehen Sie eine PDF-Datei hierher oder klicken Sie, um eine Datei
         auszuwählen
       tag-no-signatures-found-in-the-provided-file: In der bereitgestellten Datei wurden keine Signaturen gefunden.
+      message-cannot-read-file: Diese Datei konnte nicht gelesen werden.
+      title-signature: Signatur ({index} von {count})
+      title-timestamp: Zeitstempel ({index} von {count})
+      note-trust: Dieses Tool prüft, ob der signierte Inhalt unverändert ist und ob die Signatur mit dem angezeigten Zertifikat erstellt wurde. Es prüft nicht, ob die Zertifizierungsstelle, die das Zertifikat ausgestellt hat, vertrauenswürdig ist oder ob das Zertifikat widerrufen wurde.
   json-minify:
     title: JSON minifizieren
     description: Minifiziere und komprimiere dein JSON, indem unnötige Leerzeichen
@@ -6247,6 +6251,29 @@ tools:
       tv-show-details: Details zur TV-Show
   pdf-signature-details:
     text:
+      status-valid: Die Signatur ist gültig
+      status-valid-details: Der signierte Inhalt wurde seit der Signierung nicht geändert.
+      status-changed: Der Inhalt wurde geändert
+      status-changed-details: Der Inhalt der Datei ist nicht der, der signiert wurde.
+      status-invalid: Die Signatur ist ungültig
+      status-invalid-details: Die Signatur wurde nicht mit dem mitgelieferten Zertifikat erstellt.
+      status-unknown: Die Signatur konnte nicht geprüft werden
+      status-unknown-details: "{error}"
+      certificate-not-valid: Das Zertifikat war zum Zeitpunkt der Signatur abgelaufen oder noch nicht gültig.
+      signed-by: Signiert von
+      timestamp-authority: Zeitstempelstelle
+      date: Datum
+      date-from-signer: Datum laut Unterzeichner
+      date-confirmed-by: Datum bestätigt von
+      invalid-timestamp: Der Zeitstempel dieser Signatur ist ungültig
+      reason: Grund
+      location: Ort
+      contact: Kontakt
+      algorithm: Algorithmus
+      signed-part: Signierter Teil
+      whole-file: Die gesamte Datei
+      added-later: Die Datei in dem Zustand, in dem sie signiert wurde. {size} wurden später hinzugefügt, was normal ist, wenn weitere Signaturen, Zeitstempel oder Validierungsdaten folgen
+      serial-number: Seriennummer
       view-pem-cert: PEM-Zertifikat anzeigen
       certificate-index-1: Zertifikat {0}
       pem-certificate: PEM-Zertifikat

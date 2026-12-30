@@ -1025,6 +1025,10 @@ tools:
     texts:
       title-drag-and-drop-a-pdf-file-here-or-click-to-select-a-file: Arraste e solte um arquivo PDF aqui ou clique para selecionar um arquivo
       tag-no-signatures-found-in-the-provided-file: Nenhuma assinatura encontrada no arquivo fornecido.
+      message-cannot-read-file: Não foi possível ler este arquivo.
+      title-signature: Assinatura ({index} de {count})
+      title-timestamp: Carimbo do tempo ({index} de {count})
+      note-trust: Esta ferramenta verifica se o conteúdo assinado não foi alterado e se a assinatura foi feita com o certificado exibido. Ela não verifica se a autoridade que emitiu o certificado é confiável, nem se o certificado foi revogado.
   json-minify:
     title: Minificar JSON
     description: Minimize e compacte seu JSON removendo espaços em branco desnecessários.
@@ -5573,6 +5577,29 @@ tools:
       tv-show-details: Detalhes do programa de TV
   pdf-signature-details:
     text:
+      status-valid: A assinatura é válida
+      status-valid-details: O conteúdo assinado não foi alterado desde a assinatura.
+      status-changed: O conteúdo foi alterado
+      status-changed-details: O conteúdo do arquivo não é o que foi assinado.
+      status-invalid: A assinatura não é válida
+      status-invalid-details: A assinatura não foi feita com o certificado que a acompanha.
+      status-unknown: Não foi possível verificar a assinatura
+      status-unknown-details: "{error}"
+      certificate-not-valid: O certificado estava expirado, ou ainda não era válido, na data da assinatura.
+      signed-by: Assinado por
+      timestamp-authority: Autoridade de carimbo do tempo
+      date: Data
+      date-from-signer: Data, segundo o signatário
+      date-confirmed-by: Data confirmada por
+      invalid-timestamp: O carimbo do tempo desta assinatura não é válido
+      reason: Motivo
+      location: Local
+      contact: Contato
+      algorithm: Algoritmo
+      signed-part: Parte assinada
+      whole-file: O arquivo inteiro
+      added-later: O arquivo como estava quando foi assinado. {size} foram adicionados depois, o que é normal quando há mais assinaturas, carimbos do tempo ou dados de validação em seguida
+      serial-number: Número de série
       view-pem-cert: Ver certificado PEM
       certificate-index-1: Certificado {0}
       pem-certificate: Certificado PEM

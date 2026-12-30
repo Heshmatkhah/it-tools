@@ -1037,9 +1037,6 @@ importers:
       path2d-polyfill:
         specifier: ^3.2.2
         version: 3.2.2
-      pdf-signature-reader:
-        specifier: ^1.4.3
-        version: 1.4.3
       pdfjs-dist:
         specifier: ^4.10.38
         version: 4.10.38
@@ -9777,9 +9774,6 @@ packages:
   pbkdf2@3.1.7:
     resolution: {integrity: sha512-nS4mvFgVwUrecPTRdpdseM2fwpdfnX0/HibA8DgBRQtihUAzHQYJFU2l+OlEtiXtpqkrMvCPDwyXMUnASDt6Qw==}
     engines: {node: '>= 0.10'}
-
-  pdf-signature-reader@1.4.3:
-    resolution: {integrity: sha512-hBIeID5dxNKOpMdfVhrpczkNC56gTzWBOzAv7PXxxvxVDsqOOeP86M/Jiy96cA2FogXEIzJrXccKGhirJZ+6Gg==}
 
   pdfjs-dist@4.10.38:
     resolution: {integrity: sha512-/Y3fcFrXEAsMjJXeL9J8+ZG9U01LbuWaYypvDW2ycW1jL269L3js3DVBjDJ0Up9Np1uqDXsDrRihHANhZOlwdQ==}
@@ -20777,12 +20771,6 @@ snapshots:
       safe-buffer: 5.2.1
       sha.js: 2.4.12
       to-buffer: 1.2.2
-
-  pdf-signature-reader@1.4.3:
-    dependencies:
-      base64-js: 1.5.1
-      ieee754: 1.2.1
-      node-forge: 1.6.0(patch_hash=380c0154e9fb3533a37840c6852a212d487c43e02148531fca42a1a4f3c01ce4)
 
   pdfjs-dist@4.10.38:
     optionalDependencies:
