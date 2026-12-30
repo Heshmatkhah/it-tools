@@ -22,5 +22,5 @@ export const tool = defineTool({
   component: () => import('./current-loop-4-20ma-converter.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Gauge')),
   createdAt: new Date('2026-11-03'),
-  category: 'Automation',
+  category: 'Industrial automation',
 });

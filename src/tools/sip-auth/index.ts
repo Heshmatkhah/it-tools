@@ -9,5 +9,6 @@ export const tool = defineTool({
   component: () => import('./sip-auth.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/ShieldCheck')),
   createdAt: new Date('2024-04-11'),
-  category: 'Network',
+  category: 'Encryption & hashing',
+  formerCategory: 'Network',
 });

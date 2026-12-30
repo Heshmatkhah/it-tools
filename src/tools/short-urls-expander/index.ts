@@ -5,10 +5,10 @@ export const tool = defineTool({
   name: t('tools.short-urls-expander.title'),
   path: '/short-urls-expander',
   description: t('tools.short-urls-expander.description'),
-  keywords: ['short', 'urls', 'expander'],
+  keywords: ['short urls expander', 'short', 'urls', 'expander'],
   component: () => import('./short-urls-expander.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/WorldDownload')),
   createdAt: new Date('2025-11-29'),
-  category: 'Forensic',
+  category: 'Digital forensics',
   externAccessDescription: t('tools.short-urls-expander.externalAccess'),
 });

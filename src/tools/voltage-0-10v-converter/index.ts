@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./voltage-0-10v-converter.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Bolt')),
   createdAt: new Date('2026-11-03'),
-  category: 'Automation',
+  category: 'Industrial automation',
 });

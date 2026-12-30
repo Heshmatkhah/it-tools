@@ -9,5 +9,6 @@ export const tool = defineTool({
   component: () => import('./dmarc-dns-generator.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/World')),
   createdAt: new Date('2025-04-21'),
-  category: 'Network',
+  category: 'DNS & email',
+  formerCategory: 'Network',
 });

@@ -177,6 +177,26 @@ tools:
     default: تقصير
     toml: TOML
     automation: الأتمتة
+    ai-tools: أدوات الذكاء الاصطناعي
+    calculators: الحاسبات
+    cheat-sheets: أوراق الغش
+    connection-tests: اختبارات الاتصال
+    date-time: التاريخ والوقت
+    device-tests: اختبارات الأجهزة
+    digital-forensics: التحليل الجنائي الرقمي
+    dns-email: DNS والبريد الإلكتروني
+    docker-kubernetes: Docker وKubernetes
+    encryption-hashing: التشفير والتجزئة
+    format-encoding-converters: محولات الصيغ والترميز
+    health-sport: الصحة والرياضة
+    images-video: الصور والفيديو
+    industrial-automation: الأتمتة الصناعية
+    ip-subnets: عناوين IP والشبكات الفرعية
+    linux-system: Linux والنظام
+    qr-barcodes: رموز QR والباركود
+    random-pickers: الاختيار العشوائي
+    unit-converters: محولات الوحدات
+    validators-lookup: التحقق والبحث
   password-strength-analyser:
     title: محلل قوة كلمة المرور
     description: اكتشف قوة كلمة المرور الخاصة بك باستخدام أداة التحليل هذه التي تعمل
@@ -431,7 +451,8 @@ tools:
       hashed-in-elapsed-period: تم التجزئة في {elapsedPeriod}
       compared-in-elapsed-period: مقارنة في {elapsedPeriod}
   crontab-generator:
-    title: مولد Crontab
+    title: شارح تعبيرات Cron
+    formerTitle: مولد Crontab
     description: توليد تعبيرات crontab والتحقق منها والحصول على وصف سهل القراءة
       للجدول الزمني للـ cron.
     texts:
@@ -8339,7 +8360,8 @@ tools:
       label-encoding: الترميز
       button-generate: إنشاء مفتاح جديد
   short-urls-expander:
-    title: مُوسِّع عناوين URL القصيرة
+    title: مُوسِّع الروابط القصيرة
+    formerTitle: مُوسِّع عناوين URL القصيرة
     description: توسيع عناوين URL القصيرة لاستهداف عناوين URL الكاملة
     texts:
       label-short-urls-to-expand: "عناوين URL القصيرة للتوسيع:"

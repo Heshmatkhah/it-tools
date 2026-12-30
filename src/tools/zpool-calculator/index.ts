@@ -9,5 +9,6 @@ export const tool = defineTool({
   component: () => import('./zpool-calculator.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/DeviceDesktop')),
   createdAt: new Date('2025-08-15'),
-  category: 'Network',
+  category: 'Linux & system',
+  formerCategory: 'Network',
 });

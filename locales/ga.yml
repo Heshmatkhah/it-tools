@@ -201,6 +201,26 @@ tools:
     default: Réamhshocrú
     toml: TOML
     automation: Uathoibriú
+    ai-tools: Uirlisí AI
+    calculators: Áireamháin
+    cheat-sheets: Bileoga meabhlaireachta
+    connection-tests: Tástálacha ceangail
+    date-time: Dáta agus am
+    device-tests: Tástálacha gléis
+    digital-forensics: Fóiréinsic dhigiteach
+    dns-email: DNS agus ríomhphost
+    docker-kubernetes: Docker agus Kubernetes
+    encryption-hashing: Criptiú agus haiseáil
+    format-encoding-converters: Tiontairí formáide agus ionchódaithe
+    health-sport: Sláinte agus spórt
+    images-video: Íomhánna agus físeáin
+    industrial-automation: Uathoibriú tionsclaíoch
+    ip-subnets: IP agus folíonta
+    linux-system: Linux agus córas
+    qr-barcodes: QR agus barrachóid
+    random-pickers: Roghnú randamach
+    unit-converters: Tiontairí aonad
+    validators-lookup: Bailíochtú agus cuardach
   password-strength-analyser:
     title: Anailíseoir neart pasfhocal
     description: Faigh amach cé chomh láidir is atá do phasfhocal leis
@@ -461,7 +481,8 @@ tools:
       hashed-in-elapsed-period: Haisithe i {elapsedPeriod}
       compared-in-elapsed-period: I gcomparáid i {elapsedPeriod}
   crontab-generator:
-    title: Gineadóir Crontab
+    title: Mínitheoir Léirithe Cron
+    formerTitle: Gineadóir Crontab
     description: Bailíochtaigh agus gin crontab agus faigh an cur síos inléite ag an
       duine ar an sceideal cron.
     texts:
@@ -8561,7 +8582,8 @@ tools:
       label-encoding: Ionchódú
       button-generate: Gin eochair nua
   short-urls-expander:
-    title: Leathnaitheoir URLanna Gearra
+    title: Leathnaitheoir Nasc Gearr
+    formerTitle: Leathnaitheoir URLanna Gearra
     description: Leathnaigh URLanna gearra chun díriú ar URLanna iomlána
     texts:
       label-short-urls-to-expand: "URLanna gearra le leathnú:"

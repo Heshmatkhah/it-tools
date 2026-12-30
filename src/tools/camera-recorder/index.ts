@@ -9,5 +9,6 @@ export const tool = defineTool({
   component: () => import('./camera-recorder.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Camera')),
   createdAt: new Date('2023-05-15'),
-  category: 'Images',
+  category: 'Device tests',
+  formerCategory: 'Images',
 });

@@ -9,5 +9,6 @@ export const tool = defineTool({
   component: () => import('./gpt-token-encoder.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/FileText')),
   createdAt: new Date('2025-08-15'),
-  category: 'Text',
+  category: 'AI tools',
+  formerCategory: 'Text',
 });

@@ -21,5 +21,5 @@ export const tool = defineTool({
   ],
   component: () => import('./temperature-converter.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Temperature')),
-  category: 'Physics',
+  category: 'Unit converters',
 });

@@ -30,5 +30,5 @@ export const tool = defineTool({
   component: () => import('./date-time-converter.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Calendar')),
   npmPackages: ['date-fns'],
-  category: 'Datetime',
+  category: 'Date & time',
 });

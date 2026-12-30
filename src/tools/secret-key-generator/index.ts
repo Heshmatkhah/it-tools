@@ -22,5 +22,5 @@ export const tool = defineTool({
   component: () => import('./secret-key-generator.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Key')),
   createdAt: new Date('2026-12-30'),
-  category: 'Crypto',
+  category: 'Encryption & hashing',
 });

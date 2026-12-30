@@ -8,5 +8,6 @@ export const tool = defineTool({
   keywords: ['system', 'port', 'lan', 'generator', 'random', 'development', 'computer'],
   component: () => import('./random-port-generator.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Server')),
-  category: 'Network',
+  category: 'Connection tests',
+  formerCategory: 'Network',
 });

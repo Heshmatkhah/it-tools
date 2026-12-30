@@ -9,5 +9,6 @@ export const tool = defineTool({
   component: () => import('./data-transfer-rate-converter.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/TransferIn')),
   createdAt: new Date('2024-08-15'),
-  category: 'Network',
+  category: 'Calculators',
+  formerCategory: 'Network',
 });

@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./mime-converter.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Mail')),
   createdAt: new Date('2024-03-09'),
-  category: 'Forensic',
+  category: 'Digital forensics',
 });

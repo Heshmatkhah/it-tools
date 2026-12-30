@@ -9,5 +9,6 @@ export const tool = defineTool({
   component: () => import('./ai-prompt-splitter.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Prompt')),
   createdAt: new Date('2024-07-14'),
-  category: 'Text',
+  category: 'AI tools',
+  formerCategory: 'Text',
 });

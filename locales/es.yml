@@ -182,6 +182,26 @@ tools:
     default: Por defecto
     toml: TOML
     automation: Automatización
+    ai-tools: Herramientas de IA
+    calculators: Calculadoras
+    cheat-sheets: Hojas de trucos
+    connection-tests: Pruebas de conexión
+    date-time: Fecha y hora
+    device-tests: Pruebas de dispositivos
+    digital-forensics: Informática forense
+    dns-email: DNS y correo electrónico
+    docker-kubernetes: Docker y Kubernetes
+    encryption-hashing: Cifrado y hash
+    format-encoding-converters: Convertidores de formato y codificación
+    health-sport: Salud y deporte
+    images-video: Imágenes y vídeo
+    industrial-automation: Automatización industrial
+    ip-subnets: IP y subredes
+    linux-system: Linux y sistema
+    qr-barcodes: QR y códigos de barras
+    random-pickers: Selección aleatoria
+    unit-converters: Convertidores de unidades
+    validators-lookup: Validación y búsqueda
   json-sort-master:
     title: Maestro de clasificación JSON
     description: Ordena tu JSON por claves y valores.
@@ -380,7 +400,8 @@ tools:
       hashed-in-elapsed-period: Hash en {elapsedPeriod}
       compared-in-elapsed-period: Comparado en {elapsedPeriod}
   crontab-generator:
-    title: Generador de crontab
+    title: Explicador de expresiones Cron
+    formerTitle: Generador de crontab
     description: Valide y genere crontab y obtenga la descripción legible por
       humanos de la programación cron.
     texts:
@@ -8614,7 +8635,8 @@ tools:
       label-encoding: Codificación
       button-generate: Generar una clave nueva
   short-urls-expander:
-    title: Expansor de URL cortas
+    title: Expansor de enlaces cortos
+    formerTitle: Expansor de URL cortas
     description: Expandir URL cortas para apuntar a URL completas
     texts:
       label-short-urls-to-expand: "URL cortas para expandir:"

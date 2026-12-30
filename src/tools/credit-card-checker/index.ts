@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./credit-card-checker.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/CreditCard')),
   createdAt: new Date('2025-10-03'),
-  category: 'Data',
+  category: 'Validators & lookup',
 });

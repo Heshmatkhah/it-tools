@@ -126,6 +126,26 @@ tools:
     default: Standaard
     toml: TOML
     automation: Automatisering
+    ai-tools: AI-tools
+    calculators: Rekenhulpen
+    cheat-sheets: Spiekbriefjes
+    connection-tests: Verbindingstests
+    date-time: Datum en tijd
+    device-tests: Apparaattests
+    digital-forensics: Digitaal forensisch onderzoek
+    dns-email: DNS en e-mail
+    docker-kubernetes: Docker en Kubernetes
+    encryption-hashing: Versleuteling en hashing
+    format-encoding-converters: Formaat- en coderingsconverters
+    health-sport: Gezondheid en sport
+    images-video: Afbeeldingen en video
+    industrial-automation: Industriële automatisering
+    ip-subnets: IP en subnetten
+    linux-system: Linux en systeem
+    qr-barcodes: QR- en streepjescodes
+    random-pickers: Willekeurige keuze
+    unit-converters: Eenheidsconverters
+    validators-lookup: Validatie en opzoeken
   password-strength-analyser:
     title: Wachtwoord sterkte-analyse
     description: Ontdek de sterkte van je wachtwoord met deze client-side-only
@@ -352,7 +372,8 @@ tools:
       text:
         invalid-label-tolowercase-format: Ongeldige {0}-indeling.
   crontab-generator:
-    title: Crontab generator
+    title: Uitleg van Cron-expressies
+    formerTitle: Crontab generator
     description: Valideer en genereer crontab en verkrijg de mensvriendelijke
       beschrijving van de cron-planning.
     texts:
@@ -8504,7 +8525,8 @@ tools:
       label-encoding: Codering
       button-generate: Nieuwe sleutel genereren
   short-urls-expander:
-    title: Korte URL's Expander
+    title: Expander voor korte links
+    formerTitle: Korte URL's Expander
     description: Breid korte URL's uit om volledige URL's te targeten
     texts:
       label-short-urls-to-expand: "Korte URL's om uit te breiden:"

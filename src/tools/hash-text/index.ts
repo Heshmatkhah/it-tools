@@ -42,5 +42,5 @@ export const tool = defineTool({
   component: () => import('./hash-text.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/EyeOff')),
   redirectFrom: ['/hash'],
-  category: 'Crypto',
+  category: 'Encryption & hashing',
 });

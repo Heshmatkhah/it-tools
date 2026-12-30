@@ -23,5 +23,5 @@ export const tool = defineTool({
   component: () => import('./volume-converter.vue'),
   icon: defineAsyncComponent(() => import('@tabler/icons-vue/dist/esm/icons/IconMeterCube.mjs')),
   createdAt: new Date('2024-08-15'),
-  category: 'Physics',
+  category: 'Unit converters',
 });

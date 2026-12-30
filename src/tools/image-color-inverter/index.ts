@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./image-color-inverter.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Palette')),
   createdAt: new Date('2025-08-25'),
-  category: 'Images',
+  category: 'Images & video',
 });

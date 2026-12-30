@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./torrent-to-magnet.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Bookmarks')),
   createdAt: new Date('2024-04-20'),
-  category: 'Converters',
+  category: 'Format & encoding converters',
 });

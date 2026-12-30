@@ -25,5 +25,5 @@ export const tool = defineTool({
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Phone')),
   createdAt: new Date('2023-05-01'),
   npmPackages: ['libphonenumber-js', 'country-code-lookup'],
-  category: 'Data',
+  category: 'Validators & lookup',
 });

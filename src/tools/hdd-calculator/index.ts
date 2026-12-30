@@ -25,5 +25,6 @@ export const tool = defineTool({
   component: () => import('./hdd-calculator.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/DeviceDesktop')),
   createdAt: new Date('2024-04-07'),
-  category: 'Network',
+  category: 'Linux & system',
+  formerCategory: 'Network',
 });

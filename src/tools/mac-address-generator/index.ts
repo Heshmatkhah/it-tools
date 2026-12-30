@@ -9,5 +9,6 @@ export const tool = defineTool({
   component: () => import('./mac-address-generator.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Devices')),
   createdAt: new Date('2023-11-31'),
-  category: 'Network',
+  category: 'IP & subnets',
+  formerCategory: 'Network',
 });

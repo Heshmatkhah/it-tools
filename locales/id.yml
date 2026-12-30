@@ -366,7 +366,8 @@ tools:
       hashed-in-elapsed-period: Di-hash dalam {elapsedPeriod}
       compared-in-elapsed-period: Dibandingkan dalam {elapsedPeriod}
   crontab-generator:
-    title: Generator Crontab
+    title: Penjelas Ekspresi Cron
+    formerTitle: Generator Crontab
     description: Validasi dan hasilkan crontab serta dapatkan deskripsi jadwal cron
       yang mudah dibaca manusia.
     texts:
@@ -5465,7 +5466,7 @@ tools:
     converter: Konverter
     web: Web
     images and videos: Gambar & Video
-    development: Perkembangan
+    development: Pengembangan
     network: Jaringan
     math: Matematika
     measurement: Pengukuran
@@ -5490,6 +5491,26 @@ tools:
     finance: Keuangan
     default: Bawaan
     toml: TOML
+    ai-tools: Alat AI
+    calculators: Kalkulator
+    cheat-sheets: Lembar contekan
+    connection-tests: Uji koneksi
+    date-time: Tanggal dan waktu
+    device-tests: Uji perangkat
+    digital-forensics: Forensik digital
+    dns-email: DNS dan email
+    docker-kubernetes: Docker dan Kubernetes
+    encryption-hashing: Enkripsi dan hash
+    format-encoding-converters: Konverter format dan pengodean
+    health-sport: Kesehatan dan olahraga
+    images-video: Gambar dan video
+    industrial-automation: Otomatisasi industri
+    ip-subnets: IP dan subnet
+    linux-system: Linux dan sistem
+    qr-barcodes: QR dan kode batang
+    random-pickers: Pemilih acak
+    unit-converters: Konverter satuan
+    validators-lookup: Validasi dan pencarian
   current-loop-4-20ma-converter:
     title: Konverter 4-20 mA
     description: Konversikan arus 4-20 mA (atau 0-20 mA) menjadi nilai teknik dan
@@ -8678,7 +8699,8 @@ tools:
       label-encoding: Pengkodean
       button-generate: Buat kunci baru
   short-urls-expander:
-    title: Ekspander URL Pendek
+    title: Ekspander Tautan Pendek
+    formerTitle: Ekspander URL Pendek
     description: Perluas URL pendek untuk menargetkan URL lengkap.
     texts:
       label-short-urls-to-expand: "URL pendek untuk diperluas:"

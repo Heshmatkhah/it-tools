@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./nmap-command-builder.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/ShieldCheck')),
   createdAt: new Date('2026-05-11'),
-  category: 'Forensic',
+  category: 'Digital forensics',
 });

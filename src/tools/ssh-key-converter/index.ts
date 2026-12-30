@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./ssh-key-converter.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/ShieldChevron')),
   createdAt: new Date('2026-11-29'),
-  category: 'Crypto',
+  category: 'Encryption & hashing',
 });

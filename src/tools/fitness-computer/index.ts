@@ -9,5 +9,6 @@ export const tool = defineTool({
   component: () => import('./fitness-computer.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Pacman')),
   createdAt: new Date('2026-03-07'),
-  category: 'Physics',
+  category: 'Health & sport',
+  formerCategory: 'Physics',
 });

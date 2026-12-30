@@ -9,5 +9,6 @@ export const tool = defineTool({
   component: () => import('./dead-pixel.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/DeviceDesktop')),
   createdAt: new Date('2026-01-02'),
-  category: 'Forensic',
+  category: 'Device tests',
+  formerCategory: 'Forensic',
 });

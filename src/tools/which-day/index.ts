@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./which-day.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/CalendarStats')),
   createdAt: new Date('2025-08-23'),
-  category: 'Datetime',
+  category: 'Date & time',
 });

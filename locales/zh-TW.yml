@@ -319,7 +319,8 @@ tools:
       hashed-in-elapsed-period: 雜湊耗時 {elapsedPeriod}
       compared-in-elapsed-period: 比較耗時 {elapsedPeriod}
   crontab-generator:
-    title: Crontab 生成器
+    title: Cron 表示式解釋器
+    formerTitle: Crontab 生成器
     description: 驗證並生成 crontab，並獲取 cron 計劃的易讀描述。
     texts:
       meaning-any-value: 任意值
@@ -5183,6 +5184,26 @@ tools:
     default: 預設
     toml: TOML
     automation: 自動化
+    ai-tools: AI 工具
+    calculators: 計算工具
+    cheat-sheets: 速查表
+    connection-tests: 連線測試
+    date-time: 日期與時間
+    device-tests: 裝置測試
+    digital-forensics: 數位鑑識
+    dns-email: DNS 與電子郵件
+    docker-kubernetes: Docker 與 Kubernetes
+    encryption-hashing: 加密與雜湊
+    format-encoding-converters: 格式與編碼轉換
+    health-sport: 健康與運動
+    images-video: 圖片與影片
+    industrial-automation: 工業自動化
+    ip-subnets: IP 與子網路
+    linux-system: Linux 與系統
+    qr-barcodes: QR 碼與條碼
+    random-pickers: 隨機抽選
+    unit-converters: 單位轉換
+    validators-lookup: 驗證與查詢
   websocket-tester:
     title: WebSocket 測試工具
     description: 測試 WebSocket 連線

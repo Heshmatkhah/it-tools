@@ -355,7 +355,8 @@ tools:
       hashed-in-elapsed-period: Κατακερματίστηκε σε {elapsedPeriod}
       compared-in-elapsed-period: Συγκριτικά σε {elapsedPeriod}
   crontab-generator:
-    title: Γεννήτρια Crontab
+    title: Επεξήγηση εκφράσεων Cron
+    formerTitle: Γεννήτρια Crontab
     description: Επικυρώστε και δημιουργήστε το crontab και λάβετε την αναγνώσιμη
       από τον άνθρωπο περιγραφή του χρονοδιαγράμματος cron.
     texts:
@@ -5559,6 +5560,26 @@ tools:
     default: Αθέτηση
     toml: ΤΟΜΛ
     automation: Αυτοματοποίηση
+    ai-tools: Εργαλεία AI
+    calculators: Υπολογισμοί
+    cheat-sheets: Φύλλα με cheatsheets
+    connection-tests: Έλεγχοι σύνδεσης
+    date-time: Ημερομηνία και ώρα
+    device-tests: Έλεγχοι συσκευών
+    digital-forensics: Ψηφιακή εγκληματολογία
+    dns-email: DNS και email
+    docker-kubernetes: Docker και Kubernetes
+    encryption-hashing: Κρυπτογράφηση και κατακερματισμός
+    format-encoding-converters: Μετατροπείς μορφής και κωδικοποίησης
+    health-sport: Υγεία και άθληση
+    images-video: Εικόνες και βίντεο
+    industrial-automation: Βιομηχανικός αυτοματισμός
+    ip-subnets: IP και υποδίκτυα
+    linux-system: Linux και σύστημα
+    qr-barcodes: QR και γραμμωτοί κώδικες
+    random-pickers: Τυχαίες επιλογές
+    unit-converters: Μετατροπείς μονάδων
+    validators-lookup: Επικύρωση και αναζήτηση
   websocket-tester:
     title: Δοκιμή Websocket
     description: Επιτρέπει τον έλεγχο συνδέσεων WebSocket
@@ -8785,7 +8806,8 @@ tools:
       label-encoding: Κωδικοποίηση
       button-generate: Δημιουργία νέου κλειδιού
   short-urls-expander:
-    title: Επεκτατήρας σύντομων URL
+    title: Επέκταση σύντομων συνδέσμων
+    formerTitle: Επεκτατήρας σύντομων URL
     description: Αναπτύξτε σύντομες διευθύνσεις URL για να στοχεύσετε ολόκληρες
       διευθύνσεις URL
     texts:

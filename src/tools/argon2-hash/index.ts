@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./argon2-hash.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/EyeOff')),
   createdAt: new Date('2025-12-07'),
-  category: 'Crypto',
+  category: 'Encryption & hashing',
 });

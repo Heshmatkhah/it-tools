@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./software-licence-compatibility.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/License')),
   createdAt: new Date('2024-03-17'),
-  category: 'Data',
+  category: 'Validators & lookup',
 });

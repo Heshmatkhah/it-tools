@@ -341,7 +341,8 @@ tools:
       hashed-in-elapsed-period: 哈希耗时 {elapsedPeriod}
       compared-in-elapsed-period: 比较耗时 {elapsedPeriod}
   crontab-generator:
-    title: Crontab 生成器
+    title: Cron 表达式解释器
+    formerTitle: Crontab 生成器
     description: 验证并生成 crontab，并获取 cron 计划的易读描述。
     texts:
       meaning-any-value: 任意值
@@ -5210,6 +5211,26 @@ tools:
     default: 默认
     toml: TOML
     automation: 自动化
+    ai-tools: AI 工具
+    calculators: 计算工具
+    cheat-sheets: 速查表
+    connection-tests: 连接测试
+    date-time: 日期与时间
+    device-tests: 设备测试
+    digital-forensics: 数字取证
+    dns-email: DNS 与邮件
+    docker-kubernetes: Docker 与 Kubernetes
+    encryption-hashing: 加密与哈希
+    format-encoding-converters: 格式与编码转换
+    health-sport: 健康与运动
+    images-video: 图片与视频
+    industrial-automation: 工业自动化
+    ip-subnets: IP 与子网
+    linux-system: Linux 与系统
+    qr-barcodes: 二维码与条形码
+    random-pickers: 随机抽选
+    unit-converters: 单位转换
+    validators-lookup: 验证与查询
   websocket-tester:
     title: WebSocket 测试工具
     description: 测试 WebSocket 连接

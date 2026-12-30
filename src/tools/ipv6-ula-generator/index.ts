@@ -10,5 +10,6 @@ export const tool = defineTool({
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/BuildingFactory')),
   createdAt: new Date('2023-04-09'),
   npmPackages: ['crypto-es'],
-  category: 'Network',
+  category: 'IP & subnets',
+  formerCategory: 'Network',
 });

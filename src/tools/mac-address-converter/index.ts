@@ -8,5 +8,6 @@ export const tool = defineTool({
   keywords: ['converter', 'mac', 'address', 'format', 'link-local', 'ipv6', 'eui-48', 'eui-64'],
   component: () => import('./mac-address-converter.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Devices')),
-  category: 'Network',
+  category: 'IP & subnets',
+  formerCategory: 'Network',
 });

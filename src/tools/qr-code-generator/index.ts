@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./qr-code-generator.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Qrcode')),
   npmPackages: ['qrcode'],
-  category: 'Barcodes',
+  category: 'QR & barcodes',
 });

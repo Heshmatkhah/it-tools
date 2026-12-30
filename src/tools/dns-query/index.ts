@@ -25,7 +25,8 @@ export const tool = defineTool({
   component: () => import('./dns-query.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/World')),
   createdAt: new Date('2026-07-11'),
-  category: 'Network',
+  category: 'DNS & email',
+  formerCategory: 'Network',
   externAccessDescription:
     "This tool resolves DNS records for a given domain using Cloudflare's DNS over HTTPS API (https://cloudflare-dns.com). It resolves WhoIs throught RDAP API (https://rdap.org).",
   requiresInternet: true,

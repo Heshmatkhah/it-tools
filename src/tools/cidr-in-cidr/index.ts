@@ -10,5 +10,6 @@ export const tool = defineTool({
   redirectFrom: ['/ip-in-range'],
   icon: defineAsyncComponent(() => import('@vicons/material/es/UnfoldMoreOutlined')),
   createdAt: new Date('2025-01-12'),
-  category: 'Network',
+  category: 'IP & subnets',
+  formerCategory: 'Network',
 });

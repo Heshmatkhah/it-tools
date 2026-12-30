@@ -9,5 +9,6 @@ export const tool = defineTool({
   component: () => import('./firewalld-generator.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Firetruck')),
   createdAt: new Date('2025-04-21'),
-  category: 'Network',
+  category: 'Linux & system',
+  formerCategory: 'Network',
 });

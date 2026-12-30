@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./rmb-numbers.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/CurrencyYen')),
   createdAt: new Date('2024-04-29'),
-  category: 'Data',
+  category: 'Validators & lookup',
 });

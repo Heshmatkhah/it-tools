@@ -5,9 +5,9 @@ export const tool = defineTool({
   name: t('tools.docker-memo.title'),
   path: '/docker-memo',
   description: t('tools.docker-memo.description'),
-  keywords: ['docker', 'memo'],
+  keywords: ['cheatsheet', 'docker', 'memo'],
   component: () => import('./docker-memo.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/BrandDocker')),
   createdAt: new Date('2025-03-09'),
-  category: 'Cheatsheets',
+  category: 'Cheat sheets',
 });

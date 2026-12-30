@@ -10,5 +10,5 @@ export const tool = defineTool({
   component: () => import('./properties-converter.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/AlignJustified')),
   createdAt: new Date('2025-04-21'),
-  category: 'Converters',
+  category: 'Format & encoding converters',
 });

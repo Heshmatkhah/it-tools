@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./ttl-calculator.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/CalendarTime')),
   createdAt: new Date('2024-04-20'),
-  category: 'Datetime',
+  category: 'Date & time',
 });

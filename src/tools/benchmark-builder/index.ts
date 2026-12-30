@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./benchmark-builder.vue'),
   icon: defineAsyncComponent(() => import('@vicons/material/es/SpeedFilled')),
   createdAt: new Date('2023-04-05'),
-  category: 'Measurement',
+  category: 'Calculators',
 });

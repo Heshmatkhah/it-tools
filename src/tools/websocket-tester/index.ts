@@ -9,5 +9,6 @@ export const tool = defineTool({
   component: () => import('./websocket-tester.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Sock')),
   createdAt: new Date('2024-08-15'),
-  category: 'Network',
+  category: 'Connection tests',
+  formerCategory: 'Network',
 });

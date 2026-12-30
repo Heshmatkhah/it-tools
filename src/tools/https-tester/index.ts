@@ -9,6 +9,7 @@ export const tool = defineTool({
   component: () => import('./https-tester.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/ShieldCheck')),
   createdAt: new Date('2026-05-11'),
-  category: 'Forensic',
+  category: 'Connection tests',
+  formerCategory: 'Forensic',
   externAccessDescription: t('tools.https-tester.externalAccess'),
 });

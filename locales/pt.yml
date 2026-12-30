@@ -177,10 +177,30 @@ tools:
     physics: Física
     cheatsheets: Folhas de dicas
     forensic: Forense
-    finance: Financiar
+    finance: Finanças
     default: Padrão
     toml: TOML
     automation: Automação
+    ai-tools: Ferramentas de IA
+    calculators: Calculadoras
+    cheat-sheets: Folhas de dicas
+    connection-tests: Testes de conexão
+    date-time: Data e hora
+    device-tests: Testes de dispositivos
+    digital-forensics: Forense digital
+    dns-email: DNS e e-mail
+    docker-kubernetes: Docker e Kubernetes
+    encryption-hashing: Criptografia e hash
+    format-encoding-converters: Conversores de formato e codificação
+    health-sport: Saúde e esporte
+    images-video: Imagens e vídeo
+    industrial-automation: Automação industrial
+    ip-subnets: IP e sub-redes
+    linux-system: Linux e sistema
+    qr-barcodes: QR e códigos de barras
+    random-pickers: Sorteios
+    unit-converters: Conversores de unidades
+    validators-lookup: Validação e consulta
   csv-to-json:
     title: CSV para JSON
     description: Converte CSV para JSON com detecção automática de cabeçalhos.
@@ -378,7 +398,8 @@ tools:
       hashed-in-elapsed-period: Hashed in {elapsedPeriod}
       compared-in-elapsed-period: Comparado em {elapsedPeriod}
   crontab-generator:
-    title: Gerador Crontab
+    title: Explicador de expressões Cron
+    formerTitle: Gerador Crontab
     description: Valide e gere o crontab e obtenha a descrição legível do
       agendamento do cron.
     texts:
@@ -8528,7 +8549,8 @@ tools:
       label-encoding: Codificação
       button-generate: Gerar nova chave
   short-urls-expander:
-    title: Expansor de URLs curtas
+    title: Expansor de links curtos
+    formerTitle: Expansor de URLs curtas
     description: Expandir URLs curtas para exibir URLs completas
     texts:
       label-short-urls-to-expand: "URLs curtas para expandir:"

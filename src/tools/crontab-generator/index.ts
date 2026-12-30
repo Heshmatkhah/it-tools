@@ -6,6 +6,7 @@ export const tool = defineTool({
   path: '/crontab-generator',
   description: t('tools.crontab-generator.description'),
   keywords: [
+    'crontab generator',
     'crontab',
     'generator',
     'cronjob',
@@ -24,5 +25,6 @@ export const tool = defineTool({
   component: () => import('./crontab-generator.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Alarm')),
   npmPackages: ['cronstrue'],
-  category: 'Network',
+  category: 'Linux & system',
+  formerCategory: 'Network',
 });

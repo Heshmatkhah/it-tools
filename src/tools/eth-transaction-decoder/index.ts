@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./eth-transaction-decoder.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/ReportMoney')),
   createdAt: new Date('2025-11-01'),
-  category: 'Forensic',
+  category: 'Digital forensics',
 });

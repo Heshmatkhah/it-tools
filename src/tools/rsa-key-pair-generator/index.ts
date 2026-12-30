@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./rsa-key-pair-generator.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Certificate')),
   npmPackages: ['node-forge'],
-  category: 'Crypto',
+  category: 'Encryption & hashing',
 });

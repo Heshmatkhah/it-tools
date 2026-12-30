@@ -22,5 +22,6 @@ export const tool = defineTool({
   component: () => import('./keyboard-tester.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Keyboard')),
   createdAt: new Date('2026-07-11'),
-  category: 'Forensic',
+  category: 'Device tests',
+  formerCategory: 'Forensic',
 });

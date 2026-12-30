@@ -9,7 +9,8 @@ export const tool = defineTool({
   component: () => import('./url-redirection-checker.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Direction')),
   createdAt: new Date('2026-09-06'),
-  category: 'Network',
+  category: 'Connection tests',
+  formerCategory: 'Network',
   externAccessDescription:
     'This tool calls your Self Host Network Utilities Service to perform URL redirection checking.',
 });

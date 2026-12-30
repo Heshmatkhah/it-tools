@@ -23,7 +23,7 @@ test.describe('Languages', () => {
       await expect(page.locator('body')).toHaveCSS('font-family', /^"Vazirmatn Variable"/);
     });
 
-    test('The cron expression builder is listed after the crontab generator', async ({ page }) => {
+    test('The cron expression builder is listed after the cron expression explainer', async ({ page }) => {
       await page.goto('/crontab-generator');
       await expect(page.locator('.n-menu a[href$="/crontab-generator"]')).toBeVisible();
 
@@ -41,6 +41,13 @@ test.describe('Languages', () => {
       await page.goto('/git-memo');
 
       await expect(page.locator('.tool-content')).toContainText('سیستم کنترل نسخه');
+    });
+
+    test('Cheat sheets have a short name in the menu, and their full name on the page', async ({ page }) => {
+      await page.goto('/git-memo');
+
+      await expect(page.locator('.n-menu a[href$="/git-memo"]')).toHaveText('Git');
+      await expect(page).toHaveTitle('راهنمای سریع Git - IT Tools');
     });
   });
 

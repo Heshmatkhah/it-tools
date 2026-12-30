@@ -8,5 +8,5 @@ export const tool = defineTool({
   keywords: ['chronometer', 'time', 'lap', 'duration', 'measure', 'pause', 'resume', 'stopwatch'],
   component: () => import('./chronometer.vue'),
   icon: defineAsyncComponent(() => import('@vicons/material/es/TimerOutlined')),
-  category: 'Datetime',
+  category: 'Date & time',
 });

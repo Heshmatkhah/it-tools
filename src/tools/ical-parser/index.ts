@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./ical-parser.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/CalendarEvent')),
   createdAt: new Date('2024-08-15'),
-  category: 'Datetime',
+  category: 'Date & time',
 });

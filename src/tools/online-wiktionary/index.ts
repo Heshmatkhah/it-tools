@@ -9,7 +9,7 @@ export const tool = defineTool({
   component: () => import('./online-wiktionary.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Books')),
   createdAt: new Date('2026-01-03'),
-  category: 'Data',
+  category: 'Validators & lookup',
   externAccessDescription: t('tools.online-wiktionary.externalAccess'),
   requiresInternet: true,
 });

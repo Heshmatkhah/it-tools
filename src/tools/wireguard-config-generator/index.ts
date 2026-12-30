@@ -9,5 +9,6 @@ export const tool = defineTool({
   component: () => import('./wireguard-config-generator.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Link')),
   createdAt: new Date('2025-08-15'),
-  category: 'Network',
+  category: 'Linux & system',
+  formerCategory: 'Network',
 });

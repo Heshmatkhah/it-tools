@@ -123,10 +123,30 @@ tools:
     physics: Fysik
     cheatsheets: Snydeark
     forensic: Retsmedicinsk
-    finance: Finansiere
+    finance: Finans
     default: Misligholdelse
     toml: TOML
     automation: Automatisering
+    ai-tools: AI-værktøjer
+    calculators: Beregnere
+    cheat-sheets: Snydeark
+    connection-tests: Forbindelsestests
+    date-time: Dato og tid
+    device-tests: Hardwaretests
+    digital-forensics: Digital efterforskning
+    dns-email: DNS og e-mail
+    docker-kubernetes: Docker og Kubernetes
+    encryption-hashing: Kryptering og hashing
+    format-encoding-converters: Format- og kodningskonvertere
+    health-sport: Sundhed og sport
+    images-video: Billeder og video
+    industrial-automation: Industriel automatisering
+    ip-subnets: IP og undernet
+    linux-system: Linux og system
+    qr-barcodes: QR og stregkoder
+    random-pickers: Tilfældige valg
+    unit-converters: Enhedskonvertere
+    validators-lookup: Validering og opslag
   password-strength-analyser:
     title: Kodeords styrke analysator
     description: Afslør styrken af dit kodeord med denne client-side-only kodeords
@@ -373,7 +393,8 @@ tools:
       hashed-in-elapsed-period: Hashede i {elapsedPeriod}
       compared-in-elapsed-period: Sammenlignet i {elapsedPeriod}
   crontab-generator:
-    title: Crontab generator
+    title: Forklaring af Cron-udtryk
+    formerTitle: Crontab generator
     description: Validér og generer crontab og få den menneske-læselige beskrivelse
       af cron tidsplanen.
     texts:
@@ -8424,7 +8445,8 @@ tools:
       label-encoding: Kodning
       button-generate: Generer ny nøgle
   short-urls-expander:
-    title: Udvider af korte URL'er
+    title: Udvider af korte links
+    formerTitle: Udvider af korte URL'er
     description: Udvid korte webadresser for at målrette mod fulde webadresser
     texts:
       label-short-urls-to-expand: "Korte URL'er til udvidelse:"

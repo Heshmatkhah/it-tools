@@ -45,5 +45,6 @@ export const tool = defineTool({
   component: () => import('./data-storage-unit-converter.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/ArrowsLeftRight')),
   createdAt: new Date('2024-08-15'),
-  category: 'Converters',
+  category: 'Unit converters',
+  formerCategory: 'Converters',
 });

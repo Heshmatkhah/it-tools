@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./vat-validator.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/ReceiptTax')),
   createdAt: new Date('2024-08-15'),
-  category: 'Data',
+  category: 'Validators & lookup',
 });

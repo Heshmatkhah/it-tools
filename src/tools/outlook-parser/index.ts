@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./outlook-parser.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Mail')),
   createdAt: new Date('2024-08-15'),
-  category: 'Forensic',
+  category: 'Digital forensics',
 });

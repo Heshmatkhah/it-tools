@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./image-resizer.vue'),
   icon: defineAsyncComponent(() => import('@tabler/icons-vue/dist/esm/icons/IconResize.mjs')),
   createdAt: new Date('2024-10-22'),
-  category: 'Images',
+  category: 'Images & video',
 });

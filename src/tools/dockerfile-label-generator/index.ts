@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./dockerfile-label-generator.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/BrandDocker')),
   createdAt: new Date('2026-07-05'),
-  category: 'Docker',
+  category: 'Docker & Kubernetes',
 });

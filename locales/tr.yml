@@ -128,6 +128,26 @@ tools:
     default: Varsayılan
     toml: TOML
     automation: Otomasyon
+    ai-tools: Yapay zekâ araçları
+    calculators: Hesaplayıcılar
+    cheat-sheets: Hızlı Başvuru
+    connection-tests: Bağlantı testleri
+    date-time: Tarih ve saat
+    device-tests: Cihaz testleri
+    digital-forensics: Adli bilişim
+    dns-email: DNS ve e-posta
+    docker-kubernetes: Docker ve Kubernetes
+    encryption-hashing: Şifreleme ve hash
+    format-encoding-converters: Biçim ve kodlama dönüştürücüleri
+    health-sport: Sağlık ve spor
+    images-video: Görseller ve video
+    industrial-automation: Endüstriyel otomasyon
+    ip-subnets: IP ve alt ağlar
+    linux-system: Linux ve sistem
+    qr-barcodes: QR ve barkodlar
+    random-pickers: Rastgele seçim
+    unit-converters: Birim dönüştürücüler
+    validators-lookup: Doğrulama ve arama
   password-generator:
     title: Şifre oluşturucu
     description: Özelleştirilebilir karakter kümeleri ve uzunlukla yerel olarak
@@ -399,7 +419,8 @@ tools:
       hashed-in-elapsed-period: "{elapsedPeriod} içinde karma"
       compared-in-elapsed-period: "{elapsedPeriod} içinde karşılaştırıldı"
   crontab-generator:
-    title: Crontab oluşturucu
+    title: Cron İfade Açıklayıcı
+    formerTitle: Crontab oluşturucu
     description: Crontab oluşturun, doğrulayın ve cron schedule'larının göze hitap
       eden bir açıklamasını alın.
     texts:
@@ -8506,7 +8527,8 @@ tools:
       label-encoding: Kodlama
       button-generate: Yeni anahtar oluştur
   short-urls-expander:
-    title: Kısa URL Genişletici
+    title: Kısa Bağlantı Genişletici
+    formerTitle: Kısa URL Genişletici
     description: Kısa URL'leri tam URL'leri hedefleyecek şekilde genişletin
     texts:
       label-short-urls-to-expand: "Genişletilecek kısa URL'ler:"

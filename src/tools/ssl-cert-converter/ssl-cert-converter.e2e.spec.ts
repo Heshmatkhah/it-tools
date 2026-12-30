@@ -36,7 +36,7 @@ test.describe('Tool - SSL Certificate converter', () => {
   }
 
   test('Has correct title', async ({ page }) => {
-    await expect(page).toHaveTitle('SSL Certificate converter - IT Tools');
+    await expect(page).toHaveTitle('SSL certificate converter - IT Tools');
   });
 
   test('Shows the loaded file and its certificate under its common name', async ({ page }) => {

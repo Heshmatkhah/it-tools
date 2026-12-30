@@ -9,6 +9,7 @@ export const tool = defineTool({
   component: () => import('./tcp-udp-port-tester.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/WorldUpload')),
   createdAt: new Date('2026-01-25'),
-  category: 'Network',
+  category: 'Connection tests',
+  formerCategory: 'Network',
   externAccessDescription: t('tools.tcp-udp-port-tester.externalAccess'),
 });

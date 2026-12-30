@@ -9,6 +9,7 @@ export const tool = defineTool({
   component: () => import('./multi-link-downloader.vue'),
   icon: defineAsyncComponent(() => import('@tabler/icons-vue/dist/esm/icons/IconFileDownload.mjs')),
   createdAt: new Date('2024-10-18'),
-  category: 'Network',
+  category: 'Web',
+  formerCategory: 'Network',
   externAccessDescription: t('tools.multi-link-downloader.externalAccess'),
 });

@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./markdown-cheatsheet.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Markdown')),
   createdAt: new Date('2024-03-09'),
-  category: 'Cheatsheets',
+  category: 'Cheat sheets',
 });

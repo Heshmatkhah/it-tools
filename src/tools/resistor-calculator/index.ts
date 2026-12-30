@@ -9,5 +9,6 @@ export const tool = defineTool({
   component: () => import('./resistor-calculator.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Omega')),
   createdAt: new Date('2025-08-15'),
-  category: 'Forensic',
+  category: 'Calculators',
+  formerCategory: 'Forensic',
 });

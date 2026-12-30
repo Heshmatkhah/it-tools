@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./excel-to-data.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/TableExport')),
   createdAt: new Date('2024-12-25'),
-  category: 'Converters',
+  category: 'Format & encoding converters',
 });

@@ -9,5 +9,6 @@ export const tool = defineTool({
   component: () => import('./pomodoro-timer.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/CalendarTime')),
   createdAt: new Date('2025-03-09'),
-  category: 'Development',
+  category: 'Date & time',
+  formerCategory: 'Development',
 });

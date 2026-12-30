@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./energy-converter.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Power')),
   createdAt: new Date('2024-08-15'),
-  category: 'Physics',
+  category: 'Unit converters',
 });

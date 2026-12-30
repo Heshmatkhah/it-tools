@@ -9,5 +9,6 @@ export const tool = defineTool({
   component: () => import('./rj45-memo.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/WorldLatitude')),
   createdAt: new Date('2026-01-24'),
-  category: 'Forensic',
+  category: 'Cheat sheets',
+  formerCategory: 'Forensic',
 });

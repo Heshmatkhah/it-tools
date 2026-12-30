@@ -369,7 +369,8 @@ tools:
       hashed-in-elapsed-period: "{elapsedPeriod} में हैश किया गया"
       compared-in-elapsed-period: "{elapsedPeriod} में तुलना की गई"
   crontab-generator:
-    title: क्रोनटैब जनरेटर
+    title: क्रॉन एक्सप्रेशन व्याख्याकार
+    formerTitle: क्रोनटैब जनरेटर
     description: क्रॉनटैब को मान्य करें और उत्पन्न करें तथा क्रॉन शेड्यूल का
       मानव-पठनीय विवरण प्राप्त करें।
     texts:
@@ -5508,6 +5509,26 @@ tools:
     default: गलती करना
     toml: टॉमल
     automation: स्वचालन
+    ai-tools: AI टूल
+    calculators: कैलकुलेटर
+    cheat-sheets: चीटशीट
+    connection-tests: कनेक्शन परीक्षण
+    date-time: दिनांक और समय
+    device-tests: डिवाइस परीक्षण
+    digital-forensics: डिजिटल फोरेंसिक
+    dns-email: DNS और ईमेल
+    docker-kubernetes: Docker और Kubernetes
+    encryption-hashing: एन्क्रिप्शन और हैशिंग
+    format-encoding-converters: फ़ॉर्मेट और एन्कोडिंग कन्वर्टर
+    health-sport: स्वास्थ्य और खेल
+    images-video: चित्र और वीडियो
+    industrial-automation: औद्योगिक स्वचालन
+    ip-subnets: IP और सबनेट
+    linux-system: Linux और सिस्टम
+    qr-barcodes: QR और बारकोड
+    random-pickers: यादृच्छिक चयन
+    unit-converters: इकाई कन्वर्टर
+    validators-lookup: सत्यापन और खोज
   websocket-tester:
     title: वेबसॉकेट परीक्षण
     description: वेबसॉकेट कनेक्शनों का परीक्षण करने की अनुमति देता है
@@ -8663,7 +8684,8 @@ tools:
       label-encoding: एन्कोडिंग
       button-generate: नई कुंजी बनाएं
   short-urls-expander:
-    title: लघु यूआरएल विस्तारक
+    title: लघु लिंक विस्तारक
+    formerTitle: लघु यूआरएल विस्तारक
     description: संक्षिप्त यूआरएल को पूर्ण यूआरएल को लक्षित करने के लिए विस्तारित करें
     texts:
       label-short-urls-to-expand: "विस्तारित करने के लिए संक्षिप्त यूआरएल:"

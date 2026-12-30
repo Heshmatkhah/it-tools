@@ -9,5 +9,6 @@ export const tool = defineTool({
   component: () => import('./toon-to-json.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Braces')),
   createdAt: new Date('2025-11-22'),
-  category: 'Text',
+  category: 'AI tools',
+  formerCategory: 'Text',
 });

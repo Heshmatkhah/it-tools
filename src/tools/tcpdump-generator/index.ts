@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./tcpdump-generator.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Eyeglass')),
   createdAt: new Date('2025-04-21'),
-  category: 'Forensic',
+  category: 'Digital forensics',
 });

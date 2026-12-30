@@ -26,5 +26,5 @@ export const tool = defineTool({
   component: () => import('./jwt-generator.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Key')),
   createdAt: new Date('2024-08-15'),
-  category: 'Crypto',
+  category: 'Encryption & hashing',
 });

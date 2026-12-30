@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./paseto-encryption.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Key')),
   createdAt: new Date('2025-04-21'),
-  category: 'Crypto',
+  category: 'Encryption & hashing',
 });

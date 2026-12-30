@@ -9,7 +9,8 @@ export const tool = defineTool({
   component: () => import('./dns-queries.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/World')),
   createdAt: new Date('2024-08-15'),
-  category: 'Network',
+  category: 'DNS & email',
+  formerCategory: 'Network',
   externAccessDescription: t('tools.dns-queries.externalAccess'),
   requiresInternet: true,
 });

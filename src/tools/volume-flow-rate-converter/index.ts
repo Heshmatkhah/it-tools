@@ -23,5 +23,5 @@ export const tool = defineTool({
   component: () => import('./volume-flow-rate-converter.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Wind')),
   createdAt: new Date('2026-01-30'),
-  category: 'Physics',
+  category: 'Unit converters',
 });

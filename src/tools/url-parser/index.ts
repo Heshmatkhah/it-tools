@@ -8,5 +8,6 @@ export const tool = defineTool({
   keywords: ['url', 'parser', 'protocol', 'origin', 'params', 'port', 'username', 'password', 'href'],
   component: () => import('./url-parser.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Unlink')),
-  category: 'Forensic',
+  category: 'Web',
+  formerCategory: 'Forensic',
 });

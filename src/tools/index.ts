@@ -1,4 +1,5 @@
 import type { ExternalTool, ToolCategory, ToolWithCategory, ToolsFilter } from './tools.types';
+import { getCurrentCategory, getFormerCategory } from './tool-categories';
 import { translate as t } from '@/plugins/i18n.plugin';
 import { appBaseUrl as base } from '@/utils/base-url';
 
@@ -33,6 +34,7 @@ if (externalTools.length > 0) {
       return {
         icon: defineAsyncComponent(() => import('@vicons/tabler/es/ExternalLink')),
         ...externalTool,
+        category: getCurrentCategory(externalTool.category),
         component: () => import('@/components/ExternalToolContent.vue'),
         externalHTMLContent: html,
       } as ToolWithCategory;
@@ -55,17 +57,20 @@ const filteredModules = allModules.filter((tool) => {
   if (isOfflineMode && requiresInternet(tool)) {
     return false;
   }
-  const category = tool.category || 'Development';
+  // Filters may use the names from before the menu was reorganized
+  const categories = [tool.category || 'Development', getFormerCategory(tool) ?? ''].filter(Boolean);
+  const isInCategories = (regex: RegExp | null) =>
+    Boolean(regex && categories.some((category) => regex.test(category)));
   if (filters.includeToolsFilterRegex?.test(tool.path)) {
     return true;
   }
-  if (filters.includeCategoryFilterRegex?.test(category)) {
+  if (isInCategories(filters.includeCategoryFilterRegex)) {
     return true;
   }
   if (filters.excludeToolsFilterRegex?.test(tool.path)) {
     return false;
   }
-  if (filters.excludeCategoryFilterRegex?.test(category)) {
+  if (isInCategories(filters.excludeCategoryFilterRegex)) {
     return false;
   }
   return true;

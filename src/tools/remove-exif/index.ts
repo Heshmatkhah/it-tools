@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./remove-exif.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/PictureInPictureOff')),
   createdAt: new Date('2024-07-14'),
-  category: 'Images',
+  category: 'Images & video',
 });

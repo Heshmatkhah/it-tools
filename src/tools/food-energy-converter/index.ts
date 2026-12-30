@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./food-energy-converter.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Crane')),
   createdAt: new Date('2026-03-07'),
-  category: 'Physics',
+  category: 'Unit converters',
 });

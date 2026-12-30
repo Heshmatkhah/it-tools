@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./jasypt-string-encryption.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/ShieldOff')),
   createdAt: new Date('2026-03-15'),
-  category: 'Crypto',
+  category: 'Encryption & hashing',
 });

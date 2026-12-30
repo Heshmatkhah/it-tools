@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./ies-lighting-guidelines.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/BuildingLighthouse')),
   createdAt: new Date('2025-02-09'),
-  category: 'Data',
+  category: 'Validators & lookup',
 });

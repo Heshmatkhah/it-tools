@@ -119,3 +119,9 @@ export function getCurrentLocale(): string {
 }
 
 export const translate = i18n.global.t as typeof i18n.global.t;
+
+/** Whether the current language itself has this text */
+export function hasTranslation(key: string): boolean {
+  // Cast: see `enMessages`
+  return (i18n.global.te as (key: string, locale: string) => boolean)(key, getCurrentLocale());
+}

@@ -22,5 +22,5 @@ export const tool = defineTool({
   component: () => import('./nano-address.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/ZoomMoney')),
   createdAt: new Date('2026-12-23'),
-  category: 'Crypto',
+  category: 'Encryption & hashing',
 });

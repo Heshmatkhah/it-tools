@@ -9,5 +9,6 @@ export const tool = defineTool({
   component: () => import('./sound-tester.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Speakerphone')),
   createdAt: new Date('2026-10-30'),
-  category: 'Forensic',
+  category: 'Device tests',
+  formerCategory: 'Forensic',
 });

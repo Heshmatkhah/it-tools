@@ -21,6 +21,8 @@ export interface Tool {
   requiresInternet?: boolean | ((settings: ToolsSettings) => boolean);
   footer?: string;
   category: string;
+  /** Group the tool was in before it moved to `category`: it is still found with the former one. */
+  formerCategory?: string;
   /** Path of the tool of the same category to be listed just after, whatever their names are in each language. */
   listedAfter?: string;
   externalHTMLContent?: string;
@@ -52,4 +54,8 @@ export interface ToolsFilter {
   includeToolsFilterRegex?: string;
 }
 
-export type ToolWithCategory = Tool & { category: string };
+export type ToolWithCategory = Tool & {
+  category: string;
+  /** Name in its group of the menu, where a shorter one can be enough */
+  menuName?: string;
+};

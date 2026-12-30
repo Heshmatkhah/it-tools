@@ -9,5 +9,6 @@ export const tool = defineTool({
   component: () => import('./bmi-calculator.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/MedicalCross')),
   createdAt: new Date('2025-04-21'),
-  category: 'Data',
+  category: 'Health & sport',
+  formerCategory: 'Data',
 });

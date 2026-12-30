@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./base64-hex-converter.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/FileDigit')),
   createdAt: new Date('2025-02-09'),
-  category: 'Converters',
+  category: 'Format & encoding converters',
 });

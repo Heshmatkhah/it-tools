@@ -23,5 +23,5 @@ export const tool = defineTool({
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Qrcode')),
   createdAt: new Date('2023-09-06'),
   npmPackages: ['qrcode'],
-  category: 'Barcodes',
+  category: 'QR & barcodes',
 });

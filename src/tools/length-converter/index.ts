@@ -22,5 +22,5 @@ export const tool = defineTool({
   component: () => import('./length-converter.vue'),
   icon: defineAsyncComponent(() => import('@tabler/icons-vue/dist/esm/icons/IconRuler3.mjs')),
   createdAt: new Date('2024-08-15'),
-  category: 'Physics',
+  category: 'Unit converters',
 });

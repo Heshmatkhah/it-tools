@@ -21,5 +21,5 @@ export const tool = defineTool({
   component: () => import('./paste-image.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Photo')),
   createdAt: new Date('2026-11-15'),
-  category: 'Images',
+  category: 'Images & video',
 });

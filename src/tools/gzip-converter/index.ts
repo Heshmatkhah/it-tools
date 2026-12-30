@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./gzip-converter.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/FileZip')),
   createdAt: new Date('2024-03-09'),
-  category: 'Forensic',
+  category: 'Digital forensics',
 });

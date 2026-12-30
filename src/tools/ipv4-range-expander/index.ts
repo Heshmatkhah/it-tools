@@ -9,5 +9,6 @@ export const tool = defineTool({
   component: () => import('./ipv4-range-expander.vue'),
   icon: defineAsyncComponent(() => import('@vicons/material/es/UnfoldMoreOutlined')),
   createdAt: new Date('2023-04-19'),
-  category: 'Network',
+  category: 'IP & subnets',
+  formerCategory: 'Network',
 });

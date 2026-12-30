@@ -18,5 +18,6 @@ export const tool = defineTool({
   ],
   component: () => import('./basic-auth-generator.vue'),
   icon: defineAsyncComponent(() => import('@vicons/material/es/PasswordRound')),
-  category: 'Network',
+  category: 'Web',
+  formerCategory: 'Network',
 });

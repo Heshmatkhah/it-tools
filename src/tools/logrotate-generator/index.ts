@@ -9,5 +9,6 @@ export const tool = defineTool({
   component: () => import('./logrotate-generator.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/FileExport')),
   createdAt: new Date('2025-05-08'),
-  category: 'Network',
+  category: 'Linux & system',
+  formerCategory: 'Network',
 });

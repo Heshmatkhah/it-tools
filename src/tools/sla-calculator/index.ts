@@ -9,5 +9,6 @@ export const tool = defineTool({
   component: () => import('./sla-calculator.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Clock')),
   createdAt: new Date('2024-05-11'),
-  category: 'Data',
+  category: 'Calculators',
+  formerCategory: 'Data',
 });

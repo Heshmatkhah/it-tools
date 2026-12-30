@@ -9,5 +9,6 @@ export const tool = defineTool({
   component: () => import('./ptr-dns-generator.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/World')),
   createdAt: new Date('2026-01-01'),
-  category: 'Network',
+  category: 'DNS & email',
+  formerCategory: 'Network',
 });

@@ -8,5 +8,5 @@ export const tool = defineTool({
   keywords: ['eta', 'calculator', 'estimated', 'time', 'arrival', 'average'],
   component: () => import('./eta-calculator.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Hourglass')),
-  category: 'Datetime',
+  category: 'Date & time',
 });

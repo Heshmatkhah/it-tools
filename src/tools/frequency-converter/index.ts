@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./frequency-converter.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/AntennaBars4')),
   createdAt: new Date('2026-01-30'),
-  category: 'Physics',
+  category: 'Unit converters',
 });

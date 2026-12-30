@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./gtin-validator.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Barcode')),
   createdAt: new Date('2025-10-03'),
-  category: 'Barcodes',
+  category: 'QR & barcodes',
 });

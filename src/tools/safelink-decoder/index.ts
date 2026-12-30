@@ -9,5 +9,5 @@ export const tool = defineTool({
   component: () => import('./safelink-decoder.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Mailbox')),
   createdAt: new Date('2024-03-11'),
-  category: 'Forensic',
+  category: 'Digital forensics',
 });

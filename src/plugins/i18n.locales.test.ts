@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { createI18n } from 'vue-i18n';
 import { parse } from 'yaml';
+import { getCategoryKey } from '@/tools/tool-categories';
 
 const { globSync, readFileSync } = globalThis.process.getBuiltinModule('node:fs');
 
@@ -27,6 +28,20 @@ const getPlaceholders = (text: string) =>
   [...new Set(text.match(/\{\s*\w+\s*\}/g))].map((name) => name.replace(/\s/g, '')).sort();
 
 describe('translations', () => {
+  it('have the name of every group of the menu', () => {
+    const categories = globSync('src/tools/*/index.ts').map(
+      (file) => readFileSync(file, 'utf8').match(/^  category: '(.+)',$/m)?.[1] ?? file,
+    );
+    const keys = [...new Set(categories)].map((category) => `/tools/categories/${getCategoryKey(category)}`);
+    expect(keys.length).toBeGreaterThan(20);
+
+    const missing = globSync('locales/*.yml').flatMap((file) => {
+      const texts = readTexts(file);
+      return keys.filter((key) => !texts.get(key)).map((key) => `${file}: ${key}`);
+    });
+    expect(missing).toEqual([]);
+  });
+
   it('have no HTML codes, because they are shown as plain text', () => {
     expect(files.length).toBeGreaterThan(20);
 
