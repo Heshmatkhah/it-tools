@@ -139,6 +139,11 @@ tools:
     length: Şifre uzunluğu
     count: Oluşturulacak şifre sayısı
     excludeSimilar: Benzer karakterleri hariç tut (Il1O0o)
+    minLetters: "En az harf sayısı"
+    minNumbers: "En az rakam sayısı"
+    minSymbols: "En az sembol sayısı"
+    minimumsExceedLength: "En az sayıların toplamı şifre uzunluğunu aşıyor"
+    noPasswordGenerated: "Geçerli ayarlarla şifre oluşturulamadı. En az bir karakter türünü etkinleştirin veya en az sayıları düşürün."
     customCharacters: Ek karakterler
     customCharactersPlaceholder: Şifre alfabesine kendi karakterlerinizi ekleyin
     passwordPlaceholder: Şifreniz...

@@ -11114,11 +11114,16 @@ tools:
     uppercase: Großbuchstaben (ABC...)
     lowercase: Kleinbuchstaben (abc...)
     numbers: Zahlen (123...)
-    symbols: Symbole (!,
+    symbols: "Symbole (!, #, $...)"
     length: Passwortlänge
     count: Anzahl der zu generierenden Passwörter
     excludeSimilar: Ähnliche Zeichen ausschließen (Il1O0o)
-    customCharacters: Weitere Charaktere
+    minLetters: "Mindestanzahl Buchstaben"
+    minNumbers: "Mindestanzahl Zahlen"
+    minSymbols: "Mindestanzahl Symbole"
+    minimumsExceedLength: "Die Mindestanzahlen ergeben zusammen mehr als die Passwortlänge"
+    noPasswordGenerated: "Mit den aktuellen Einstellungen konnte kein Passwort erzeugt werden. Aktivieren Sie mindestens einen Zeichentyp oder verringern Sie die Mindestanzahlen."
+    customCharacters: "Zusätzliche Zeichen"
     customCharactersPlaceholder: Fügen Sie dem Passwortalphabet Ihre eigenen Zeichen hinzu.
     passwordPlaceholder: Ihr Passwort...
     copy: Kopie

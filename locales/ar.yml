@@ -10682,11 +10682,16 @@ tools:
     uppercase: الأحرف الكبيرة (ABC...)
     lowercase: الأحرف الصغيرة (abc...)
     numbers: الأرقام (123...)
-    symbols: الرموز (!,
+    symbols: "الرموز (!, #, $...)"
     length: طول كلمة المرور
     count: عدد كلمات المرور المراد إنشاؤها
     excludeSimilar: استبعاد الأحرف المتشابهة (Il1O0o)
-    customCharacters: شخصيات إضافية
+    minLetters: "الحد الأدنى للأحرف"
+    minNumbers: "الحد الأدنى للأرقام"
+    minSymbols: "الحد الأدنى للرموز"
+    minimumsExceedLength: "مجموع الحدود الدنيا أكبر من طول كلمة المرور"
+    noPasswordGenerated: "تعذر إنشاء كلمة مرور بالإعدادات الحالية. فعّل نوعًا واحدًا من الأحرف على الأقل أو خفّض الحدود الدنيا."
+    customCharacters: "أحرف إضافية"
     customCharactersPlaceholder: أضف أحرفك الخاصة إلى أبجدية كلمة المرور
     passwordPlaceholder: كلمة مرورك...
     copy: ينسخ

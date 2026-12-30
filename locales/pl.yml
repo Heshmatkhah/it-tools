@@ -10892,10 +10892,15 @@ tools:
     uppercase: Wielkie litery (ABC...)
     lowercase: Małe litery (abc...)
     numbers: Liczby (123...)
-    symbols: Symbole (!,
+    symbols: "Symbole (!, #, $...)"
     length: Długość hasła
     count: Liczba haseł do wygenerowania
     excludeSimilar: Wyklucz podobne znaki (Il1O0o)
+    minLetters: "Minimalna liczba liter"
+    minNumbers: "Minimalna liczba cyfr"
+    minSymbols: "Minimalna liczba symboli"
+    minimumsExceedLength: "Suma wartości minimalnych przekracza długość hasła"
+    noPasswordGenerated: "Nie udało się wygenerować hasła przy bieżących ustawieniach. Włącz co najmniej jeden typ znaków lub zmniejsz wartości minimalne."
     customCharacters: Dodatkowe znaki
     customCharactersPlaceholder: Dodaj własne znaki do alfabetu hasła
     passwordPlaceholder: Twoje hasło...

@@ -10413,11 +10413,16 @@ tools:
     uppercase: 大寫字母（ABC...）
     lowercase: 小寫字母（abc...）
     numbers: 數字（123...）
-    symbols: 符號（!，
+    symbols: "符號（!、#、$...）"
     length: 密碼長度
     count: 要產生的密碼數量
     excludeSimilar: 排除相似字元（Il1O0o）
-    customCharacters: 附加角色
+    minLetters: "最少字母數"
+    minNumbers: "最少數字數"
+    minSymbols: "最少符號數"
+    minimumsExceedLength: "最小數量的總和超過密碼長度"
+    noPasswordGenerated: "目前的設定無法產生密碼。請至少啟用一種字元類型，或調低最小數量。"
+    customCharacters: "附加字元"
     customCharactersPlaceholder: 在密碼字母表中新增自訂字符
     passwordPlaceholder: 您的密碼…
     copy: 複製

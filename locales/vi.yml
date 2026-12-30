@@ -10823,10 +10823,15 @@ tools:
     uppercase: Chữ in hoa (ABC...)
     lowercase: Chữ thường (abc...)
     numbers: Số (123...)
-    symbols: Biểu tượng (!,
+    symbols: "Biểu tượng (!, #, $...)"
     length: Độ dài mật khẩu
     count: Số lượng mật khẩu cần tạo
     excludeSimilar: Loại trừ các ký tự tương tự (Il1O0o)
+    minLetters: "Số chữ cái tối thiểu"
+    minNumbers: "Số chữ số tối thiểu"
+    minSymbols: "Số ký hiệu tối thiểu"
+    minimumsExceedLength: "Tổng các giá trị tối thiểu vượt quá độ dài mật khẩu"
+    noPasswordGenerated: "Không thể tạo mật khẩu với cài đặt hiện tại. Hãy bật ít nhất một loại ký tự hoặc giảm các giá trị tối thiểu."
     customCharacters: Các ký tự bổ sung
     customCharactersPlaceholder: Thêm các ký tự của riêng bạn vào bảng chữ cái mật khẩu.
     passwordPlaceholder: Mật khẩu của bạn...

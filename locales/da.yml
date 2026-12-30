@@ -10780,10 +10780,15 @@ tools:
     uppercase: Store bogstaver (ABC...)
     lowercase: Små bogstaver (abc...)
     numbers: Tal (123...)
-    symbols: Symboler (!,
+    symbols: "Symboler (!, #, $...)"
     length: Adgangskodelængde
     count: Antal adgangskoder, der skal genereres
     excludeSimilar: Udeluk lignende tegn (Il1O0o)
+    minLetters: "Mindste antal bogstaver"
+    minNumbers: "Mindste antal tal"
+    minSymbols: "Mindste antal symboler"
+    minimumsExceedLength: "Minimumskravene er tilsammen større end adgangskodens længde"
+    noPasswordGenerated: "Der kunne ikke genereres en adgangskode med de aktuelle indstillinger. Slå mindst én tegntype til, eller sænk minimumskravene."
     customCharacters: Yderligere tegn
     customCharactersPlaceholder: Tilføj dine egne tegn til adgangskodalfabetet
     passwordPlaceholder: Din adgangskode...

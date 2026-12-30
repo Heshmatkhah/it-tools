@@ -177,10 +177,15 @@ tools:
     uppercase: حروف بزرگ (ABC...)
     lowercase: حروف کوچک (abc...)
     numbers: اعداد (123...)
-    symbols: نمادها (!,
+    symbols: "نمادها (!, #, $...)"
     length: طول گذرواژه
     count: تعداد گذرواژه‌های تولیدی
     excludeSimilar: حذف نویسه‌های مشابه (Il1O0o)
+    minLetters: "حداقل تعداد حروف"
+    minNumbers: "حداقل تعداد اعداد"
+    minSymbols: "حداقل تعداد نمادها"
+    minimumsExceedLength: "مجموع حداقل‌ها از طول گذرواژه بیشتر است"
+    noPasswordGenerated: "با تنظیمات فعلی نمی‌توان گذرواژه‌ای ساخت. دست‌کم یک نوع نویسه را فعال کنید یا حداقل‌ها را کاهش دهید."
     customCharacters: نویسه‌های اضافی
     customCharactersPlaceholder: نویسه‌های دلخواه خود را به الفبای گذرواژه اضافه کنید
     passwordPlaceholder: گذرواژه شما...

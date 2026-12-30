@@ -10936,11 +10936,16 @@ tools:
     uppercase: Заглавные буквы (ABC...)
     lowercase: Строчные буквы (abc...)
     numbers: Числа (123...)
-    symbols: Символы (!,
+    symbols: "Символы (!, #, $...)"
     length: длина пароля
     count: Количество паролей для генерации
     excludeSimilar: Исключить похожие символы (Il1O0o)
-    customCharacters: Дополнительные персонажи
+    minLetters: "Минимум букв"
+    minNumbers: "Минимум цифр"
+    minSymbols: "Минимум символов"
+    minimumsExceedLength: "Сумма минимальных значений превышает длину пароля"
+    noPasswordGenerated: "Не удалось создать пароль с текущими настройками. Включите хотя бы один тип символов или уменьшите минимальные значения."
+    customCharacters: "Дополнительные символы"
     customCharactersPlaceholder: Добавьте свои собственные символы в алфавит паролей.
     passwordPlaceholder: Ваш пароль...
     copy: Копия

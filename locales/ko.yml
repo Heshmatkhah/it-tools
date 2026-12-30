@@ -10346,10 +10346,15 @@ tools:
     uppercase: 대문자 (ABC...)
     lowercase: 소문자(abc...)
     numbers: 숫자 (123...)
-    symbols: 기호(!,
+    symbols: "기호(!, #, $...)"
     length: 비밀번호 길이
     count: 생성할 비밀번호 개수
     excludeSimilar: 유사한 문자(Il1O0o)를 제외합니다.
+    minLetters: "최소 문자 수"
+    minNumbers: "최소 숫자 수"
+    minSymbols: "최소 기호 수"
+    minimumsExceedLength: "최솟값의 합이 비밀번호 길이보다 큽니다"
+    noPasswordGenerated: "현재 설정으로는 비밀번호를 생성할 수 없습니다. 문자 유형을 하나 이상 활성화하거나 최솟값을 낮추세요."
     customCharacters: 추가 문자
     customCharactersPlaceholder: 비밀번호 알파벳에 원하는 문자를 추가하세요
     passwordPlaceholder: 비밀번호...

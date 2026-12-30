@@ -10817,10 +10817,15 @@ tools:
     uppercase: Store bokstaver (ABC...)
     lowercase: Små bokstaver (abc...)
     numbers: Tall (123...)
-    symbols: Symboler (!,
+    symbols: "Symboler (!, #, $...)"
     length: Passordlengde
     count: Antall passord som skal genereres
     excludeSimilar: Ekskluder lignende tegn (Il1O0o)
+    minLetters: "Minste antall bokstaver"
+    minNumbers: "Minste antall tall"
+    minSymbols: "Minste antall symboler"
+    minimumsExceedLength: "Minimumskravene er til sammen større enn passordlengden"
+    noPasswordGenerated: "Kunne ikke generere et passord med gjeldende innstillinger. Slå på minst én tegntype, eller senk minimumskravene."
     customCharacters: Ytterligere tegn
     customCharactersPlaceholder: Legg til dine egne tegn i passordalfabetet
     passwordPlaceholder: Passordet ditt...

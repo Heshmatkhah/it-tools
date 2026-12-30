@@ -10954,10 +10954,15 @@ tools:
     uppercase: अपरकेस (एबीसी...)
     lowercase: लोअरकेस (abc...)
     numbers: संख्याएँ (123...)
-    symbols: प्रतीक (!,
+    symbols: "प्रतीक (!, #, $...)"
     length: पासवर्ड की लंबाई
     count: जनरेट किए जाने वाले पासवर्ड की संख्या
     excludeSimilar: समान वर्णों को बाहर रखें (Il1O0o)
+    minLetters: "न्यूनतम अक्षर"
+    minNumbers: "न्यूनतम संख्याएँ"
+    minSymbols: "न्यूनतम प्रतीक"
+    minimumsExceedLength: "न्यूनतम मानों का योग पासवर्ड की लंबाई से अधिक है"
+    noPasswordGenerated: "वर्तमान सेटिंग्स से कोई पासवर्ड नहीं बनाया जा सका। कम से कम एक वर्ण प्रकार सक्षम करें या न्यूनतम मान घटाएँ।"
     customCharacters: अतिरिक्त वर्ण
     customCharactersPlaceholder: पासवर्ड वर्णमाला में अपने स्वयं के अक्षर जोड़ें
     passwordPlaceholder: आपका पासवर्ड...

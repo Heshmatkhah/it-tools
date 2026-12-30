@@ -10920,10 +10920,15 @@ tools:
     uppercase: Huruf besar (ABC...)
     lowercase: Huruf kecil (abc...)
     numbers: Angka (123...)
-    symbols: Simbol (!,
+    symbols: "Simbol (!, #, $...)"
     length: Panjang kata sandi
     count: Jumlah kata sandi yang akan dibuat
     excludeSimilar: Kecualikan karakter serupa (Il1O0o)
+    minLetters: "Jumlah minimum huruf"
+    minNumbers: "Jumlah minimum angka"
+    minSymbols: "Jumlah minimum simbol"
+    minimumsExceedLength: "Total jumlah minimum melebihi panjang kata sandi"
+    noPasswordGenerated: "Kata sandi tidak dapat dibuat dengan pengaturan saat ini. Aktifkan setidaknya satu jenis karakter atau kurangi jumlah minimum."
     customCharacters: Karakter tambahan
     customCharactersPlaceholder: Tambahkan karakter Anda sendiri ke alfabet kata sandi.
     passwordPlaceholder: Kata sandi Anda...

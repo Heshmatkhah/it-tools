@@ -11000,11 +11000,16 @@ tools:
     uppercase: Mayúsculas (ABC...)
     lowercase: Minúsculas (abc...)
     numbers: Números (123...)
-    symbols: Símbolos (!,
+    symbols: "Símbolos (!, #, $...)"
     length: longitud de la contraseña
     count: Número de contraseñas a generar
     excludeSimilar: Excluir caracteres similares (Il1O0o)
-    customCharacters: Personajes adicionales
+    minLetters: "Mínimo de letras"
+    minNumbers: "Mínimo de números"
+    minSymbols: "Mínimo de símbolos"
+    minimumsExceedLength: "La suma de los mínimos supera la longitud de la contraseña"
+    noPasswordGenerated: "No se pudo generar ninguna contraseña con la configuración actual. Active al menos un tipo de carácter o reduzca los mínimos."
+    customCharacters: "Caracteres adicionales"
     customCharactersPlaceholder: Añade tus propios caracteres al alfabeto de contraseñas.
     passwordPlaceholder: Tu contraseña...
     copy: Copiar

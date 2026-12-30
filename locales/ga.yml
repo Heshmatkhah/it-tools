@@ -10951,10 +10951,15 @@ tools:
     uppercase: Cás Uachtarach (ABC...)
     lowercase: Litir Bheag (abc...)
     numbers: Uimhreacha (123...)
-    symbols: Siombailí (!,
+    symbols: "Siombailí (!, #, $...)"
     length: Fad an phasfhocail
     count: Líon na bpasfhocal le giniúint
     excludeSimilar: Eisiamh carachtair chomhchosúla (Il1O0o)
+    minLetters: "Íosmhéid litreacha"
+    minNumbers: "Íosmhéid uimhreacha"
+    minSymbols: "Íosmhéid siombailí"
+    minimumsExceedLength: "Tá suim na n-íosmhéideanna níos mó ná fad an phasfhocail"
+    noPasswordGenerated: "Níorbh fhéidir pasfhocal a ghiniúint leis na socruithe reatha. Cumasaigh cineál carachtair amháin ar a laghad nó laghdaigh na híosmhéideanna."
     customCharacters: Carachtair bhreise
     customCharactersPlaceholder: Cuir do charachtair féin leis an aibítir pasfhocail
     passwordPlaceholder: Do phasfhocal...

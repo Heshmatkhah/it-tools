@@ -10843,11 +10843,16 @@ tools:
     uppercase: Великі літери (ABC...)
     lowercase: Нижній регістр (abc...)
     numbers: Числа (123...)
-    symbols: Символи (!,
+    symbols: "Символи (!, #, $...)"
     length: Довжина пароля
     count: Кількість паролів для генерації
     excludeSimilar: Виключити схожі символи (Il1O0o)
-    customCharacters: Додаткові персонажі
+    minLetters: "Мінімум літер"
+    minNumbers: "Мінімум цифр"
+    minSymbols: "Мінімум символів"
+    minimumsExceedLength: "Сума мінімальних значень перевищує довжину пароля"
+    noPasswordGenerated: "Не вдалося створити пароль із поточними налаштуваннями. Увімкніть принаймні один тип символів або зменште мінімальні значення."
+    customCharacters: "Додаткові символи"
     customCharactersPlaceholder: Додайте власні символи до алфавіту пароля
     passwordPlaceholder: Ваш пароль...
     copy: Копіювати

@@ -11225,11 +11225,16 @@ tools:
     uppercase: Majuscules (ABC...)
     lowercase: Minuscules (abc...)
     numbers: Les nombres (123...)
-    symbols: Symboles (!,
+    symbols: "Symboles (!, #, $...)"
     length: Longueur du mot de passe
     count: Nombre de mots de passe à générer
     excludeSimilar: Exclure les caractères similaires (Il1O0o)
-    customCharacters: Personnages supplémentaires
+    minLetters: "Minimum de lettres"
+    minNumbers: "Minimum de chiffres"
+    minSymbols: "Minimum de symboles"
+    minimumsExceedLength: "La somme des minimums dépasse la longueur du mot de passe"
+    noPasswordGenerated: "Aucun mot de passe n'a pu être généré avec les paramètres actuels. Activez au moins un type de caractère ou réduisez les minimums."
+    customCharacters: "Caractères supplémentaires"
     customCharactersPlaceholder: Ajoutez vos propres caractères à l'alphabet des mots de passe
     passwordPlaceholder: Votre mot de passe...
     copy: Copie

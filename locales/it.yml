@@ -10896,11 +10896,16 @@ tools:
     uppercase: Maiuscole (ABC...)
     lowercase: Minuscolo (abc...)
     numbers: Numeri (123...)
-    symbols: Simboli (!,
+    symbols: "Simboli (!, #, $...)"
     length: lunghezza della password
     count: Numero di password da generare
     excludeSimilar: Escludi caratteri simili (Il1O0o)
-    customCharacters: Personaggi aggiuntivi
+    minLetters: "Minimo di lettere"
+    minNumbers: "Minimo di numeri"
+    minSymbols: "Minimo di simboli"
+    minimumsExceedLength: "La somma dei minimi supera la lunghezza della password"
+    noPasswordGenerated: "Non è stato possibile generare una password con le impostazioni attuali. Attiva almeno un tipo di carattere o riduci i minimi."
+    customCharacters: "Caratteri aggiuntivi"
     customCharactersPlaceholder: Aggiungi i tuoi caratteri all'alfabeto delle password
     passwordPlaceholder: La tua password...
     copy: Copia

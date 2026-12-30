@@ -10917,11 +10917,16 @@ tools:
     uppercase: Maiúsculas (ABC...)
     lowercase: Minúsculas (abc...)
     numbers: Números (123...)
-    symbols: Símbolos (!,
+    symbols: "Símbolos (!, #, $...)"
     length: Comprimento da senha
     count: Número de senhas a serem geradas
     excludeSimilar: Excluir caracteres semelhantes (Il1O0o)
-    customCharacters: Personagens adicionais
+    minLetters: "Mínimo de letras"
+    minNumbers: "Mínimo de números"
+    minSymbols: "Mínimo de símbolos"
+    minimumsExceedLength: "A soma dos mínimos ultrapassa o comprimento da senha"
+    noPasswordGenerated: "Não foi possível gerar uma senha com as configurações atuais. Ative pelo menos um tipo de caractere ou reduza os mínimos."
+    customCharacters: "Caracteres adicionais"
     customCharactersPlaceholder: Adicione seus próprios caracteres ao alfabeto da senha.
     passwordPlaceholder: Sua senha...
     copy: Cópia

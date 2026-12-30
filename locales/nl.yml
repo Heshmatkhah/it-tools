@@ -10886,10 +10886,15 @@ tools:
     uppercase: Hoofdletters (ABC...)
     lowercase: Kleine letters (abc...)
     numbers: Nummers (123...)
-    symbols: Symbolen (!,
+    symbols: "Symbolen (!, #, $...)"
     length: Wachtwoordlengte
     count: Aantal wachtwoorden dat gegenereerd moet worden
     excludeSimilar: Sluit vergelijkbare tekens uit (Il1O0o)
+    minLetters: "Minimum aantal letters"
+    minNumbers: "Minimum aantal cijfers"
+    minSymbols: "Minimum aantal symbolen"
+    minimumsExceedLength: "De minima zijn samen groter dan de wachtwoordlengte"
+    noPasswordGenerated: "Met de huidige instellingen kon geen wachtwoord worden gegenereerd. Schakel minstens één tekentype in of verlaag de minima."
     customCharacters: Extra tekens
     customCharactersPlaceholder: Voeg je eigen tekens toe aan het wachtwoordalfabet.
     passwordPlaceholder: Je wachtwoord...
