@@ -200,7 +200,7 @@ const normalizedDate = computed(() => {
 
 function onDateInputChanged(value: string) {
   // Do not switch to another format in the middle of a jalali date, 1405 and 1405-10-09 are also valid ISO 8601 dates
-  if (formats[formatIndex.value].name === 'Jalali' && isPartialJalaliDateString(value)) {
+  if (formats[formatIndex.value].toDate === jalaliToDate && isPartialJalaliDateString(value)) {
     return;
   }
 

@@ -108,4 +108,17 @@ test.describe('Date time converter', () => {
     await expect(format).toHaveText('Jalali', { useInnerText: true });
     await expect(page.getByTestId('ISO 9075')).toHaveValue('2026-12-30 00:00:00');
   });
+
+  test('A jalali date can be typed with dashes in other languages', async ({ page }) => {
+    await page.evaluate(() => localStorage.setItem('locale', 'de'));
+    await page.reload();
+
+    const format = page.getByTestId('date-time-converter-format-select');
+    await format.click();
+    await format.getByText(/^(Jalali|Dschalali)$/).click();
+    await page.getByTestId('date-time-converter-input').pressSequentially('1405-10-09');
+
+    await expect(format).toHaveText(/^(Jalali|Dschalali)$/, { useInnerText: true });
+    await expect(page.getByTestId('ISO 9075')).toHaveValue('2026-12-30 00:00:00');
+  });
 });
